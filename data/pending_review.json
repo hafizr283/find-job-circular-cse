@@ -1,8 +1,8 @@
 {
-  "built_at": "2026-11-28T03:40:38+00:00",
+  "built_at": "2026-11-28T15:53:16+00:00",
   "review_version": 1,
-  "dataset_generated_at": "2026-11-28T03:40:38+00:00",
-  "total_jobs": 182,
+  "dataset_generated_at": "2026-11-28T15:53:16+00:00",
+  "total_jobs": 183,
   "needing_review": 134,
   "in_this_batch": 40,
   "remaining_after_batch": 94,
@@ -99,24 +99,24 @@
       "description_excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The "
     },
     {
-      "id": "linkedin-4487601555",
-      "title": "Software Developers, QA and AI Engineer (multiple positions, remote)",
-      "company": "SaskIT Inc",
-      "location": "Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/software-developers-qa-and-ai-engineer-multiple-positions-remote-at-saskit-inc-4487601555",
-      "posted_at": "2026-11-07",
+      "id": "linkedin-4481537456",
+      "title": "Technical Support Engineer",
+      "company": "Imou",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/technical-support-engineer-at-imou-4481537456",
+      "posted_at": "2026-11-17",
       "regex_job_type": "Fresher job",
-      "regex_category": "AI, Data & Machine Learning",
-      "regex_experience_text": "fresh graduates welcome",
+      "regex_category": "ITES, Support & Customer Success",
+      "regex_experience_text": "",
       "regex_experience_years_min": null,
-      "regex_posting_status": "open",
+      "regex_posting_status": "unknown",
       "pay_text": "Pay not stated",
       "review_reasons": [
-        "no experience floor parsed from the description",
+        "posting status not confirmed open",
         "company not in the reputation registry",
-        "title bundles several unrelated roles"
+        "description missing, classification rests on the title alone"
       ],
-      "description_excerpt": "SaskIT Inc. (Saskatoon, Canada) builds secure, self-hosted software for law firms, accounting firms, municipalities, and payroll and HR. This is a remote role from Bangladesh, working in our Canadian development environment with modern tools including AI-assisted coding (Claude Code). We are hiring for several positions through this single posting: Lead Developer, Senior Developer (platform and se"
+      "description_excerpt": ""
     },
     {
       "id": "linkedin-4490293766",
@@ -199,14 +199,14 @@
       "description_excerpt": ""
     },
     {
-      "id": "linkedin-4483007547",
-      "title": "Audio Data QA – Transcription & Policy Review",
-      "company": "Pasiflora AI",
-      "location": "Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/audio-data-qa-%E2%80%93-transcription-policy-review-at-pasiflora-ai-4483007547",
-      "posted_at": "2026-10-29",
+      "id": "linkedin-4484411975",
+      "title": "DevOps Engineer (Junior / Mid-Level)",
+      "company": "Newroz Technologies Limited",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/devops-engineer-junior-mid-level-at-newroz-technologies-limited-4484411975",
+      "posted_at": "2026-10-28",
       "regex_job_type": "Fresher job",
-      "regex_category": "Software Development & Engineering",
+      "regex_category": "Cloud, Infrastructure & DevOps",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -219,14 +219,14 @@
       "description_excerpt": ""
     },
     {
-      "id": "linkedin-4484411975",
-      "title": "DevOps Engineer (Junior / Mid-Level)",
-      "company": "Newroz Technologies Limited",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/devops-engineer-junior-mid-level-at-newroz-technologies-limited-4484411975",
-      "posted_at": "2026-10-28",
+      "id": "linkedin-4489455498",
+      "title": "UI/UX Designer (Full-Time)",
+      "company": "Razib Marketing",
+      "location": "Savar Cantonment, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/ui-ux-designer-full-time-at-razib-marketing-4489455498",
+      "posted_at": "2026-10-16",
       "regex_job_type": "Fresher job",
-      "regex_category": "Cloud, Infrastructure & DevOps",
+      "regex_category": "Product, Design & UI/UX",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -257,6 +257,25 @@
         "description missing, classification rests on the title alone"
       ],
       "description_excerpt": ""
+    },
+    {
+      "id": "linkedin-4495352789",
+      "title": "Intern - Embedded Systems Engineering",
+      "company": "Project 2morrow Software Ltd.",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/intern-embedded-systems-engineering-at-project-2morrow-software-ltd-4495352789",
+      "posted_at": "2026-11-28",
+      "regex_job_type": "Internship",
+      "regex_category": "Cloud, Infrastructure & DevOps",
+      "regex_experience_text": "Entry level indicated",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "stipend",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "Position : Intern - Embedded Systems Engineering Company : Project 2morrow Software Ltd. Department : IoT & Embedded Systems Employment status : Internship (full-time), with opportunity for permanent placement Workplace : Work at office Lab / our factory including field visits for installation and testing Present Job location : Banani, Dhaka Stipend : Negotiable Application deadline : 02-Dec-2026 "
     },
     {
       "id": "linkedin-4493499822",
@@ -373,6 +392,25 @@
       "description_excerpt": "Applomo is hiring a part-time Cybersecurity Trainer to deliver practical online training. The role is remote within Bangladesh, with preference for candidates based in Dhaka. Show more Show less Seniority level Entry level Employment type Full-time Industries IT Services and IT Consulting Referrals increase your chances of interviewing at Applomo by 2x See who you know"
     },
     {
+      "id": "linkedin-4494109501",
+      "title": "Project Analyst (Gender) [Open to internal and external applicants]",
+      "company": "UNDP Careers",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/project-analyst-gender-open-to-internal-and-external-applicants-at-undp-careers-4494109501",
+      "posted_at": "2026-11-24",
+      "regex_job_type": "Fresher job",
+      "regex_category": "ITES, Support & Customer Success",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "Job Description Tiered Approach In Line With The Commitment To Safeguard Capacity And Support Personnel Already In The Organization, a Majority Of UNDP UNCDF/UNV Vacancies Are Advertised Using a Tiered Application Process Whereby Tier 0: UNDP/UNCDF/UNV IP staff holding permanent (PA) and fixed-term (FTA) appointments, whose posts will be abolished, or contracts will be terminated or not renewed du"
+    },
+    {
       "id": "linkedin-4493792700",
       "title": "Game Developer",
       "company": "Job Vacancy in Bangladesh",
@@ -411,11 +449,11 @@
       "description_excerpt": "Company Description SHARK Ltd. is an engineering solution provider specializing in HVAC, power, and IT-related services and solutions. The company delivers original branded products sourced from Europe, the USA, Canada, Australia, and Asia, ensuring quality and reliability for clients. SHARK Ltd. focuses on combining advanced technology with practical engineering expertise to meet diverse customer"
     },
     {
-      "id": "linkedin-4494109501",
+      "id": "linkedin-4494110851",
       "title": "Project Analyst (Gender) [Open to internal and external applicants]",
-      "company": "UNDP Careers",
+      "company": "International Civil Aviation Organization",
       "location": "Dhaka, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/project-analyst-gender-open-to-internal-and-external-applicants-at-undp-careers-4494109501",
+      "url": "https://bd.linkedin.com/jobs/view/project-analyst-gender-open-to-internal-and-external-applicants-at-international-civil-aviation-organization-4494110851",
       "posted_at": "2026-11-24",
       "regex_job_type": "Fresher job",
       "regex_category": "ITES, Support & Customer Success",
@@ -447,25 +485,6 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "JOB DETAILS Type of contract : Service Contract Level : SC8 Hiring Unit : Social and Human Sciences Sector (SHS) Duty Station : Dhaka Work location : On site Duration of contract : 12 months Hiring open to : External candidates Application deadline (Midnight UTC+6 Time) : 09/12/2026 UNESCO Core Values: Commitment to the Organization, Integrity, Respect for Diversity, Professionalism ORGANIZATIONAL"
-    },
-    {
-      "id": "linkedin-4494110851",
-      "title": "Project Analyst (Gender) [Open to internal and external applicants]",
-      "company": "International Civil Aviation Organization",
-      "location": "Dhaka, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/project-analyst-gender-open-to-internal-and-external-applicants-at-international-civil-aviation-organization-4494110851",
-      "posted_at": "2026-11-24",
-      "regex_job_type": "Fresher job",
-      "regex_category": "ITES, Support & Customer Success",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Job Description Tiered Approach In Line With The Commitment To Safeguard Capacity And Support Personnel Already In The Organization, a Majority Of UNDP UNCDF/UNV Vacancies Are Advertised Using a Tiered Application Process Whereby Tier 0: UNDP/UNCDF/UNV IP staff holding permanent (PA) and fixed-term (FTA) appointments, whose posts will be abolished, or contracts will be terminated or not renewed du"
     },
     {
       "id": "linkedin-4490274434",
@@ -639,6 +658,25 @@
       "description_excerpt": "Job Title: Project Manager Intern Company: Archiotech Location: Hybrid (Dhaka) Job Type: Internship (3 to 6 Months) About the Opportunity Are you looking for an opportunity to build and develop your career in Project Management ? At Archiotech , we are looking for an enthusiastic and detail-oriented Project Manager Intern who wants to learn and gain hands-on experience managing real-world software"
     },
     {
+      "id": "linkedin-4492087047",
+      "title": "Software Engineers & Code Owners - AI Code Licensing Program",
+      "company": "Gramian Consulting",
+      "location": "Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/software-engineers-code-owners-ai-code-licensing-program-at-gramian-consulting-4492087047",
+      "posted_at": "2026-11-18",
+      "regex_job_type": "Fresher job",
+      "regex_category": "AI, Data & Machine Learning",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "About The Opportunity Gramian is participating in an exclusive, invite-only code licensing program with a leading AI lab. The program allows software developers, engineers, and organizations to earn compensation by licensing existing software repositories for AI training and research purposes. This is a non-exclusive licensing opportunity , meaning code owners retain their intellectual property an"
+    },
+    {
       "id": "linkedin-4491836522",
       "title": "Assoc Dir, Software Development",
       "company": "IQVIA",
@@ -677,25 +715,6 @@
       "description_excerpt": "Company Description Universe Soft Tech is a growing technology company focused on building reliable, scalable software solutions for a variety of clients. The team emphasizes modern web technologies, collaborative problem-solving, and continuous learning. Interns at Universe Soft Tech have the opportunity to work closely with experienced developers and gain hands-on experience with real projects. "
     },
     {
-      "id": "linkedin-4492087047",
-      "title": "Software Engineers & Code Owners - AI Code Licensing Program",
-      "company": "Gramian Consulting",
-      "location": "Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/software-engineers-code-owners-ai-code-licensing-program-at-gramian-consulting-4492087047",
-      "posted_at": "2026-11-18",
-      "regex_job_type": "Fresher job",
-      "regex_category": "AI, Data & Machine Learning",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "About The Opportunity Gramian is participating in an exclusive, invite-only code licensing program with a leading AI lab. The program allows software developers, engineers, and organizations to earn compensation by licensing existing software repositories for AI training and research purposes. This is a non-exclusive licensing opportunity , meaning code owners retain their intellectual property an"
-    },
-    {
       "id": "linkedin-4490193765",
       "title": "Administrative Officer - Graphic Design and Technical Support, BRAC Business School (Contractual) - (For BRAC University) - Job ID - 1556652",
       "company": "BRAC University",
@@ -713,25 +732,6 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "BRAC University is looking for Administrative Officer - Graphic Design and Technical Support, BRAC Business School (Contractual) Job Description / Responsibility BRAC University (BRACU) follows a liberal arts approach to education which nurtures fresh ideas and gives new impetus to the field of tertiary education. It ensures a high quality of education and aims to meet the demands of contemporary "
-    },
-    {
-      "id": "linkedin-4481537456",
-      "title": "Technical Support Engineer",
-      "company": "Imou",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/technical-support-engineer-at-imou-4481537456",
-      "posted_at": "2026-11-17",
-      "regex_job_type": "Fresher job",
-      "regex_category": "ITES, Support & Customer Success",
-      "regex_experience_text": "Entry level indicated",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "We are currently searching for a Technical Support Engineer to support our business development in Bangladesh . This is for our Smart Home brand IMOU (Pronounced: I-Moe). 1, Who Are We? IMOU is a global leader in Smart Home segment and we have built a reputation in overseas market as the go to vendor for Smart Security & Smart Home. Set up as a subsidiary of Dahua Group which is the second largest"
     },
     {
       "id": "linkedin-4477348901",
