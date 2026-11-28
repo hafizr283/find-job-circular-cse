@@ -1,8 +1,8 @@
 {
-  "built_at": "2026-11-28T15:53:16+00:00",
+  "built_at": "2026-11-28T22:51:06+00:00",
   "review_version": 1,
-  "dataset_generated_at": "2026-11-28T15:53:16+00:00",
-  "total_jobs": 183,
+  "dataset_generated_at": "2026-11-28T22:51:06+00:00",
+  "total_jobs": 185,
   "needing_review": 134,
   "in_this_batch": 40,
   "remaining_after_batch": 94,
@@ -19,14 +19,14 @@
   ],
   "pending": [
     {
-      "id": "linkedin-4493723220",
-      "title": "Cybersecurity Expert",
-      "company": "ZettaMine Labs Pvt. Ltd.",
-      "location": "Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/cybersecurity-expert-at-zettamine-labs-pvt-ltd-4493723220",
-      "posted_at": "2026-11-23",
+      "id": "linkedin-4495362323",
+      "title": "Junior Embedded Systems Engineer",
+      "company": "Project 2morrow Software Ltd.",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/junior-embedded-systems-engineer-at-project-2morrow-software-ltd-4495362323",
+      "posted_at": "2026-11-28",
       "regex_job_type": "Fresher job",
-      "regex_category": "Cybersecurity & Risk",
+      "regex_category": "Cloud, Infrastructure & DevOps",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -39,14 +39,14 @@
       "description_excerpt": ""
     },
     {
-      "id": "linkedin-4492884864",
-      "title": "Flutter Developer (Female)",
-      "company": "CSN Bangladesh Ltd",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/flutter-developer-female-at-csn-bangladesh-ltd-4492884864",
-      "posted_at": "2026-11-21",
+      "id": "linkedin-4493723220",
+      "title": "Cybersecurity Expert",
+      "company": "ZettaMine Labs Pvt. Ltd.",
+      "location": "Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/cybersecurity-expert-at-zettamine-labs-pvt-ltd-4493723220",
+      "posted_at": "2026-11-23",
       "regex_job_type": "Fresher job",
-      "regex_category": "Software Development & Engineering",
+      "regex_category": "Cybersecurity & Risk",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -97,26 +97,6 @@
         "title bundles several unrelated roles"
       ],
       "description_excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The "
-    },
-    {
-      "id": "linkedin-4481537456",
-      "title": "Technical Support Engineer",
-      "company": "Imou",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/technical-support-engineer-at-imou-4481537456",
-      "posted_at": "2026-11-17",
-      "regex_job_type": "Fresher job",
-      "regex_category": "ITES, Support & Customer Success",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "company not in the reputation registry",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
     },
     {
       "id": "linkedin-4490293766",
@@ -563,6 +543,25 @@
       "description_excerpt": "প্রতিষ্ঠান: মনের খবর কর্মস্থল: মগবাজার, ঢাকা চাকরির ধরন: Full-time স্যলারি- অভিজ্ঞতা ও যোগ্যতা অনুযায়ী আলোচনা সাপেক্ষে প্রতিষ্ঠান পরিচিতি: মনের খবর একটি মানসিক স্বাস্থ্যবিষয়ক প্রতিষ্ঠান। প্রধান দায়িত্বসমূহ (Core Responsibilities): * Live Streaming (Zoom, Google Meet, OBS Studio, StreamYard, etc.) * Hardware troubleshooting and maintenance * Live broadcast management, Overlay setup and management *"
     },
     {
+      "id": "linkedin-4489388792",
+      "title": "Strategy & Value Consultant - Data Analyst",
+      "company": "Optimizely",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/strategy-value-consultant-data-analyst-at-optimizely-4489388792",
+      "posted_at": "2026-11-15",
+      "regex_job_type": "Fresher job",
+      "regex_category": "AI, Data & Machine Learning",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
       "id": "linkedin-4493107194",
       "title": "Cyber Security Specialist",
       "company": "Cyber Avenzor",
@@ -715,6 +714,25 @@
       "description_excerpt": "Company Description Universe Soft Tech is a growing technology company focused on building reliable, scalable software solutions for a variety of clients. The team emphasizes modern web technologies, collaborative problem-solving, and continuous learning. Interns at Universe Soft Tech have the opportunity to work closely with experienced developers and gain hands-on experience with real projects. "
     },
     {
+      "id": "linkedin-4481537456",
+      "title": "Technical Support Engineer",
+      "company": "Imou",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/technical-support-engineer-at-imou-4481537456",
+      "posted_at": "2026-11-17",
+      "regex_job_type": "Fresher job",
+      "regex_category": "ITES, Support & Customer Success",
+      "regex_experience_text": "Entry level indicated",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "We are currently searching for a Technical Support Engineer to support our business development in Bangladesh . This is for our Smart Home brand IMOU (Pronounced: I-Moe). 1, Who Are We? IMOU is a global leader in Smart Home segment and we have built a reputation in overseas market as the go to vendor for Smart Security & Smart Home. Set up as a subsidiary of Dahua Group which is the second largest"
+    },
+    {
       "id": "linkedin-4490193765",
       "title": "Administrative Officer - Graphic Design and Technical Support, BRAC Business School (Contractual) - (For BRAC University) - Job ID - 1556652",
       "company": "BRAC University",
@@ -770,25 +788,6 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "Back to all opportunities JOB OPPORTUNITY: Robotics & Automation Computer Vision & Robotics Engineer Rajshahi, Bangladesh (Onsite) Full-time 08:00 – 17:00 (BST) Onsite 2 Openings Apply for This Role About WorkSprout WorkSprout is a deep-tech engineering and design partner across twelve practice areas — TinyML & Edge AI, Custom AI Development, AI Automation & Agents, Data Engineering & Collection, "
-    },
-    {
-      "id": "linkedin-4490611094",
-      "title": "UI/UX Designer Intern",
-      "company": "Crevio - UX/UI Design Agency for Startups",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/ui-ux-designer-intern-at-crevio-ux-ui-design-agency-for-startups-4490611094",
-      "posted_at": "2026-11-16",
-      "regex_job_type": "Internship",
-      "regex_category": "Product, Design & UI/UX",
-      "regex_experience_text": "Seniority level Entry level",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Company Description Crevio is a full-service design agency focused on supporting startups and creative teams with high-impact digital products. The agency specializes in UI/UX design, web development, and branding, delivering conversion-driven solutions that turn ideas into measurable results. Crevio provides end-to-end product design, design systems, brand identity, and investor decks, helping cl"
     }
   ]
 }
