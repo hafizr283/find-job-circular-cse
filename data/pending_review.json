@@ -1,11 +1,11 @@
 {
-  "built_at": "2026-11-29T19:34:04+00:00",
+  "built_at": "2026-11-30T03:15:55+00:00",
   "review_version": 1,
-  "dataset_generated_at": "2026-11-29T19:34:04+00:00",
-  "total_jobs": 191,
-  "needing_review": 138,
+  "dataset_generated_at": "2026-11-30T03:15:55+00:00",
+  "total_jobs": 193,
+  "needing_review": 147,
   "in_this_batch": 40,
-  "remaining_after_batch": 98,
+  "remaining_after_batch": 107,
   "valid_categories": [
     "Software Development & Engineering",
     "AI, Data & Machine Learning",
@@ -60,10 +60,10 @@
     },
     {
       "id": "linkedin-4493723220",
-      "title": "Cybersecurity Expert",
+      "title": "[2F40IKXE] Cybersecurity Expert",
       "company": "ZettaMine Labs Pvt. Ltd.",
       "location": "Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/cybersecurity-expert-at-zettamine-labs-pvt-ltd-4493723220",
+      "url": "https://bd.linkedin.com/jobs/view/2f40ikxe-cybersecurity-expert-at-zettamine-labs-pvt-ltd-4493723220",
       "posted_at": "2026-11-23",
       "regex_job_type": "Fresher job",
       "regex_category": "Cybersecurity & Risk",
@@ -139,6 +139,26 @@
       "description_excerpt": ""
     },
     {
+      "id": "linkedin-4491120172",
+      "title": "Software Engineer",
+      "company": "TransMedia Inc.",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/software-engineer-at-transmedia-inc-4491120172",
+      "posted_at": "2026-11-17",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Software Development & Engineering",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
       "id": "linkedin-4490293766",
       "title": "Full-Stack Software Engineer (UI and Backend)",
       "company": "Sheba Technologies Limited",
@@ -179,14 +199,54 @@
       "description_excerpt": ""
     },
     {
-      "id": "linkedin-4488755952",
-      "title": "IT Support Executive",
-      "company": "Offshore Information Technologies Ltd",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/it-support-executive-at-offshore-information-technologies-ltd-4488755952",
-      "posted_at": "2026-11-08",
+      "id": "linkedin-4489214121",
+      "title": "Database Administrator",
+      "company": "Schertech • The All-in-one MES Platform",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/database-administrator-at-schertech-%E2%80%A2-the-all-in-one-mes-platform-4489214121",
+      "posted_at": "2026-11-11",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Cloud, Infrastructure & DevOps",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
+      "id": "linkedin-4488310326",
+      "title": "Technical Support Engineer - xCloud Hosting (Night Shift)",
+      "company": "Startise",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/technical-support-engineer-xcloud-hosting-night-shift-at-startise-4488310326",
+      "posted_at": "2026-11-10",
       "regex_job_type": "Fresher job",
       "regex_category": "ITES, Support & Customer Success",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
+      "id": "linkedin-4488778024",
+      "title": "System Administrator (SCCM)",
+      "company": "Gildan",
+      "location": "Gulshan, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/system-administrator-sccm-at-gildan-4488778024",
+      "posted_at": "2026-11-08",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Cloud, Infrastructure & DevOps",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -239,6 +299,26 @@
       "description_excerpt": ""
     },
     {
+      "id": "linkedin-4486829584",
+      "title": "Database Administrator",
+      "company": "DGePay Services Limited",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/database-administrator-at-dgepay-services-limited-4486829584",
+      "posted_at": "2026-11-03",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Cloud, Infrastructure & DevOps",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
       "id": "linkedin-4484411975",
       "title": "DevOps Engineer (Junior / Mid-Level)",
       "company": "Newroz Technologies Limited",
@@ -259,14 +339,14 @@
       "description_excerpt": ""
     },
     {
-      "id": "linkedin-4489456466",
-      "title": "WordPress & Elementor Developer Intern (Full Time)",
+      "id": "linkedin-4489455498",
+      "title": "UI/UX Designer (Full-Time)",
       "company": "Razib Marketing",
       "location": "Savar Cantonment, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/wordpress-elementor-developer-intern-full-time-at-razib-marketing-4489456466",
+      "url": "https://bd.linkedin.com/jobs/view/ui-ux-designer-full-time-at-razib-marketing-4489455498",
       "posted_at": "2026-10-16",
-      "regex_job_type": "Internship",
-      "regex_category": "Freelance & Niche Tech",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Product, Design & UI/UX",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -279,14 +359,14 @@
       "description_excerpt": ""
     },
     {
-      "id": "linkedin-4489455498",
-      "title": "UI/UX Designer (Full-Time)",
-      "company": "Razib Marketing",
-      "location": "Savar Cantonment, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/ui-ux-designer-full-time-at-razib-marketing-4489455498",
-      "posted_at": "2026-10-16",
+      "id": "linkedin-4462774205",
+      "title": "Computer Vision & Robotics Engineer",
+      "company": "Worksprout",
+      "location": "Rajshahi, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/computer-vision-robotics-engineer-at-worksprout-4462774205",
+      "posted_at": "2026-09-03",
       "regex_job_type": "Fresher job",
-      "regex_category": "Product, Design & UI/UX",
+      "regex_category": "AI, Data & Machine Learning",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -471,44 +551,6 @@
       "description_excerpt": "Applomo is hiring a part-time Cybersecurity Trainer to deliver practical online training. The role is remote within Bangladesh, with preference for candidates based in Dhaka. Show more Show less Seniority level Entry level Employment type Full-time Industries IT Services and IT Consulting Referrals increase your chances of interviewing at Applomo by 2x See who you know"
     },
     {
-      "id": "linkedin-4494109501",
-      "title": "Project Analyst (Gender) [Open to internal and external applicants]",
-      "company": "UNDP Careers",
-      "location": "Dhaka, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/project-analyst-gender-open-to-internal-and-external-applicants-at-undp-careers-4494109501",
-      "posted_at": "2026-11-24",
-      "regex_job_type": "Fresher job",
-      "regex_category": "ITES, Support & Customer Success",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Job Description Tiered Approach In Line With The Commitment To Safeguard Capacity And Support Personnel Already In The Organization, a Majority Of UNDP UNCDF/UNV Vacancies Are Advertised Using a Tiered Application Process Whereby Tier 0: UNDP/UNCDF/UNV IP staff holding permanent (PA) and fixed-term (FTA) appointments, whose posts will be abolished, or contracts will be terminated or not renewed du"
-    },
-    {
-      "id": "linkedin-4494110851",
-      "title": "Project Analyst (Gender) [Open to internal and external applicants]",
-      "company": "International Civil Aviation Organization",
-      "location": "Dhaka, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/project-analyst-gender-open-to-internal-and-external-applicants-at-international-civil-aviation-organization-4494110851",
-      "posted_at": "2026-11-24",
-      "regex_job_type": "Fresher job",
-      "regex_category": "ITES, Support & Customer Success",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Job Description Tiered Approach In Line With The Commitment To Safeguard Capacity And Support Personnel Already In The Organization, a Majority Of UNDP UNCDF/UNV Vacancies Are Advertised Using a Tiered Application Process Whereby Tier 0: UNDP/UNCDF/UNV IP staff holding permanent (PA) and fixed-term (FTA) appointments, whose posts will be abolished, or contracts will be terminated or not renewed du"
-    },
-    {
       "id": "linkedin-4493792700",
       "title": "Game Developer",
       "company": "Job Vacancy in Bangladesh",
@@ -547,6 +589,44 @@
       "description_excerpt": "Company Description SHARK Ltd. is an engineering solution provider specializing in HVAC, power, and IT-related services and solutions. The company delivers original branded products sourced from Europe, the USA, Canada, Australia, and Asia, ensuring quality and reliability for clients. SHARK Ltd. focuses on combining advanced technology with practical engineering expertise to meet diverse customer"
     },
     {
+      "id": "linkedin-4494109501",
+      "title": "Project Analyst (Gender) [Open to internal and external applicants]",
+      "company": "UNDP Careers",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/project-analyst-gender-open-to-internal-and-external-applicants-at-undp-careers-4494109501",
+      "posted_at": "2026-11-24",
+      "regex_job_type": "Fresher job",
+      "regex_category": "ITES, Support & Customer Success",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "Job Description Tiered Approach In Line With The Commitment To Safeguard Capacity And Support Personnel Already In The Organization, a Majority Of UNDP UNCDF/UNV Vacancies Are Advertised Using a Tiered Application Process Whereby Tier 0: UNDP/UNCDF/UNV IP staff holding permanent (PA) and fixed-term (FTA) appointments, whose posts will be abolished, or contracts will be terminated or not renewed du"
+    },
+    {
+      "id": "linkedin-4494110851",
+      "title": "Project Analyst (Gender) [Open to internal and external applicants]",
+      "company": "International Civil Aviation Organization",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/project-analyst-gender-open-to-internal-and-external-applicants-at-international-civil-aviation-organization-4494110851",
+      "posted_at": "2026-11-24",
+      "regex_job_type": "Fresher job",
+      "regex_category": "ITES, Support & Customer Success",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "Job Description Tiered Approach In Line With The Commitment To Safeguard Capacity And Support Personnel Already In The Organization, a Majority Of UNDP UNCDF/UNV Vacancies Are Advertised Using a Tiered Application Process Whereby Tier 0: UNDP/UNCDF/UNV IP staff holding permanent (PA) and fixed-term (FTA) appointments, whose posts will be abolished, or contracts will be terminated or not renewed du"
+    },
+    {
       "id": "linkedin-4492909229",
       "title": "National Project Officer/ Associate (Natural, Social and Human Sciences)",
       "company": "UNESCO Dhaka",
@@ -583,6 +663,25 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "𝐖𝐞 𝐀𝐫𝐞 𝐇𝐢𝐫𝐢𝐧𝐠 𝐂𝐥𝐢𝐞𝐧𝐭 𝐒𝐮𝐜𝐜𝐞𝐬𝐬 𝐄𝐱𝐞𝐜𝐮𝐭𝐢𝐯𝐞 Employment type: Full-time Workplace: On-site Experience: Freshers & experienced Location: Banasree, Dhaka Vacancies: 10 Probation Period: 6 Months About the opportunity Beuptech Agency is looking for motivated and confident individuals to join our team as Foreign Communication Executives. This role offers an opportunity to work with international clients, de"
+    },
+    {
+      "id": "linkedin-4488618524",
+      "title": "Customer Success Specialist",
+      "company": "BPO Homes Inc",
+      "location": "Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/customer-success-specialist-at-bpo-homes-inc-4488618524",
+      "posted_at": "2026-11-10",
+      "regex_job_type": "Fresher job",
+      "regex_category": "ITES, Support & Customer Success",
+      "regex_experience_text": "Seniority level Entry level",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "salary",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "Company Description BPO Homes Inc. is a Real Estate Brokerage and Technology company geared at helping agents grow their business. What you’ll do Take over newly closed clients and guide them through onboarding and their first steps Respond to client questions by phone and email Check in regularly and track each client’s progress Spot clients who are struggling or at risk of leaving, and reach out"
     },
     {
       "id": "linkedin-4493158349",
@@ -642,44 +741,6 @@
       "description_excerpt": ""
     },
     {
-      "id": "linkedin-4488618524",
-      "title": "Customer Success Specialist",
-      "company": "BPO Homes Inc",
-      "location": "Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/customer-success-specialist-at-bpo-homes-inc-4488618524",
-      "posted_at": "2026-11-10",
-      "regex_job_type": "Fresher job",
-      "regex_category": "ITES, Support & Customer Success",
-      "regex_experience_text": "Seniority level Entry level",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "salary",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Company Description BPO Homes Inc. is a Real Estate Brokerage and Technology company geared at helping agents grow their business. What you’ll do Take over newly closed clients and guide them through onboarding and their first steps Respond to client questions by phone and email Check in regularly and track each client’s progress Spot clients who are struggling or at risk of leaving, and reach out"
-    },
-    {
-      "id": "linkedin-4493107194",
-      "title": "Cyber Security Specialist",
-      "company": "Cyber Avenzor",
-      "location": "Chattogram, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/cyber-security-specialist-at-cyber-avenzor-4493107194",
-      "posted_at": "2026-11-21",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Cybersecurity & Risk",
-      "regex_experience_text": "Seniority level Entry level",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Company Description Cyber Avenzor is a cybersecurity-focused agency dedicated to helping businesses and digital professionals strengthen their overall security posture. The organization specializes in identifying vulnerabilities, investigating security incidents, and protecting websites, web applications, and digital assets. Core service areas include cybersecurity assessments, website security, p"
-    },
-    {
       "id": "linkedin-4483237904",
       "title": "Full Stack Developer",
       "company": "Lab3",
@@ -699,91 +760,34 @@
       "description_excerpt": "Lab3 is looking for a sharp, adaptable Full-Stack Developer who thrives in fast-moving environments and knows how to ship features without cutting corners. You'll work across our stack — React, Vite, Node.js, and Firebase/Firestore — building and iterating on products that matter. This isn't a role where you sit back and wait for specs. You'll need strong judgment, the ability to context-switch be"
     },
     {
-      "id": "linkedin-4447245601",
-      "title": "Salesforce Technical Consultant – Interns (Paid) – Onsite",
-      "company": "GFGG IT Solutions",
-      "location": "Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/salesforce-technical-consultant-%E2%80%93-interns-paid-%E2%80%93-onsite-at-gfgg-it-solutions-4447245601",
-      "posted_at": "2026-07-31",
-      "regex_job_type": "Internship",
-      "regex_category": "Software Development & Engineering",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Paid internship",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
-      "id": "linkedin-4491919322",
-      "title": "React & AI Application Developer",
-      "company": "PEN Group",
-      "location": "Chattogram, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/react-ai-application-developer-at-pen-group-4491919322",
-      "posted_at": "2026-11-20",
-      "regex_job_type": "Fresher job",
-      "regex_category": "AI, Data & Machine Learning",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
-      "id": "linkedin-4489767973",
-      "title": "Project Manager Intern",
-      "company": "ArchioTech",
-      "location": "Khilkhet Thana, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/project-manager-intern-at-archiotech-4489767973",
-      "posted_at": "2026-11-16",
-      "regex_job_type": "Internship",
-      "regex_category": "Product, Design & UI/UX",
-      "regex_experience_text": "Entry level indicated",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Job Title: Project Manager Intern Company: Archiotech Location: Hybrid (Dhaka) Job Type: Internship (3 to 6 Months) About the Opportunity Are you looking for an opportunity to build and develop your career in Project Management ? At Archiotech , we are looking for an enthusiastic and detail-oriented Project Manager Intern who wants to learn and gain hands-on experience managing real-world software"
-    },
-    {
-      "id": "linkedin-4492087047",
-      "title": "Software Engineers & Code Owners - AI Code Licensing Program",
-      "company": "Gramian Consulting",
-      "location": "Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/software-engineers-code-owners-ai-code-licensing-program-at-gramian-consulting-4492087047",
-      "posted_at": "2026-11-18",
-      "regex_job_type": "Fresher job",
-      "regex_category": "AI, Data & Machine Learning",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "About The Opportunity Gramian is participating in an exclusive, invite-only code licensing program with a leading AI lab. The program allows software developers, engineers, and organizations to earn compensation by licensing existing software repositories for AI training and research purposes. This is a non-exclusive licensing opportunity , meaning code owners retain their intellectual property an"
-    },
-    {
-      "id": "linkedin-4491836522",
-      "title": "Assoc Dir, Software Development",
-      "company": "IQVIA",
+      "id": "linkedin-4489245819",
+      "title": "Technical Writer II",
+      "company": "Optimizely",
       "location": "Dhaka, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/assoc-dir-software-development-at-iqvia-4491836522",
-      "posted_at": "2026-11-18",
+      "url": "https://bd.linkedin.com/jobs/view/technical-writer-ii-at-optimizely-4489245819",
+      "posted_at": "2026-11-12",
       "regex_job_type": "Fresher job",
-      "regex_category": "Software Development & Engineering",
+      "regex_category": "Freelance & Niche Tech",
       "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
+      "id": "linkedin-4493107194",
+      "title": "Cyber Security Specialist",
+      "company": "Cyber Avenzor",
+      "location": "Chattogram, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/cyber-security-specialist-at-cyber-avenzor-4493107194",
+      "posted_at": "2026-11-21",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Cybersecurity & Risk",
+      "regex_experience_text": "Seniority level Entry level",
       "regex_experience_years_min": null,
       "regex_posting_status": "open",
       "pay_text": "Pay not stated",
@@ -791,7 +795,7 @@
         "no experience floor parsed from the description",
         "company not in the reputation registry"
       ],
-      "description_excerpt": "Role Summary We are hiring a Senior AWS DevOps Engineer to own, secure, and scale the infrastructure for our Orchestrated Analytics SaaS platform. This role bridges application development and operations—focusing on building bulletproof CI/CD pipelines , managing Kubernetes clusters, driving Terraform automation, and embedding DevSecOps security layers. Technical Profile Matrix Primary Cloud (Must"
+      "description_excerpt": "Company Description Cyber Avenzor is a cybersecurity-focused agency dedicated to helping businesses and digital professionals strengthen their overall security posture. The organization specializes in identifying vulnerabilities, investigating security incidents, and protecting websites, web applications, and digital assets. Core service areas include cybersecurity assessments, website security, p"
     }
   ]
 }
