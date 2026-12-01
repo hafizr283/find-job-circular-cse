@@ -1,11 +1,11 @@
 {
-  "built_at": "2026-11-30T19:25:09+00:00",
+  "built_at": "2026-12-01T10:24:49+00:00",
   "review_version": 1,
-  "dataset_generated_at": "2026-11-30T19:25:09+00:00",
-  "total_jobs": 192,
-  "needing_review": 140,
+  "dataset_generated_at": "2026-12-01T10:24:49+00:00",
+  "total_jobs": 189,
+  "needing_review": 139,
   "in_this_batch": 40,
-  "remaining_after_batch": 100,
+  "remaining_after_batch": 99,
   "valid_categories": [
     "Software Development & Engineering",
     "AI, Data & Machine Learning",
@@ -18,6 +18,26 @@
     "Other CSE"
   ],
   "pending": [
+    {
+      "id": "linkedin-4496718095",
+      "title": "Baker Technical Support, Bangladesh",
+      "company": "Lesaffre",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/baker-technical-support-bangladesh-at-lesaffre-4496718095",
+      "posted_at": "2026-12-01",
+      "regex_job_type": "Fresher job",
+      "regex_category": "ITES, Support & Customer Success",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
     {
       "id": "linkedin-4495607202",
       "title": "Network And System Administrator (Mid/Junior)",
@@ -59,6 +79,26 @@
       "description_excerpt": ""
     },
     {
+      "id": "linkedin-4494162283",
+      "title": "UI/UX Designer",
+      "company": "WPP Production",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/ui-ux-designer-at-wpp-production-4494162283",
+      "posted_at": "2026-11-24",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Product, Design & UI/UX",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
       "id": "linkedin-4493723220",
       "title": "[2F40IKXE] Cybersecurity Expert",
       "company": "ZettaMine Labs Pvt. Ltd.",
@@ -79,14 +119,14 @@
       "description_excerpt": ""
     },
     {
-      "id": "linkedin-4492784206",
-      "title": "Junior Cybersecurity Analyst - AI Evaluation (Non-US)",
-      "company": "Braintrust",
-      "location": "Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/junior-cybersecurity-analyst-ai-evaluation-non-us-at-braintrust-4492784206",
-      "posted_at": "2026-11-20",
+      "id": "linkedin-4492884864",
+      "title": "Flutter Developer (Female)",
+      "company": "CSN Bangladesh Ltd",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/flutter-developer-female-at-csn-bangladesh-ltd-4492884864",
+      "posted_at": "2026-11-21",
       "regex_job_type": "Fresher job",
-      "regex_category": "Cybersecurity & Risk",
+      "regex_category": "Software Development & Engineering",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -119,6 +159,26 @@
       "description_excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The "
     },
     {
+      "id": "linkedin-4492784206",
+      "title": "Junior Cybersecurity Analyst - AI Evaluation (Non-US)",
+      "company": "Braintrust",
+      "location": "Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/junior-cybersecurity-analyst-ai-evaluation-non-us-at-braintrust-4492784206",
+      "posted_at": "2026-11-20",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Cybersecurity & Risk",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
       "id": "linkedin-4490256530",
       "title": "Mobile App Developer - Android",
       "company": "NEXT Ventures",
@@ -127,6 +187,46 @@
       "posted_at": "2026-11-18",
       "regex_job_type": "Fresher job",
       "regex_category": "Software Development & Engineering",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
+      "id": "linkedin-4492087047",
+      "title": "Software Engineers & Code Owners - AI Code Licensing Program",
+      "company": "Gramian Consulting",
+      "location": "Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/software-engineers-code-owners-ai-code-licensing-program-at-gramian-consulting-4492087047",
+      "posted_at": "2026-11-18",
+      "regex_job_type": "Fresher job",
+      "regex_category": "AI, Data & Machine Learning",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
+      "id": "linkedin-4481537456",
+      "title": "Technical Support Engineer",
+      "company": "Imou",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/technical-support-engineer-at-imou-4481537456",
+      "posted_at": "2026-11-17",
+      "regex_job_type": "Fresher job",
+      "regex_category": "ITES, Support & Customer Success",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -299,14 +399,14 @@
       "description_excerpt": ""
     },
     {
-      "id": "linkedin-4481158660",
-      "title": "Security Software Engineer",
+      "id": "linkedin-4481171145",
+      "title": "Customer Success Specialist",
       "company": "Pipeline Co., Ltd.",
       "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/security-software-engineer-at-pipeline-co-ltd-4481158660",
+      "url": "https://bd.linkedin.com/jobs/view/customer-success-specialist-at-pipeline-co-ltd-4481171145",
       "posted_at": "2026-10-22",
       "regex_job_type": "Fresher job",
-      "regex_category": "Software Development & Engineering",
+      "regex_category": "ITES, Support & Customer Success",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -436,6 +536,25 @@
       "description_excerpt": "🚀 We’re Hiring: Full Stack & AI Engineer (Full-Time | Hybrid) HyperOdd is a US-based Web3 x AI startup building cutting-edge autonomous agents and data-driven infrastructure for the modern financial industry.We are lo oking for a Full Stack & AI Engineer to join our team. If you enjoy shipping features and building practical AI-driven tools like RAG systems, dynamic interfaces, and custom workflow"
     },
     {
+      "id": "linkedin-4495992057",
+      "title": "AI & ML Engineer",
+      "company": "Code Logic AI",
+      "location": "Dinajpur, Rangpur Division, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/ai-ml-engineer-at-code-logic-ai-4495992057",
+      "posted_at": "2026-12-01",
+      "regex_job_type": "Fresher job",
+      "regex_category": "AI, Data & Machine Learning",
+      "regex_experience_text": "Seniority level Entry level",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "Company Description Code Logic AI is a technology-focused brand dedicated to software development, programming, and innovation in emerging technologies. The organization builds software applications, creates programming tutorials, and shares practical knowledge about software development with a global audience. Code Logic AI places strong emphasis on Python, Java, problem solving, and modern softw"
+    },
+    {
       "id": "linkedin-4492892223",
       "title": "React & Django Developer Intern",
       "company": "Ricbond",
@@ -472,6 +591,25 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "This job is provided by apna.co Job Description: IT Executive - Chemist Box Private Limited. About Chemist Box Private Limited: Chemist Box Private Limited, a prominent multi-outlet retail pharmacy chain in Bihar, With 16-17 physical stores. Position: IT Executive Location: Patna Objectives Of This Role Maintain essential IT operations, including operating systems, security tools, applications, se"
+    },
+    {
+      "id": "linkedin-4496066406",
+      "title": "AI and Machine Learning Engineer",
+      "company": "US-Bangla Airlines Ltd.",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/ai-and-machine-learning-engineer-at-us-bangla-airlines-ltd-4496066406",
+      "posted_at": "2026-11-29",
+      "regex_job_type": "Fresher job",
+      "regex_category": "AI, Data & Machine Learning",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
     },
     {
       "id": "linkedin-4494616590",
@@ -529,25 +667,6 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "Applomo is hiring a part-time Cybersecurity Trainer to deliver practical online training. The role is remote within Bangladesh, with preference for candidates based in Dhaka. Show more Show less Seniority level Entry level Employment type Full-time Industries IT Services and IT Consulting Referrals increase your chances of interviewing at Applomo by 2x See who you know"
-    },
-    {
-      "id": "linkedin-4494109501",
-      "title": "Project Analyst (Gender) [Open to internal and external applicants]",
-      "company": "UNDP Careers",
-      "location": "Dhaka, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/project-analyst-gender-open-to-internal-and-external-applicants-at-undp-careers-4494109501",
-      "posted_at": "2026-11-24",
-      "regex_job_type": "Fresher job",
-      "regex_category": "ITES, Support & Customer Success",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Job Description Tiered Approach In Line With The Commitment To Safeguard Capacity And Support Personnel Already In The Organization, a Majority Of UNDP UNCDF/UNV Vacancies Are Advertised Using a Tiered Application Process Whereby Tier 0: UNDP/UNCDF/UNV IP staff holding permanent (PA) and fixed-term (FTA) appointments, whose posts will be abolished, or contracts will be terminated or not renewed du"
     },
     {
       "id": "linkedin-4493792700",
@@ -626,72 +745,15 @@
       "description_excerpt": "JOB DETAILS Type of contract : Service Contract Level : SC8 Hiring Unit : Social and Human Sciences Sector (SHS) Duty Station : Dhaka Work location : On site Duration of contract : 12 months Hiring open to : External candidates Application deadline (Midnight UTC+6 Time) : 09/12/2026 UNESCO Core Values: Commitment to the Organization, Integrity, Respect for Diversity, Professionalism ORGANIZATIONAL"
     },
     {
-      "id": "linkedin-4490274434",
-      "title": "Customer Success Executive",
-      "company": "Beuptech Agency",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/customer-success-executive-at-beuptech-agency-4490274434",
-      "posted_at": "2026-11-16",
-      "regex_job_type": "Fresher job",
-      "regex_category": "ITES, Support & Customer Success",
-      "regex_experience_text": "Entry level indicated",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Salary: BDT 18,500",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "𝐖𝐞 𝐀𝐫𝐞 𝐇𝐢𝐫𝐢𝐧𝐠 𝐂𝐥𝐢𝐞𝐧𝐭 𝐒𝐮𝐜𝐜𝐞𝐬𝐬 𝐄𝐱𝐞𝐜𝐮𝐭𝐢𝐯𝐞 Employment type: Full-time Workplace: On-site Experience: Freshers & experienced Location: Banasree, Dhaka Vacancies: 10 Probation Period: 6 Months About the opportunity Beuptech Agency is looking for motivated and confident individuals to join our team as Foreign Communication Executives. This role offers an opportunity to work with international clients, de"
-    },
-    {
-      "id": "linkedin-4488618524",
-      "title": "Customer Success Specialist",
-      "company": "BPO Homes Inc",
-      "location": "Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/customer-success-specialist-at-bpo-homes-inc-4488618524",
-      "posted_at": "2026-11-10",
-      "regex_job_type": "Fresher job",
-      "regex_category": "ITES, Support & Customer Success",
-      "regex_experience_text": "Seniority level Entry level",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "salary",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Company Description BPO Homes Inc. is a Real Estate Brokerage and Technology company geared at helping agents grow their business. What you’ll do Take over newly closed clients and guide them through onboarding and their first steps Respond to client questions by phone and email Check in regularly and track each client’s progress Spot clients who are struggling or at risk of leaving, and reach out"
-    },
-    {
-      "id": "linkedin-4493158349",
-      "title": "Network and System Engineer",
-      "company": "NeuraTech Ltd.",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/network-and-system-engineer-at-neuratech-ltd-4493158349",
-      "posted_at": "2026-11-22",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Cloud, Infrastructure & DevOps",
-      "regex_experience_text": "Seniority level Entry level",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "🚀 We're Hiring: Network & System Administrator (Junior/Mid-Level) Join NeuraTech Ltd. and become part of a growing technology team dedicated to building secure, reliable, and scalable IT infrastructure. Key Responsibilities ✅ Manage and maintain Windows/Linux servers and network infrastructure ✅ Monitor system performance, security, and availability ✅ Configure and troubleshoot routers, switches, "
-    },
-    {
-      "id": "linkedin-4493185122",
-      "title": "Technical Support Officer",
-      "company": "Mental Health :)",
+      "id": "linkedin-4494109501",
+      "title": "Project Analyst (Gender) [Open to internal and external applicants]",
+      "company": "UNDP Careers",
       "location": "Dhaka, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/technical-support-officer-at-mental-health-4493185122",
-      "posted_at": "2026-11-22",
+      "url": "https://bd.linkedin.com/jobs/view/project-analyst-gender-open-to-internal-and-external-applicants-at-undp-careers-4494109501",
+      "posted_at": "2026-11-24",
       "regex_job_type": "Fresher job",
       "regex_category": "ITES, Support & Customer Success",
-      "regex_experience_text": "Seniority level Entry level",
+      "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "open",
       "pay_text": "Pay not stated",
@@ -699,7 +761,7 @@
         "no experience floor parsed from the description",
         "company not in the reputation registry"
       ],
-      "description_excerpt": "প্রতিষ্ঠান: মনের খবর কর্মস্থল: মগবাজার, ঢাকা চাকরির ধরন: Full-time স্যলারি- অভিজ্ঞতা ও যোগ্যতা অনুযায়ী আলোচনা সাপেক্ষে প্রতিষ্ঠান পরিচিতি: মনের খবর একটি মানসিক স্বাস্থ্যবিষয়ক প্রতিষ্ঠান। প্রধান দায়িত্বসমূহ (Core Responsibilities): * Live Streaming (Zoom, Google Meet, OBS Studio, StreamYard, etc.) * Hardware troubleshooting and maintenance * Live broadcast management, Overlay setup and management *"
+      "description_excerpt": "Job Description Tiered Approach In Line With The Commitment To Safeguard Capacity And Support Personnel Already In The Organization, a Majority Of UNDP UNCDF/UNV Vacancies Are Advertised Using a Tiered Application Process Whereby Tier 0: UNDP/UNCDF/UNV IP staff holding permanent (PA) and fixed-term (FTA) appointments, whose posts will be abolished, or contracts will be terminated or not renewed du"
     },
     {
       "id": "linkedin-4489388792",
@@ -738,63 +800,6 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "Lab3 is looking for a sharp, adaptable Full-Stack Developer who thrives in fast-moving environments and knows how to ship features without cutting corners. You'll work across our stack — React, Vite, Node.js, and Firebase/Firestore — building and iterating on products that matter. This isn't a role where you sit back and wait for specs. You'll need strong judgment, the ability to context-switch be"
-    },
-    {
-      "id": "linkedin-4493107194",
-      "title": "Cyber Security Specialist",
-      "company": "Cyber Avenzor",
-      "location": "Chattogram, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/cyber-security-specialist-at-cyber-avenzor-4493107194",
-      "posted_at": "2026-11-21",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Cybersecurity & Risk",
-      "regex_experience_text": "Seniority level Entry level",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Company Description Cyber Avenzor is a cybersecurity-focused agency dedicated to helping businesses and digital professionals strengthen their overall security posture. The organization specializes in identifying vulnerabilities, investigating security incidents, and protecting websites, web applications, and digital assets. Core service areas include cybersecurity assessments, website security, p"
-    },
-    {
-      "id": "linkedin-4477348901",
-      "title": "Embedded Systems & SBC Engineer",
-      "company": "Worksprout",
-      "location": "Rajshahi, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/embedded-systems-sbc-engineer-at-worksprout-4477348901",
-      "posted_at": "2026-10-16",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Software Development & Engineering",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Salary negotiable",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Back to all opportunities JOB OPPORTUNITY: Hardware & IoT Embedded Systems & SBC Engineer Rajshahi, Bangladesh (Onsite) Full-time 08:00 – 17:00 (BST) Onsite 2 Openings Apply for This Role About WorkSprout WorkSprout is a deep-tech engineering and design partner across twelve practice areas — TinyML & Edge AI, Custom AI Development, AI Automation & Agents, Data Engineering & Collection, IoT Solutio"
-    },
-    {
-      "id": "linkedin-4491919322",
-      "title": "React & AI Application Developer",
-      "company": "PEN Group",
-      "location": "Chattogram, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/react-ai-application-developer-at-pen-group-4491919322",
-      "posted_at": "2026-11-20",
-      "regex_job_type": "Fresher job",
-      "regex_category": "AI, Data & Machine Learning",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
     }
   ]
 }
