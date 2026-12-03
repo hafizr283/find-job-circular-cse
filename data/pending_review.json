@@ -1,11 +1,11 @@
 {
-  "built_at": "2026-12-02T09:32:31+00:00",
+  "built_at": "2026-12-03T13:43:45+00:00",
   "review_version": 1,
-  "dataset_generated_at": "2026-12-02T09:32:31+00:00",
-  "total_jobs": 186,
-  "needing_review": 138,
+  "dataset_generated_at": "2026-12-03T13:43:45+00:00",
+  "total_jobs": 179,
+  "needing_review": 132,
   "in_this_batch": 40,
-  "remaining_after_batch": 98,
+  "remaining_after_batch": 92,
   "valid_categories": [
     "Software Development & Engineering",
     "AI, Data & Machine Learning",
@@ -18,6 +18,67 @@
     "Other CSE"
   ],
   "pending": [
+    {
+      "id": "linkedin-4487861723",
+      "title": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
+      "company": "Canonical",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-at-canonical-4487861723",
+      "posted_at": "2026-12-02",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Software Development & Engineering",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "title bundles several unrelated roles",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
+      "id": "linkedin-4498153634",
+      "title": "Software Engineer - Technical Document Reviewer",
+      "company": "Gramian Consulting",
+      "location": "Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/software-engineer-technical-document-reviewer-at-gramian-consulting-4498153634",
+      "posted_at": "2026-12-03",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Software Development & Engineering",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
+      "id": "linkedin-4497133633",
+      "title": "Digital Product Designer (UI/UX), Part-Time Contract",
+      "company": "arcloops",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/digital-product-designer-ui-ux-part-time-contract-at-arcloops-4497133633",
+      "posted_at": "2026-12-03",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Product, Design & UI/UX",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
     {
       "id": "linkedin-4496718095",
       "title": "Baker Technical Support, Bangladesh",
@@ -79,34 +140,14 @@
       "description_excerpt": ""
     },
     {
-      "id": "linkedin-4495248746",
-      "title": "Junior Full-Stack Developer (React & Laravel)",
-      "company": "Jubilee Technology",
-      "location": "Chattogram, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/junior-full-stack-developer-react-laravel-at-jubilee-technology-4495248746",
-      "posted_at": "2026-11-26",
+      "id": "linkedin-4494611751",
+      "title": "AI Engineer",
+      "company": "Enerzyz",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/ai-engineer-at-enerzyz-4494611751",
+      "posted_at": "2026-11-25",
       "regex_job_type": "Fresher job",
-      "regex_category": "Software Development & Engineering",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "company not in the reputation registry",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
-      "id": "linkedin-4493832221",
-      "title": "Quality Assurance Analyst",
-      "company": "PEN Global",
-      "location": "Chattogram, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/quality-assurance-analyst-at-pen-global-4493832221",
-      "posted_at": "2026-11-26",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Software Development & Engineering",
+      "regex_category": "AI, Data & Machine Learning",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -159,26 +200,6 @@
       "description_excerpt": ""
     },
     {
-      "id": "linkedin-4487861723",
-      "title": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
-      "company": "Canonical",
-      "location": "Dhaka, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-at-canonical-4487861723",
-      "posted_at": "2026-11-11",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Software Development & Engineering",
-      "regex_experience_text": "Entry level indicated",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry",
-        "title bundles several unrelated roles"
-      ],
-      "description_excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The "
-    },
-    {
       "id": "linkedin-4492884864",
       "title": "Flutter Developer (Female)",
       "company": "CSN Bangladesh Ltd",
@@ -227,6 +248,26 @@
       "posted_at": "2026-11-18",
       "regex_job_type": "Fresher job",
       "regex_category": "Software Development & Engineering",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
+      "id": "linkedin-4491575008",
+      "title": "Data Analyst",
+      "company": "Bangladesh Lamps PLC.",
+      "location": "Banani, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/data-analyst-at-bangladesh-lamps-plc-4491575008",
+      "posted_at": "2026-11-17",
+      "regex_job_type": "Fresher job",
+      "regex_category": "AI, Data & Machine Learning",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -299,14 +340,14 @@
       "description_excerpt": ""
     },
     {
-      "id": "linkedin-4488755952",
-      "title": "IT Support Executive",
-      "company": "Offshore Information Technologies Ltd",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/it-support-executive-at-offshore-information-technologies-ltd-4488755952",
+      "id": "linkedin-4488763729",
+      "title": "Analyst, IT Cyber Security",
+      "company": "Gildan",
+      "location": "Gulshan, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/analyst-it-cyber-security-at-gildan-4488763729",
       "posted_at": "2026-11-08",
       "regex_job_type": "Fresher job",
-      "regex_category": "ITES, Support & Customer Success",
+      "regex_category": "Cybersecurity & Risk",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -407,6 +448,26 @@
       "posted_at": "2026-10-28",
       "regex_job_type": "Fresher job",
       "regex_category": "Cloud, Infrastructure & DevOps",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
+      "id": "linkedin-4481171145",
+      "title": "Customer Success Specialist",
+      "company": "Pipeline Co., Ltd.",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/customer-success-specialist-at-pipeline-co-ltd-4481171145",
+      "posted_at": "2026-10-22",
+      "regex_job_type": "Fresher job",
+      "regex_category": "ITES, Support & Customer Success",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -649,6 +710,25 @@
       "description_excerpt": "Applomo is hiring a part-time Cybersecurity Trainer to deliver practical online training. The role is remote within Bangladesh, with preference for candidates based in Dhaka. Show more Show less Seniority level Entry level Employment type Full-time Industries IT Services and IT Consulting Referrals increase your chances of interviewing at Applomo by 2x See who you know"
     },
     {
+      "id": "linkedin-4489388792",
+      "title": "Strategy & Value Consultant - Data Analyst",
+      "company": "Optimizely",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/strategy-value-consultant-data-analyst-at-optimizely-4489388792",
+      "posted_at": "2026-11-15",
+      "regex_job_type": "Fresher job",
+      "regex_category": "AI, Data & Machine Learning",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
       "id": "linkedin-4493792700",
       "title": "Game Developer",
       "company": "Job Vacancy in Bangladesh",
@@ -723,82 +803,6 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "Job Description Tiered Approach In Line With The Commitment To Safeguard Capacity And Support Personnel Already In The Organization, a Majority Of UNDP UNCDF/UNV Vacancies Are Advertised Using a Tiered Application Process Whereby Tier 0: UNDP/UNCDF/UNV IP staff holding permanent (PA) and fixed-term (FTA) appointments, whose posts will be abolished, or contracts will be terminated or not renewed du"
-    },
-    {
-      "id": "linkedin-4492909229",
-      "title": "National Project Officer/ Associate (Natural, Social and Human Sciences)",
-      "company": "UNESCO Dhaka",
-      "location": "Dhaka, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/national-project-officer-associate-natural-social-and-human-sciences-at-unesco-dhaka-4492909229",
-      "posted_at": "2026-11-20",
-      "regex_job_type": "Fresher job",
-      "regex_category": "ITES, Support & Customer Success",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "JOB DETAILS Type of contract : Service Contract Level : SC8 Hiring Unit : Social and Human Sciences Sector (SHS) Duty Station : Dhaka Work location : On site Duration of contract : 12 months Hiring open to : External candidates Application deadline (Midnight UTC+6 Time) : 09/12/2026 UNESCO Core Values: Commitment to the Organization, Integrity, Respect for Diversity, Professionalism ORGANIZATIONAL"
-    },
-    {
-      "id": "linkedin-4489388792",
-      "title": "Strategy & Value Consultant - Data Analyst",
-      "company": "Optimizely",
-      "location": "Dhaka, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/strategy-value-consultant-data-analyst-at-optimizely-4489388792",
-      "posted_at": "2026-11-15",
-      "regex_job_type": "Fresher job",
-      "regex_category": "AI, Data & Machine Learning",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
-      "id": "linkedin-4489243854",
-      "title": "Associate Product Owner, Internal AI",
-      "company": "Optimizely",
-      "location": "Dhaka, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/associate-product-owner-internal-ai-at-optimizely-4489243854",
-      "posted_at": "2026-11-12",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Product, Design & UI/UX",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
-      "id": "linkedin-4493158349",
-      "title": "Network and System Engineer",
-      "company": "NeuraTech Ltd.",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/network-and-system-engineer-at-neuratech-ltd-4493158349",
-      "posted_at": "2026-11-22",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Cloud, Infrastructure & DevOps",
-      "regex_experience_text": "Seniority level Entry level",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "🚀 We're Hiring: Network & System Administrator (Junior/Mid-Level) Join NeuraTech Ltd. and become part of a growing technology team dedicated to building secure, reliable, and scalable IT infrastructure. Key Responsibilities ✅ Manage and maintain Windows/Linux servers and network infrastructure ✅ Monitor system performance, security, and availability ✅ Configure and troubleshoot routers, switches, "
     }
   ]
 }
