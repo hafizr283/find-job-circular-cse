@@ -1,11 +1,11 @@
 {
-  "built_at": "2026-12-04T09:25:39+00:00",
+  "built_at": "2026-12-04T20:05:24+00:00",
   "review_version": 1,
-  "dataset_generated_at": "2026-12-04T09:25:39+00:00",
-  "total_jobs": 173,
-  "needing_review": 127,
+  "dataset_generated_at": "2026-12-04T20:05:24+00:00",
+  "total_jobs": 174,
+  "needing_review": 129,
   "in_this_batch": 40,
-  "remaining_after_batch": 87,
+  "remaining_after_batch": 89,
   "valid_categories": [
     "Software Development & Engineering",
     "AI, Data & Machine Learning",
@@ -279,6 +279,26 @@
       "description_excerpt": ""
     },
     {
+      "id": "linkedin-4488913264",
+      "title": "PhD Data Scientist Consultant",
+      "company": "Aligned Labs",
+      "location": "Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/phd-data-scientist-consultant-at-aligned-labs-4488913264",
+      "posted_at": "2026-11-13",
+      "regex_job_type": "Fresher job",
+      "regex_category": "AI, Data & Machine Learning",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
       "id": "linkedin-4488922087",
       "title": "Security Engineer",
       "company": "Flox",
@@ -439,14 +459,14 @@
       "description_excerpt": ""
     },
     {
-      "id": "linkedin-4481171145",
-      "title": "Customer Success Specialist",
+      "id": "linkedin-4481158660",
+      "title": "Security Software Engineer",
       "company": "Pipeline Co., Ltd.",
       "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/customer-success-specialist-at-pipeline-co-ltd-4481171145",
+      "url": "https://bd.linkedin.com/jobs/view/security-software-engineer-at-pipeline-co-ltd-4481158660",
       "posted_at": "2026-10-22",
       "regex_job_type": "Fresher job",
-      "regex_category": "ITES, Support & Customer Success",
+      "regex_category": "Software Development & Engineering",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -536,6 +556,25 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "Position : Intern - Embedded Systems Engineering Company : Project 2morrow Software Ltd. Department : IoT & Embedded Systems Employment status : Internship (full-time), with opportunity for permanent placement Workplace : Work at office Lab / our factory including field visits for installation and testing Present Job location : Banani, Dhaka Stipend : Negotiable Application deadline : 02-Dec-2026 "
+    },
+    {
+      "id": "linkedin-4497536120",
+      "title": "Penetration Tester",
+      "company": "CipherShield",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/penetration-tester-at-ciphershield-4497536120",
+      "posted_at": "2026-12-04",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Cybersecurity & Risk",
+      "regex_experience_text": "Seniority level Entry level",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "Company Description CipherShield is an Australia-based multinational cybersecurity and GRC consultancy, recognised as a CREST-accredited penetration testing provider and PCI DSS Qualified Security Assessor (QSA). Headquartered in Western Australia with a growing presence across the Asia–Pacific (APAC) region, the company supports organizations in complex regulatory environments to protect critical"
     },
     {
       "id": "linkedin-4493499822",
@@ -764,44 +803,6 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "Company Description SHARK Ltd. is an engineering solution provider specializing in HVAC, power, and IT-related services and solutions. The company delivers original branded products sourced from Europe, the USA, Canada, Australia, and Asia, ensuring quality and reliability for clients. SHARK Ltd. focuses on combining advanced technology with practical engineering expertise to meet diverse customer"
-    },
-    {
-      "id": "linkedin-4494110851",
-      "title": "Project Analyst (Gender) [Open to internal and external applicants]",
-      "company": "International Civil Aviation Organization",
-      "location": "Dhaka, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/project-analyst-gender-open-to-internal-and-external-applicants-at-international-civil-aviation-organization-4494110851",
-      "posted_at": "2026-11-24",
-      "regex_job_type": "Fresher job",
-      "regex_category": "ITES, Support & Customer Success",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Job Description Tiered Approach In Line With The Commitment To Safeguard Capacity And Support Personnel Already In The Organization, a Majority Of UNDP UNCDF/UNV Vacancies Are Advertised Using a Tiered Application Process Whereby Tier 0: UNDP/UNCDF/UNV IP staff holding permanent (PA) and fixed-term (FTA) appointments, whose posts will be abolished, or contracts will be terminated or not renewed du"
-    },
-    {
-      "id": "linkedin-4494109501",
-      "title": "Project Analyst (Gender) [Open to internal and external applicants]",
-      "company": "UNDP Careers",
-      "location": "Dhaka, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/project-analyst-gender-open-to-internal-and-external-applicants-at-undp-careers-4494109501",
-      "posted_at": "2026-11-24",
-      "regex_job_type": "Fresher job",
-      "regex_category": "ITES, Support & Customer Success",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Job Description Tiered Approach In Line With The Commitment To Safeguard Capacity And Support Personnel Already In The Organization, a Majority Of UNDP UNCDF/UNV Vacancies Are Advertised Using a Tiered Application Process Whereby Tier 0: UNDP/UNCDF/UNV IP staff holding permanent (PA) and fixed-term (FTA) appointments, whose posts will be abolished, or contracts will be terminated or not renewed du"
     }
   ]
 }
