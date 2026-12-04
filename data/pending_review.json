@@ -1,11 +1,11 @@
 {
-  "built_at": "2026-12-03T13:43:45+00:00",
+  "built_at": "2026-12-04T09:25:39+00:00",
   "review_version": 1,
-  "dataset_generated_at": "2026-12-03T13:43:45+00:00",
-  "total_jobs": 179,
-  "needing_review": 132,
+  "dataset_generated_at": "2026-12-04T09:25:39+00:00",
+  "total_jobs": 173,
+  "needing_review": 127,
   "in_this_batch": 40,
-  "remaining_after_batch": 92,
+  "remaining_after_batch": 87,
   "valid_categories": [
     "Software Development & Engineering",
     "AI, Data & Machine Learning",
@@ -27,17 +27,16 @@
       "posted_at": "2026-12-02",
       "regex_job_type": "Fresher job",
       "regex_category": "Software Development & Engineering",
-      "regex_experience_text": "",
+      "regex_experience_text": "Entry level indicated",
       "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
+      "regex_posting_status": "open",
       "pay_text": "Pay not stated",
       "review_reasons": [
-        "posting status not confirmed open",
+        "no experience floor parsed from the description",
         "company not in the reputation registry",
-        "title bundles several unrelated roles",
-        "description missing, classification rests on the title alone"
+        "title bundles several unrelated roles"
       ],
-      "description_excerpt": ""
+      "description_excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The "
     },
     {
       "id": "linkedin-4498153634",
@@ -128,26 +127,6 @@
       "posted_at": "2026-11-28",
       "regex_job_type": "Fresher job",
       "regex_category": "Cloud, Infrastructure & DevOps",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "company not in the reputation registry",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
-      "id": "linkedin-4494611751",
-      "title": "AI Engineer",
-      "company": "Enerzyz",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/ai-engineer-at-enerzyz-4494611751",
-      "posted_at": "2026-11-25",
-      "regex_job_type": "Fresher job",
-      "regex_category": "AI, Data & Machine Learning",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -260,14 +239,14 @@
       "description_excerpt": ""
     },
     {
-      "id": "linkedin-4491575008",
-      "title": "Data Analyst",
-      "company": "Bangladesh Lamps PLC.",
-      "location": "Banani, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/data-analyst-at-bangladesh-lamps-plc-4491575008",
-      "posted_at": "2026-11-17",
+      "id": "linkedin-4490294672",
+      "title": "Associate Software Engineer (Full Stack)",
+      "company": "Sheba Technologies Limited",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/associate-software-engineer-full-stack-at-sheba-technologies-limited-4490294672",
+      "posted_at": "2026-11-16",
       "regex_job_type": "Fresher job",
-      "regex_category": "AI, Data & Machine Learning",
+      "regex_category": "Software Development & Engineering",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -500,6 +479,26 @@
       "description_excerpt": ""
     },
     {
+      "id": "linkedin-4462774205",
+      "title": "Computer Vision & Robotics Engineer",
+      "company": "Worksprout",
+      "location": "Rajshahi, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/computer-vision-robotics-engineer-at-worksprout-4462774205",
+      "posted_at": "2026-09-03",
+      "regex_job_type": "Fresher job",
+      "regex_category": "AI, Data & Machine Learning",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
       "id": "linkedin-4462767304",
       "title": "Robotics & Biomedical AI Engineer",
       "company": "Worksprout",
@@ -672,6 +671,25 @@
       "description_excerpt": "Job Description What you'll work on You'll join one of our research tracks and own a real question end to end, from hypothesis to a model running against live facility data: Foundation models for buildings: small, domain- specific models that understand HVAC physics better than general- purpose giants Reinforcement learning in the physical world: control policies that act on real chillers, pumps a"
     },
     {
+      "id": "linkedin-4489388792",
+      "title": "Strategy & Value Consultant - Data Analyst",
+      "company": "Optimizely",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/strategy-value-consultant-data-analyst-at-optimizely-4489388792",
+      "posted_at": "2026-11-15",
+      "regex_job_type": "Fresher job",
+      "regex_category": "AI, Data & Machine Learning",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
       "id": "linkedin-4486335566",
       "title": "Intern, IT",
       "company": "Centric Brands",
@@ -708,25 +726,6 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "Applomo is hiring a part-time Cybersecurity Trainer to deliver practical online training. The role is remote within Bangladesh, with preference for candidates based in Dhaka. Show more Show less Seniority level Entry level Employment type Full-time Industries IT Services and IT Consulting Referrals increase your chances of interviewing at Applomo by 2x See who you know"
-    },
-    {
-      "id": "linkedin-4489388792",
-      "title": "Strategy & Value Consultant - Data Analyst",
-      "company": "Optimizely",
-      "location": "Dhaka, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/strategy-value-consultant-data-analyst-at-optimizely-4489388792",
-      "posted_at": "2026-11-15",
-      "regex_job_type": "Fresher job",
-      "regex_category": "AI, Data & Machine Learning",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
     },
     {
       "id": "linkedin-4493792700",
