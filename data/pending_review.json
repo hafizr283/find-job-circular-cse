@@ -1,11 +1,11 @@
 {
-  "built_at": "2026-12-04T20:05:24+00:00",
+  "built_at": "2026-12-05T03:17:14+00:00",
   "review_version": 1,
-  "dataset_generated_at": "2026-12-04T20:05:24+00:00",
+  "dataset_generated_at": "2026-12-05T03:17:14+00:00",
   "total_jobs": 174,
-  "needing_review": 129,
+  "needing_review": 131,
   "in_this_batch": 40,
-  "remaining_after_batch": 89,
+  "remaining_after_batch": 91,
   "valid_categories": [
     "Software Development & Engineering",
     "AI, Data & Machine Learning",
@@ -139,6 +139,26 @@
       "description_excerpt": ""
     },
     {
+      "id": "linkedin-4493832221",
+      "title": "Quality Assurance Analyst",
+      "company": "PEN Global",
+      "location": "Chattogram, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/quality-assurance-analyst-at-pen-global-4493832221",
+      "posted_at": "2026-11-26",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Software Development & Engineering",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
       "id": "linkedin-4494162283",
       "title": "UI/UX Designer",
       "company": "WPP Production",
@@ -167,6 +187,26 @@
       "posted_at": "2026-11-23",
       "regex_job_type": "Fresher job",
       "regex_category": "Cybersecurity & Risk",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
+      "id": "linkedin-4493354878",
+      "title": "Roblox Game Developer & 3D Generalist for ATPL",
+      "company": "Ampec Technologies",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/roblox-game-developer-3d-generalist-for-atpl-at-ampec-technologies-4493354878",
+      "posted_at": "2026-11-22",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Software Development & Engineering",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -447,26 +487,6 @@
       "posted_at": "2026-10-28",
       "regex_job_type": "Fresher job",
       "regex_category": "Cloud, Infrastructure & DevOps",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "company not in the reputation registry",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
-      "id": "linkedin-4481158660",
-      "title": "Security Software Engineer",
-      "company": "Pipeline Co., Ltd.",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/security-software-engineer-at-pipeline-co-ltd-4481158660",
-      "posted_at": "2026-10-22",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Software Development & Engineering",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -784,25 +804,6 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "Company Description Job Vacancy in Bangladesh is a career-focused platform dedicated to helping people find jobs and build sustainable futures. The organization offers CV/Resume writing, headhunting, job placement, job posting, and promotion and advertising services tailored to the Bangladeshi job market. It connects talented individuals with suitable employment opportunities through personalized "
-    },
-    {
-      "id": "linkedin-4494308087",
-      "title": "Assistant Manager Technical Support",
-      "company": "Shark Limited",
-      "location": "Dhaka, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/assistant-manager-technical-support-at-shark-limited-4494308087",
-      "posted_at": "2026-11-24",
-      "regex_job_type": "Fresher job",
-      "regex_category": "ITES, Support & Customer Success",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Company Description SHARK Ltd. is an engineering solution provider specializing in HVAC, power, and IT-related services and solutions. The company delivers original branded products sourced from Europe, the USA, Canada, Australia, and Asia, ensuring quality and reliability for clients. SHARK Ltd. focuses on combining advanced technology with practical engineering expertise to meet diverse customer"
     }
   ]
 }
