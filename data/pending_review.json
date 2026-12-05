@@ -1,11 +1,11 @@
 {
-  "built_at": "2026-12-05T03:17:14+00:00",
+  "built_at": "2026-12-05T15:56:36+00:00",
   "review_version": 1,
-  "dataset_generated_at": "2026-12-05T03:17:14+00:00",
-  "total_jobs": 174,
-  "needing_review": 131,
+  "dataset_generated_at": "2026-12-05T15:56:36+00:00",
+  "total_jobs": 176,
+  "needing_review": 135,
   "in_this_batch": 40,
-  "remaining_after_batch": 91,
+  "remaining_after_batch": 95,
   "valid_categories": [
     "Software Development & Engineering",
     "AI, Data & Machine Learning",
@@ -127,26 +127,6 @@
       "posted_at": "2026-11-28",
       "regex_job_type": "Fresher job",
       "regex_category": "Cloud, Infrastructure & DevOps",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "company not in the reputation registry",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
-      "id": "linkedin-4493832221",
-      "title": "Quality Assurance Analyst",
-      "company": "PEN Global",
-      "location": "Chattogram, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/quality-assurance-analyst-at-pen-global-4493832221",
-      "posted_at": "2026-11-26",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Software Development & Engineering",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -379,6 +359,26 @@
       "description_excerpt": ""
     },
     {
+      "id": "linkedin-4488756906",
+      "title": "System Administrator (Linux/Unix)",
+      "company": "Gildan",
+      "location": "Gulshan, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/system-administrator-linux-unix-at-gildan-4488756906",
+      "posted_at": "2026-11-08",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Cloud, Infrastructure & DevOps",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
       "id": "linkedin-4488763729",
       "title": "Analyst, IT Cyber Security",
       "company": "Gildan",
@@ -404,26 +404,6 @@
       "company": "Gildan",
       "location": "Gulshan, Dhaka, Bangladesh",
       "url": "https://bd.linkedin.com/jobs/view/system-administrator-sccm-at-gildan-4488778024",
-      "posted_at": "2026-11-08",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Cloud, Infrastructure & DevOps",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "company not in the reputation registry",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
-      "id": "linkedin-4488756906",
-      "title": "System Administrator (Linux/Unix)",
-      "company": "Gildan",
-      "location": "Gulshan, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/system-administrator-linux-unix-at-gildan-4488756906",
       "posted_at": "2026-11-08",
       "regex_job_type": "Fresher job",
       "regex_category": "Cloud, Infrastructure & DevOps",
@@ -487,6 +467,26 @@
       "posted_at": "2026-10-28",
       "regex_job_type": "Fresher job",
       "regex_category": "Cloud, Infrastructure & DevOps",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
+      "id": "linkedin-4481158660",
+      "title": "Security Software Engineer",
+      "company": "Pipeline Co., Ltd.",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/security-software-engineer-at-pipeline-co-ltd-4481158660",
+      "posted_at": "2026-10-22",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Software Development & Engineering",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
