@@ -1,11 +1,11 @@
 {
-  "built_at": "2026-12-06T09:21:31+00:00",
+  "built_at": "2026-12-06T19:48:58+00:00",
   "review_version": 1,
-  "dataset_generated_at": "2026-12-06T09:21:30+00:00",
-  "total_jobs": 182,
-  "needing_review": 143,
+  "dataset_generated_at": "2026-12-06T19:48:58+00:00",
+  "total_jobs": 181,
+  "needing_review": 141,
   "in_this_batch": 40,
-  "remaining_after_batch": 103,
+  "remaining_after_batch": 101,
   "valid_categories": [
     "Software Development & Engineering",
     "AI, Data & Machine Learning",
@@ -37,6 +37,26 @@
         "title bundles several unrelated roles"
       ],
       "description_excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The "
+    },
+    {
+      "id": "linkedin-4497777647",
+      "title": "Junior WordPress Developer",
+      "company": "One Agency",
+      "location": "Sylhet, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/junior-wordpress-developer-at-one-agency-4497777647",
+      "posted_at": "2026-12-06",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Freelance & Niche Tech",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
     },
     {
       "id": "linkedin-4498153634",
@@ -99,26 +119,6 @@
       "description_excerpt": ""
     },
     {
-      "id": "linkedin-4495607202",
-      "title": "Network And System Administrator (Mid/Junior)",
-      "company": "NeuraTech Ltd.",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/network-and-system-administrator-mid-junior-at-neuratech-ltd-4495607202",
-      "posted_at": "2026-11-29",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Cloud, Infrastructure & DevOps",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "company not in the reputation registry",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
       "id": "linkedin-4496076431",
       "title": "Applied AI Engineer (Computer Vision and LLM)",
       "company": "Betopia Limited",
@@ -139,6 +139,26 @@
       "description_excerpt": ""
     },
     {
+      "id": "linkedin-4495607202",
+      "title": "Network And System Administrator (Mid/Junior)",
+      "company": "NeuraTech Ltd.",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/network-and-system-administrator-mid-junior-at-neuratech-ltd-4495607202",
+      "posted_at": "2026-11-29",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Cloud, Infrastructure & DevOps",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
       "id": "linkedin-4495362323",
       "title": "Junior Embedded Systems Engineer",
       "company": "Project 2morrow Software Ltd.",
@@ -147,6 +167,26 @@
       "posted_at": "2026-11-28",
       "regex_job_type": "Fresher job",
       "regex_category": "Cloud, Infrastructure & DevOps",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
+      "id": "linkedin-4494611751",
+      "title": "AI Engineer",
+      "company": "Enerzyz",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/ai-engineer-at-enerzyz-4494611751",
+      "posted_at": "2026-11-25",
+      "regex_job_type": "Fresher job",
+      "regex_category": "AI, Data & Machine Learning",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -287,6 +327,26 @@
       "posted_at": "2026-11-18",
       "regex_job_type": "Fresher job",
       "regex_category": "Software Development & Engineering",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
+      "id": "linkedin-4491575008",
+      "title": "Data Analyst",
+      "company": "Bangladesh Lamps PLC.",
+      "location": "Banani, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/data-analyst-at-bangladesh-lamps-plc-4491575008",
+      "posted_at": "2026-11-17",
+      "regex_job_type": "Fresher job",
+      "regex_category": "AI, Data & Machine Learning",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -499,14 +559,34 @@
       "description_excerpt": ""
     },
     {
-      "id": "linkedin-4480409105",
-      "title": "Site Reliability & DevOps Engineer",
+      "id": "linkedin-4481171145",
+      "title": "Customer Success Specialist",
       "company": "Pipeline Co., Ltd.",
       "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/site-reliability-devops-engineer-at-pipeline-co-ltd-4480409105",
-      "posted_at": "2026-10-21",
+      "url": "https://bd.linkedin.com/jobs/view/customer-success-specialist-at-pipeline-co-ltd-4481171145",
+      "posted_at": "2026-10-22",
       "regex_job_type": "Fresher job",
-      "regex_category": "Cloud, Infrastructure & DevOps",
+      "regex_category": "ITES, Support & Customer Success",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
+      "id": "linkedin-4489456466",
+      "title": "WordPress & Elementor Developer Intern (Full Time)",
+      "company": "Razib Marketing",
+      "location": "Savar Cantonment, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/wordpress-elementor-developer-intern-full-time-at-razib-marketing-4489456466",
+      "posted_at": "2026-10-16",
+      "regex_job_type": "Internship",
+      "regex_category": "Freelance & Niche Tech",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -527,26 +607,6 @@
       "posted_at": "2026-10-16",
       "regex_job_type": "Fresher job",
       "regex_category": "Product, Design & UI/UX",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "company not in the reputation registry",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
-      "id": "linkedin-4489445820",
-      "title": "Jr. WordPress & Elementor Developer (Full Time)",
-      "company": "Razib Marketing",
-      "location": "Savar Cantonment, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/jr-wordpress-elementor-developer-full-time-at-razib-marketing-4489445820",
-      "posted_at": "2026-10-16",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Freelance & Niche Tech",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -712,25 +772,6 @@
       "description_excerpt": "Company Description Code Logic AI is a technology-focused brand dedicated to software development, programming, and innovation in emerging technologies. The organization builds software applications, creates programming tutorials, and shares practical knowledge about software development with a global audience. Code Logic AI places strong emphasis on Python, Java, problem solving, and modern softw"
     },
     {
-      "id": "linkedin-4492892223",
-      "title": "React & Django Developer Intern",
-      "company": "Ricbond",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/react-django-developer-intern-at-ricbond-4492892223",
-      "posted_at": "2026-11-21",
-      "regex_job_type": "Internship",
-      "regex_category": "Software Development & Engineering",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Stipend: BDT 10,000",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Position: React & Django Developer Intern Location: Mirpur 11, Dhaka Duration: 4 Months Stipend: BDT 10,000 during the internship We are looking for a motivated and enthusiastic *React & Django Developer Intern* to join our development team. This internship is ideal for someone who wants hands-on experience building modern web applications using *React.js* for the frontend and *Django/Django REST "
-    },
-    {
       "id": "linkedin-4495384798",
       "title": "IT Executive",
       "company": "Chemist Box",
@@ -750,52 +791,14 @@
       "description_excerpt": "This job is provided by apna.co Job Description: IT Executive - Chemist Box Private Limited. About Chemist Box Private Limited: Chemist Box Private Limited, a prominent multi-outlet retail pharmacy chain in Bihar, With 16-17 physical stores. Position: IT Executive Location: Patna Objectives Of This Role Maintain essential IT operations, including operating systems, security tools, applications, se"
     },
     {
-      "id": "linkedin-4496066406",
-      "title": "AI and Machine Learning Engineer",
-      "company": "US-Bangla Airlines Ltd.",
+      "id": "linkedin-4495602737",
+      "title": "Assistant Information Security Analyst, Information Technology",
+      "company": "IDLC Finance PLC",
       "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/ai-and-machine-learning-engineer-at-us-bangla-airlines-ltd-4496066406",
+      "url": "https://bd.linkedin.com/jobs/view/assistant-information-security-analyst-information-technology-at-idlc-finance-plc-4495602737",
       "posted_at": "2026-11-29",
       "regex_job_type": "Fresher job",
-      "regex_category": "AI, Data & Machine Learning",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
-      "id": "linkedin-4494616590",
-      "title": "ML Research Intern",
-      "company": "Enerzyz",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/ml-research-intern-at-enerzyz-4494616590",
-      "posted_at": "2026-11-25",
-      "regex_job_type": "Internship",
-      "regex_category": "AI, Data & Machine Learning",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Job Description What you'll work on You'll join one of our research tracks and own a real question end to end, from hypothesis to a model running against live facility data: Foundation models for buildings: small, domain- specific models that understand HVAC physics better than general- purpose giants Reinforcement learning in the physical world: control policies that act on real chillers, pumps a"
-    },
-    {
-      "id": "linkedin-4489388792",
-      "title": "Strategy & Value Consultant - Data Analyst",
-      "company": "Optimizely",
-      "location": "Dhaka, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/strategy-value-consultant-data-analyst-at-optimizely-4489388792",
-      "posted_at": "2026-11-15",
-      "regex_job_type": "Fresher job",
-      "regex_category": "AI, Data & Machine Learning",
+      "regex_category": "Cybersecurity & Risk",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
