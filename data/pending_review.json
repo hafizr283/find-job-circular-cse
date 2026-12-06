@@ -1,11 +1,11 @@
 {
-  "built_at": "2026-12-05T23:05:47+00:00",
+  "built_at": "2026-12-06T09:21:31+00:00",
   "review_version": 1,
-  "dataset_generated_at": "2026-12-05T23:05:47+00:00",
-  "total_jobs": 177,
-  "needing_review": 138,
+  "dataset_generated_at": "2026-12-06T09:21:30+00:00",
+  "total_jobs": 182,
+  "needing_review": 143,
   "in_this_batch": 40,
-  "remaining_after_batch": 98,
+  "remaining_after_batch": 103,
   "valid_categories": [
     "Software Development & Engineering",
     "AI, Data & Machine Learning",
@@ -119,14 +119,14 @@
       "description_excerpt": ""
     },
     {
-      "id": "linkedin-4495362323",
-      "title": "Junior Embedded Systems Engineer",
-      "company": "Project 2morrow Software Ltd.",
+      "id": "linkedin-4496076431",
+      "title": "Applied AI Engineer (Computer Vision and LLM)",
+      "company": "Betopia Limited",
       "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/junior-embedded-systems-engineer-at-project-2morrow-software-ltd-4495362323",
-      "posted_at": "2026-11-28",
+      "url": "https://bd.linkedin.com/jobs/view/applied-ai-engineer-computer-vision-and-llm-at-betopia-limited-4496076431",
+      "posted_at": "2026-11-29",
       "regex_job_type": "Fresher job",
-      "regex_category": "Cloud, Infrastructure & DevOps",
+      "regex_category": "AI, Data & Machine Learning",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -139,14 +139,14 @@
       "description_excerpt": ""
     },
     {
-      "id": "linkedin-4494611751",
-      "title": "AI Engineer",
-      "company": "Enerzyz",
+      "id": "linkedin-4495362323",
+      "title": "Junior Embedded Systems Engineer",
+      "company": "Project 2morrow Software Ltd.",
       "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/ai-engineer-at-enerzyz-4494611751",
-      "posted_at": "2026-11-25",
+      "url": "https://bd.linkedin.com/jobs/view/junior-embedded-systems-engineer-at-project-2morrow-software-ltd-4495362323",
+      "posted_at": "2026-11-28",
       "regex_job_type": "Fresher job",
-      "regex_category": "AI, Data & Machine Learning",
+      "regex_category": "Cloud, Infrastructure & DevOps",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -187,6 +187,26 @@
       "posted_at": "2026-11-23",
       "regex_job_type": "Fresher job",
       "regex_category": "Cybersecurity & Risk",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
+      "id": "linkedin-4493386028",
+      "title": "Training Specialist - AI & Prompt Engineering",
+      "company": "Shera International Group",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/training-specialist-ai-prompt-engineering-at-shera-international-group-4493386028",
+      "posted_at": "2026-11-22",
+      "regex_job_type": "Fresher job",
+      "regex_category": "AI, Data & Machine Learning",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -267,46 +287,6 @@
       "posted_at": "2026-11-18",
       "regex_job_type": "Fresher job",
       "regex_category": "Software Development & Engineering",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "company not in the reputation registry",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
-      "id": "linkedin-4491120172",
-      "title": "Software Engineer",
-      "company": "TransMedia Inc.",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/software-engineer-at-transmedia-inc-4491120172",
-      "posted_at": "2026-11-17",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Software Development & Engineering",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "company not in the reputation registry",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
-      "id": "linkedin-4481537456",
-      "title": "Technical Support Engineer",
-      "company": "Imou",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/technical-support-engineer-at-imou-4481537456",
-      "posted_at": "2026-11-17",
-      "regex_job_type": "Fresher job",
-      "regex_category": "ITES, Support & Customer Success",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -519,6 +499,26 @@
       "description_excerpt": ""
     },
     {
+      "id": "linkedin-4480409105",
+      "title": "Site Reliability & DevOps Engineer",
+      "company": "Pipeline Co., Ltd.",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/site-reliability-devops-engineer-at-pipeline-co-ltd-4480409105",
+      "posted_at": "2026-10-21",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Cloud, Infrastructure & DevOps",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
       "id": "linkedin-4489455498",
       "title": "UI/UX Designer (Full-Time)",
       "company": "Razib Marketing",
@@ -527,6 +527,26 @@
       "posted_at": "2026-10-16",
       "regex_job_type": "Fresher job",
       "regex_category": "Product, Design & UI/UX",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
+      "id": "linkedin-4489445820",
+      "title": "Jr. WordPress & Elementor Developer (Full Time)",
+      "company": "Razib Marketing",
+      "location": "Savar Cantonment, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/jr-wordpress-elementor-developer-full-time-at-razib-marketing-4489445820",
+      "posted_at": "2026-10-16",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Freelance & Niche Tech",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -576,6 +596,25 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "Position : Intern - Embedded Systems Engineering Company : Project 2morrow Software Ltd. Department : IoT & Embedded Systems Employment status : Internship (full-time), with opportunity for permanent placement Workplace : Work at office Lab / our factory including field visits for installation and testing Present Job location : Banani, Dhaka Stipend : Negotiable Application deadline : 02-Dec-2026 "
+    },
+    {
+      "id": "linkedin-4497790041",
+      "title": "Back End Developer",
+      "company": "Gakk Media Limited",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/back-end-developer-at-gakk-media-limited-4497790041",
+      "posted_at": "2026-12-06",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Software Development & Engineering",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
     },
     {
       "id": "linkedin-4497536120",
@@ -692,30 +731,11 @@
       "description_excerpt": "Position: React & Django Developer Intern Location: Mirpur 11, Dhaka Duration: 4 Months Stipend: BDT 10,000 during the internship We are looking for a motivated and enthusiastic *React & Django Developer Intern* to join our development team. This internship is ideal for someone who wants hands-on experience building modern web applications using *React.js* for the frontend and *Django/Django REST "
     },
     {
-      "id": "linkedin-4495264763",
-      "title": "Customer Success Officer (Contact Center)",
-      "company": "StudyNet Pty Ltd",
-      "location": "Banani, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/customer-success-officer-contact-center-at-studynet-pty-ltd-4495264763",
-      "posted_at": "2026-11-26",
-      "regex_job_type": "Fresher job",
-      "regex_category": "ITES, Support & Customer Success",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
       "id": "linkedin-4495384798",
-      "title": "IT Support Executive",
+      "title": "IT Executive",
       "company": "Chemist Box",
       "location": "Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/it-support-executive-at-chemist-box-4495384798",
+      "url": "https://bd.linkedin.com/jobs/view/it-executive-at-chemist-box-4495384798",
       "posted_at": "2026-11-28",
       "regex_job_type": "Fresher job",
       "regex_category": "ITES, Support & Customer Success",
@@ -728,6 +748,25 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "This job is provided by apna.co Job Description: IT Executive - Chemist Box Private Limited. About Chemist Box Private Limited: Chemist Box Private Limited, a prominent multi-outlet retail pharmacy chain in Bihar, With 16-17 physical stores. Position: IT Executive Location: Patna Objectives Of This Role Maintain essential IT operations, including operating systems, security tools, applications, se"
+    },
+    {
+      "id": "linkedin-4496066406",
+      "title": "AI and Machine Learning Engineer",
+      "company": "US-Bangla Airlines Ltd.",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/ai-and-machine-learning-engineer-at-us-bangla-airlines-ltd-4496066406",
+      "posted_at": "2026-11-29",
+      "regex_job_type": "Fresher job",
+      "regex_category": "AI, Data & Machine Learning",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
     },
     {
       "id": "linkedin-4494616590",
@@ -766,44 +805,6 @@
         "description missing, classification rests on the title alone"
       ],
       "description_excerpt": ""
-    },
-    {
-      "id": "linkedin-4486335566",
-      "title": "Intern, IT",
-      "company": "Centric Brands",
-      "location": "Dhaka, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/intern-it-at-centric-brands-4486335566",
-      "posted_at": "2026-11-25",
-      "regex_job_type": "Internship",
-      "regex_category": "Cybersecurity & Risk",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "About Us Centric Brands is a leading lifestyle brand collective that designs, sources, markets and sells high quality products in multiple segments, including women’s, men’s and kid’s apparel, accessories, entertainment and beauty. Centric Brands is focused on our customers and our brands that will drive the company’s future growth. We are defined by innovation as we seize new opportunities and th"
-    },
-    {
-      "id": "linkedin-4493176196",
-      "title": "Cybersecurity Trainer",
-      "company": "Applomo",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/cybersecurity-trainer-at-applomo-4493176196",
-      "posted_at": "2026-11-22",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Cybersecurity & Risk",
-      "regex_experience_text": "Seniority level Entry level",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Applomo is hiring a part-time Cybersecurity Trainer to deliver practical online training. The role is remote within Bangladesh, with preference for candidates based in Dhaka. Show more Show less Seniority level Entry level Employment type Full-time Industries IT Services and IT Consulting Referrals increase your chances of interviewing at Applomo by 2x See who you know"
     }
   ]
 }
