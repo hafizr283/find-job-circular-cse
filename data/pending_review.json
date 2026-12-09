@@ -1,11 +1,11 @@
 {
-  "built_at": "2026-12-08T22:44:31+00:00",
+  "built_at": "2026-12-09T13:07:23+00:00",
   "review_version": 1,
-  "dataset_generated_at": "2026-12-08T22:44:30+00:00",
-  "total_jobs": 182,
-  "needing_review": 137,
+  "dataset_generated_at": "2026-12-09T13:07:23+00:00",
+  "total_jobs": 185,
+  "needing_review": 141,
   "in_this_batch": 40,
-  "remaining_after_batch": 97,
+  "remaining_after_batch": 101,
   "valid_categories": [
     "Software Development & Engineering",
     "AI, Data & Machine Learning",
@@ -239,14 +239,14 @@
       "description_excerpt": ""
     },
     {
-      "id": "linkedin-4494611751",
-      "title": "AI Engineer",
-      "company": "Enerzyz",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/ai-engineer-at-enerzyz-4494611751",
-      "posted_at": "2026-11-25",
+      "id": "linkedin-4495248746",
+      "title": "Junior Full-Stack Developer (React & Laravel)",
+      "company": "Jubilee Technology",
+      "location": "Chattogram, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/junior-full-stack-developer-react-laravel-at-jubilee-technology-4495248746",
+      "posted_at": "2026-11-26",
       "regex_job_type": "Fresher job",
-      "regex_category": "AI, Data & Machine Learning",
+      "regex_category": "Software Development & Engineering",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -367,26 +367,6 @@
       "posted_at": "2026-11-18",
       "regex_job_type": "Fresher job",
       "regex_category": "Software Development & Engineering",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "company not in the reputation registry",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
-      "id": "linkedin-4492087047",
-      "title": "Software Engineers & Code Owners - AI Code Licensing Program",
-      "company": "Gramian Consulting",
-      "location": "Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/software-engineers-code-owners-ai-code-licensing-program-at-gramian-consulting-4492087047",
-      "posted_at": "2026-11-18",
-      "regex_job_type": "Fresher job",
-      "regex_category": "AI, Data & Machine Learning",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -639,6 +619,26 @@
       "description_excerpt": ""
     },
     {
+      "id": "linkedin-4476920690",
+      "title": "Nutanix Engineer / Networking IT Support Engineer (Break & Fix Support) - Bangladesh",
+      "company": "ITproposal",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/nutanix-engineer-networking-it-support-engineer-break-fix-support-bangladesh-at-itproposal-4476920690",
+      "posted_at": "2026-10-07",
+      "regex_job_type": "Fresher job",
+      "regex_category": "ITES, Support & Customer Success",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
       "id": "linkedin-4462767304",
       "title": "Robotics & Biomedical AI Engineer",
       "company": "Worksprout",
@@ -667,6 +667,44 @@
       "posted_at": "2026-12-07",
       "regex_job_type": "Fresher job",
       "regex_category": "AI, Data & Machine Learning",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
+      "id": "linkedin-4497442256",
+      "title": "Product Designer",
+      "company": "PEN Global",
+      "location": "Chattogram, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/product-designer-at-pen-global-4497442256",
+      "posted_at": "2026-12-08",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Product, Design & UI/UX",
+      "regex_experience_text": "Entry level indicated",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "Job Title: Product Designer Organization: PEN Global (concern of PEN Group) Position: Product Designer Location: On-Site, Agrabad, Chattogram, Bangladesh (no remote or hybrid option) Salary Range: 65,000- to 74,000- BDT Per month (Higher for an exceptional portfolio) Employment Type: Full-Time Reports to: Design Lead Before you apply: this role is fully on-site in Chattogram. If you live elsewhere"
+    },
+    {
+      "id": "linkedin-4489245819",
+      "title": "Technical Writer II",
+      "company": "Optimizely",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/technical-writer-ii-at-optimizely-4489245819",
+      "posted_at": "2026-12-04",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Freelance & Niche Tech",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -771,44 +809,6 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "Position: ML Engineer Type: Contract Compensation: $60-$120/hour (paid per task that meets project specifications) Location: Remote Commitment: About 15 hours a week, flexible schedule Role Responsibilities - Create, solve, review and validate machine learning engineering tasks for AI training. - Develop and validate models, training pipelines, inference systems and evaluation systems. - Build rep"
-    },
-    {
-      "id": "linkedin-4495992057",
-      "title": "AI & ML Engineer",
-      "company": "Code Logic AI",
-      "location": "Dinajpur, Rangpur Division, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/ai-ml-engineer-at-code-logic-ai-4495992057",
-      "posted_at": "2026-12-01",
-      "regex_job_type": "Fresher job",
-      "regex_category": "AI, Data & Machine Learning",
-      "regex_experience_text": "Seniority level Entry level",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Company Description Code Logic AI is a technology-focused brand dedicated to software development, programming, and innovation in emerging technologies. The organization builds software applications, creates programming tutorials, and shares practical knowledge about software development with a global audience. Code Logic AI places strong emphasis on Python, Java, problem solving, and modern softw"
-    },
-    {
-      "id": "linkedin-4495384798",
-      "title": "IT Executive",
-      "company": "Chemist Box",
-      "location": "Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/it-executive-at-chemist-box-4495384798",
-      "posted_at": "2026-11-28",
-      "regex_job_type": "Fresher job",
-      "regex_category": "ITES, Support & Customer Success",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "This job is provided by apna.co Job Description: IT Executive - Chemist Box Private Limited. About Chemist Box Private Limited: Chemist Box Private Limited, a prominent multi-outlet retail pharmacy chain in Bihar, With 16-17 physical stores. Position: IT Executive Location: Patna Objectives Of This Role Maintain essential IT operations, including operating systems, security tools, applications, se"
     }
   ]
 }
