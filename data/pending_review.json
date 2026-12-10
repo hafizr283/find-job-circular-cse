@@ -1,11 +1,11 @@
 {
-  "built_at": "2026-12-10T06:15:03+00:00",
+  "built_at": "2026-12-10T23:03:57+00:00",
   "review_version": 1,
-  "dataset_generated_at": "2026-12-10T06:15:03+00:00",
-  "total_jobs": 177,
-  "needing_review": 131,
+  "dataset_generated_at": "2026-12-10T23:03:57+00:00",
+  "total_jobs": 179,
+  "needing_review": 135,
   "in_this_batch": 40,
-  "remaining_after_batch": 91,
+  "remaining_after_batch": 95,
   "valid_categories": [
     "Software Development & Engineering",
     "AI, Data & Machine Learning",
@@ -539,6 +539,26 @@
       "description_excerpt": ""
     },
     {
+      "id": "linkedin-4489445820",
+      "title": "Jr. WordPress & Elementor Developer (Full Time)",
+      "company": "Razib Marketing",
+      "location": "Savar Cantonment, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/jr-wordpress-elementor-developer-full-time-at-razib-marketing-4489445820",
+      "posted_at": "2026-10-16",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Freelance & Niche Tech",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
       "id": "linkedin-4489455498",
       "title": "UI/UX Designer (Full-Time)",
       "company": "Razib Marketing",
@@ -599,6 +619,25 @@
       "description_excerpt": ""
     },
     {
+      "id": "linkedin-4500835028",
+      "title": "Data Science Trainee",
+      "company": "ifarmer",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/data-science-trainee-at-ifarmer-4500835028",
+      "posted_at": "2026-12-10",
+      "regex_job_type": "Fresher job",
+      "regex_category": "AI, Data & Machine Learning",
+      "regex_experience_text": "Seniority level Entry level",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Salary: BDT 15,000/month",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "Position: Data Science Trainee Salary: BDT 15,000/month Department: Data Science Duration: 6 Months (with a high chance of full-time employment based on performance evaluation) Weekly Holiday: 2 days (Friday & Saturday) Location: Head Office (Gulshan 2) About ifarmer ifarmer is an award-winning agri-fintech company delivering innovative financial services for smallholder farmers. By combining agri"
+    },
+    {
       "id": "linkedin-4489388792",
       "title": "Strategy & Value Consultant - Data Analyst",
       "company": "Optimizely",
@@ -635,6 +674,44 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "Job Title: Product Designer Organization: PEN Global (concern of PEN Group) Position: Product Designer Location: On-Site, Agrabad, Chattogram, Bangladesh (no remote or hybrid option) Salary Range: 65,000- to 74,000- BDT Per month (Higher for an exceptional portfolio) Employment Type: Full-Time Reports to: Design Lead Before you apply: this role is fully on-site in Chattogram. If you live elsewhere"
+    },
+    {
+      "id": "linkedin-4499674578",
+      "title": "Network Engineer",
+      "company": "Techify Care",
+      "location": "Khilkhet Thana, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/network-engineer-at-techify-care-4499674578",
+      "posted_at": "2026-12-10",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Cloud, Infrastructure & DevOps",
+      "regex_experience_text": "Seniority level Entry level",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "Shipment Pickup & Onsite Delivery Coordination We are looking for Freelance Network Engineers who can pick up the device and do onsite delivery and install the device on the onsite delivery location. Equipment Details: Part ID: C1111-8P (Cisco ISR 1100 Series Router) Shipment Reference: 291shipment Carton ID: DM1MIX28 Shipment: 1 shipment Pickup Details: The equipment needs to be collected from th"
+    },
+    {
+      "id": "linkedin-4500255969",
+      "title": "IT Support Engineer – End User Computing (EUC)",
+      "company": "Flyte Solutions Ltd.",
+      "location": "Uttara Model Town, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/it-support-engineer-%E2%80%93-end-user-computing-euc-at-flyte-solutions-ltd-4500255969",
+      "posted_at": "2026-12-09",
+      "regex_job_type": "Fresher job",
+      "regex_category": "ITES, Support & Customer Success",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
     },
     {
       "id": "linkedin-4498413104",
@@ -730,82 +807,6 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "Position: ML Engineer Type: Contract Compensation: $60-$120/hour (paid per task that meets project specifications) Location: Remote Commitment: About 15 hours a week, flexible schedule Role Responsibilities - Create, solve, review and validate machine learning engineering tasks for AI training. - Develop and validate models, training pipelines, inference systems and evaluation systems. - Build rep"
-    },
-    {
-      "id": "linkedin-4495992057",
-      "title": "AI & ML Engineer",
-      "company": "Code Logic AI",
-      "location": "Dinajpur, Rangpur Division, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/ai-ml-engineer-at-code-logic-ai-4495992057",
-      "posted_at": "2026-12-01",
-      "regex_job_type": "Fresher job",
-      "regex_category": "AI, Data & Machine Learning",
-      "regex_experience_text": "Seniority level Entry level",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Company Description Code Logic AI is a technology-focused brand dedicated to software development, programming, and innovation in emerging technologies. The organization builds software applications, creates programming tutorials, and shares practical knowledge about software development with a global audience. Code Logic AI places strong emphasis on Python, Java, problem solving, and modern softw"
-    },
-    {
-      "id": "linkedin-4492909229",
-      "title": "National Project Officer/ Associate (Natural, Social and Human Sciences)",
-      "company": "UNESCO Dhaka",
-      "location": "Dhaka, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/national-project-officer-associate-natural-social-and-human-sciences-at-unesco-dhaka-4492909229",
-      "posted_at": "2026-11-20",
-      "regex_job_type": "Fresher job",
-      "regex_category": "ITES, Support & Customer Success",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "JOB DETAILS Type of contract : Service Contract Level : SC8 Hiring Unit : Social and Human Sciences Sector (SHS) Duty Station : Dhaka Work location : On site Duration of contract : 12 months Hiring open to : External candidates Application deadline (Midnight UTC+6 Time) : 09/12/2026 UNESCO Core Values: Commitment to the Organization, Integrity, Respect for Diversity, Professionalism ORGANIZATIONAL"
-    },
-    {
-      "id": "linkedin-4477348901",
-      "title": "Embedded Systems & SBC Engineer",
-      "company": "Worksprout",
-      "location": "Rajshahi, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/embedded-systems-sbc-engineer-at-worksprout-4477348901",
-      "posted_at": "2026-10-16",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Software Development & Engineering",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Salary negotiable",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Back to all opportunities JOB OPPORTUNITY: Hardware & IoT Embedded Systems & SBC Engineer Rajshahi, Bangladesh (Onsite) Full-time 08:00 – 17:00 (BST) Onsite 2 Openings Apply for This Role About WorkSprout WorkSprout is a deep-tech engineering and design partner across twelve practice areas — TinyML & Edge AI, Custom AI Development, AI Automation & Agents, Data Engineering & Collection, IoT Solutio"
-    },
-    {
-      "id": "linkedin-4462774205",
-      "title": "Computer Vision & Robotics Engineer",
-      "company": "Worksprout",
-      "location": "Rajshahi, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/computer-vision-robotics-engineer-at-worksprout-4462774205",
-      "posted_at": "2026-09-03",
-      "regex_job_type": "Fresher job",
-      "regex_category": "AI, Data & Machine Learning",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Salary negotiable",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Back to all opportunities JOB OPPORTUNITY: Robotics & Automation Computer Vision & Robotics Engineer Rajshahi, Bangladesh (Onsite) Full-time 08:00 – 17:00 (BST) Onsite 2 Openings Apply for This Role About WorkSprout WorkSprout is a deep-tech engineering and design partner across twelve practice areas — TinyML & Edge AI, Custom AI Development, AI Automation & Agents, Data Engineering & Collection, "
     }
   ]
 }
