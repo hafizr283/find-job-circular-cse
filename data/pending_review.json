@@ -1,11 +1,11 @@
 {
-  "built_at": "2026-12-11T16:49:15+00:00",
+  "built_at": "2026-12-12T11:27:18+00:00",
   "review_version": 1,
-  "dataset_generated_at": "2026-12-11T16:49:15+00:00",
-  "total_jobs": 176,
-  "needing_review": 137,
+  "dataset_generated_at": "2026-12-12T11:27:18+00:00",
+  "total_jobs": 173,
+  "needing_review": 133,
   "in_this_batch": 40,
-  "remaining_after_batch": 97,
+  "remaining_after_batch": 93,
   "valid_categories": [
     "Software Development & Engineering",
     "AI, Data & Machine Learning",
@@ -18,6 +18,26 @@
     "Other CSE"
   ],
   "pending": [
+    {
+      "id": "linkedin-4500557555",
+      "title": "Software Engineer (Data Engineering Focus)",
+      "company": "ZeuZ",
+      "location": "Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/software-engineer-data-engineering-focus-at-zeuz-4500557555",
+      "posted_at": "2026-12-12",
+      "regex_job_type": "Fresher job",
+      "regex_category": "AI, Data & Machine Learning",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
     {
       "id": "linkedin-4496802628",
       "title": "Security Engineer",
@@ -139,26 +159,6 @@
       "description_excerpt": ""
     },
     {
-      "id": "linkedin-4484381321",
-      "title": "ML Engineer | $60-$120/hr Remote",
-      "company": "Remotefolio",
-      "location": "Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/ml-engineer-%2460-%24120-hr-remote-at-remotefolio-4484381321",
-      "posted_at": "2026-11-30",
-      "regex_job_type": "Fresher job",
-      "regex_category": "AI, Data & Machine Learning",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "company not in the reputation registry",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
       "id": "linkedin-4496076431",
       "title": "Applied AI Engineer (Computer Vision and LLM)",
       "company": "Betopia Limited",
@@ -227,6 +227,26 @@
       "posted_at": "2026-11-28",
       "regex_job_type": "Fresher job",
       "regex_category": "Cloud, Infrastructure & DevOps",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
+      "id": "linkedin-4495384798",
+      "title": "IT Executive",
+      "company": "Chemist Box",
+      "location": "Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/it-executive-at-chemist-box-4495384798",
+      "posted_at": "2026-11-28",
+      "regex_job_type": "Fresher job",
+      "regex_category": "ITES, Support & Customer Success",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -527,26 +547,6 @@
       "posted_at": "2026-11-08",
       "regex_job_type": "Fresher job",
       "regex_category": "Cloud, Infrastructure & DevOps",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "company not in the reputation registry",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
-      "id": "linkedin-4485598449",
-      "title": "AI Training Specialist - Python Developer",
-      "company": "Rise Data Labs",
-      "location": "Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/ai-training-specialist-python-developer-at-rise-data-labs-4485598449",
-      "posted_at": "2026-11-05",
-      "regex_job_type": "Fresher job",
-      "regex_category": "AI, Data & Machine Learning",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
