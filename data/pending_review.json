@@ -1,11 +1,11 @@
 {
-  "built_at": "2026-12-13T03:14:44+00:00",
+  "built_at": "2026-12-13T21:52:37+00:00",
   "review_version": 1,
-  "dataset_generated_at": "2026-12-13T03:14:44+00:00",
-  "total_jobs": 175,
-  "needing_review": 134,
+  "dataset_generated_at": "2026-12-13T21:52:37+00:00",
+  "total_jobs": 174,
+  "needing_review": 132,
   "in_this_batch": 40,
-  "remaining_after_batch": 94,
+  "remaining_after_batch": 92,
   "valid_categories": [
     "Software Development & Engineering",
     "AI, Data & Machine Learning",
@@ -27,6 +27,46 @@
       "posted_at": "2026-12-12",
       "regex_job_type": "Fresher job",
       "regex_category": "AI, Data & Machine Learning",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
+      "id": "linkedin-4499674578",
+      "title": "Network Engineer",
+      "company": "Techify Care",
+      "location": "Khilkhet Thana, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/network-engineer-at-techify-care-4499674578",
+      "posted_at": "2026-12-10",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Cloud, Infrastructure & DevOps",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
+      "id": "linkedin-4497442256",
+      "title": "Product Designer",
+      "company": "PEN Global",
+      "location": "Chattogram, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/product-designer-at-pen-global-4497442256",
+      "posted_at": "2026-12-08",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Product, Design & UI/UX",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -579,26 +619,6 @@
       "description_excerpt": ""
     },
     {
-      "id": "linkedin-4489445820",
-      "title": "Jr. WordPress & Elementor Developer (Full Time)",
-      "company": "Razib Marketing",
-      "location": "Savar Cantonment, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/jr-wordpress-elementor-developer-full-time-at-razib-marketing-4489445820",
-      "posted_at": "2026-10-16",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Freelance & Niche Tech",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "company not in the reputation registry",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
       "id": "linkedin-4489455498",
       "title": "UI/UX Designer (Full-Time)",
       "company": "Razib Marketing",
@@ -697,6 +717,25 @@
       "description_excerpt": ""
     },
     {
+      "id": "linkedin-4501593434",
+      "title": "Full-stack & Hardware Integration Engineer (biometrics & Devops)",
+      "company": "Infratech Consultants Ltd.",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/full-stack-hardware-integration-engineer-biometrics-devops-at-infratech-consultants-ltd-4501593434",
+      "posted_at": "2026-12-12",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Cloud, Infrastructure & DevOps",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "Job Description & Key Responsibilities Windows Local Hardware Bridge: Develop and maintain a lightweight, resilient C# / .NET 10 (LTS) Windows Service running on 35 Windows 11 Pro reception PCs, exposing secure localhost REST and WebSocket APIs to the PIS web application. Biometric & Peripheral SDKs: Integrate vendor Windows SDKs (C/C++ DLLs via P/Invoke, COM, or .NET wrappers) for IriShield/Eyeco"
+    },
+    {
       "id": "linkedin-4500550632",
       "title": "AI-POWERED STUDENT ADVISORY & RECRUITMENT INTERNSHIP",
       "company": "Sticker Visa",
@@ -735,63 +774,6 @@
       "description_excerpt": "Duration: 1 Year Compensation: Paid Postdoctoral Program GAO Group & Aperture Venture Studio are looking for recent PhDs and early-career researchers for a paid Postdoctoral Researcher position focused on AI and IoT. The role focuses on IoT systems, intelligent connected devices, edge computing, sensing and AI-enabled systems, with opportunities to develop practical prototypes, applications and po"
     },
     {
-      "id": "linkedin-4497442256",
-      "title": "Product Designer",
-      "company": "PEN Global",
-      "location": "Chattogram, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/product-designer-at-pen-global-4497442256",
-      "posted_at": "2026-12-08",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Product, Design & UI/UX",
-      "regex_experience_text": "Entry level indicated",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Job Title: Product Designer Organization: PEN Global (concern of PEN Group) Position: Product Designer Location: On-Site, Agrabad, Chattogram, Bangladesh (no remote or hybrid option) Salary Range: 65,000- to 74,000- BDT Per month (Higher for an exceptional portfolio) Employment Type: Full-Time Reports to: Design Lead Before you apply: this role is fully on-site in Chattogram. If you live elsewhere"
-    },
-    {
-      "id": "linkedin-4489245819",
-      "title": "Technical Writer II",
-      "company": "Optimizely",
-      "location": "Dhaka, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/technical-writer-ii-at-optimizely-4489245819",
-      "posted_at": "2026-12-04",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Freelance & Niche Tech",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
-      "id": "linkedin-4499674578",
-      "title": "Network Engineer",
-      "company": "Techify Care",
-      "location": "Khilkhet Thana, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/network-engineer-at-techify-care-4499674578",
-      "posted_at": "2026-12-10",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Cloud, Infrastructure & DevOps",
-      "regex_experience_text": "Seniority level Entry level",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Shipment Pickup & Onsite Delivery Coordination We are looking for Freelance Network Engineers who can pick up the device and do onsite delivery and install the device on the onsite delivery location. Equipment Details: Part ID: C1111-8P (Cisco ISR 1100 Series Router) Shipment Reference: 291shipment Carton ID: DM1MIX28 Shipment: 1 shipment Pickup Details: The equipment needs to be collected from th"
-    },
-    {
       "id": "linkedin-4498413104",
       "title": "Artificial Intelligence Engineer",
       "company": "Neufast",
@@ -809,6 +791,25 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "Neufast is a VC-backed award-winning HR Tech startup company with the mission to make talent assessment faster and fairer with artificial intelligence. Our AI-powered recruitment and assessment platform is being adopted by educational institute, recruitment firms and corporates in South East Asia and Hong Kong. We are passionately looking for talents to join our growing team. BENEFITS: · Competiti"
+    },
+    {
+      "id": "linkedin-4495352789",
+      "title": "Intern - Embedded Systems Engineering",
+      "company": "Project 2morrow Software Ltd.",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/intern-embedded-systems-engineering-at-project-2morrow-software-ltd-4495352789",
+      "posted_at": "2026-11-28",
+      "regex_job_type": "Internship",
+      "regex_category": "Cloud, Infrastructure & DevOps",
+      "regex_experience_text": "Entry level indicated",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "stipend",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "Position : Intern - Embedded Systems Engineering Company : Project 2morrow Software Ltd. Department : IoT & Embedded Systems Employment status : Internship (full-time), with opportunity for permanent placement Workplace : Work at office Lab / our factory including field visits for installation and testing Present Job location : Banani, Dhaka Stipend : Negotiable Application deadline : 02-Dec-2026 "
     }
   ]
 }
