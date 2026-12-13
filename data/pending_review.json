@@ -1,11 +1,11 @@
 {
-  "built_at": "2026-12-12T11:27:18+00:00",
+  "built_at": "2026-12-13T03:14:44+00:00",
   "review_version": 1,
-  "dataset_generated_at": "2026-12-12T11:27:18+00:00",
-  "total_jobs": 173,
-  "needing_review": 133,
+  "dataset_generated_at": "2026-12-13T03:14:44+00:00",
+  "total_jobs": 175,
+  "needing_review": 134,
   "in_this_batch": 40,
-  "remaining_after_batch": 93,
+  "remaining_after_batch": 94,
   "valid_categories": [
     "Software Development & Engineering",
     "AI, Data & Machine Learning",
@@ -419,26 +419,6 @@
       "description_excerpt": ""
     },
     {
-      "id": "linkedin-4488918065",
-      "title": "Security Engineer Partner | AppSec",
-      "company": "Jusbrasil",
-      "location": "Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/security-engineer-partner-appsec-at-jusbrasil-4488918065",
-      "posted_at": "2026-11-13",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Cybersecurity & Risk",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "company not in the reputation registry",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
       "id": "linkedin-4488913264",
       "title": "PhD Data Scientist Consultant",
       "company": "Aligned Labs",
@@ -599,6 +579,26 @@
       "description_excerpt": ""
     },
     {
+      "id": "linkedin-4489445820",
+      "title": "Jr. WordPress & Elementor Developer (Full Time)",
+      "company": "Razib Marketing",
+      "location": "Savar Cantonment, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/jr-wordpress-elementor-developer-full-time-at-razib-marketing-4489445820",
+      "posted_at": "2026-10-16",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Freelance & Niche Tech",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
       "id": "linkedin-4489455498",
       "title": "UI/UX Designer (Full-Time)",
       "company": "Razib Marketing",
@@ -697,6 +697,25 @@
       "description_excerpt": ""
     },
     {
+      "id": "linkedin-4500550632",
+      "title": "AI-POWERED STUDENT ADVISORY & RECRUITMENT INTERNSHIP",
+      "company": "Sticker Visa",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/ai-powered-student-advisory-recruitment-internship-at-sticker-visa-4500550632",
+      "posted_at": "2026-12-12",
+      "regex_job_type": "Internship",
+      "regex_category": "AI, Data & Machine Learning",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "Sticker Visa | Mirpur DOHS, Dhaka | Full-Time, On-Site Do you enjoy communicating with people, understanding their goals, and helping them make important decisions? Sticker Visa is expanding its Student Advisory & Recruitment Team to support students exploring international education and visa opportunities across 40+ countries. Our consultants are supported by an advanced CRM ecosystem and AI-powe"
+    },
+    {
       "id": "linkedin-4499165185",
       "title": "Postdoctoral Researcher – AI & IoT",
       "company": "GAOGROUP Inc.",
@@ -735,6 +754,25 @@
       "description_excerpt": "Job Title: Product Designer Organization: PEN Global (concern of PEN Group) Position: Product Designer Location: On-Site, Agrabad, Chattogram, Bangladesh (no remote or hybrid option) Salary Range: 65,000- to 74,000- BDT Per month (Higher for an exceptional portfolio) Employment Type: Full-Time Reports to: Design Lead Before you apply: this role is fully on-site in Chattogram. If you live elsewhere"
     },
     {
+      "id": "linkedin-4489245819",
+      "title": "Technical Writer II",
+      "company": "Optimizely",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/technical-writer-ii-at-optimizely-4489245819",
+      "posted_at": "2026-12-04",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Freelance & Niche Tech",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
       "id": "linkedin-4499674578",
       "title": "Network Engineer",
       "company": "Techify Care",
@@ -771,44 +809,6 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "Neufast is a VC-backed award-winning HR Tech startup company with the mission to make talent assessment faster and fairer with artificial intelligence. Our AI-powered recruitment and assessment platform is being adopted by educational institute, recruitment firms and corporates in South East Asia and Hong Kong. We are passionately looking for talents to join our growing team. BENEFITS: · Competiti"
-    },
-    {
-      "id": "linkedin-4495352789",
-      "title": "Intern - Embedded Systems Engineering",
-      "company": "Project 2morrow Software Ltd.",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/intern-embedded-systems-engineering-at-project-2morrow-software-ltd-4495352789",
-      "posted_at": "2026-11-28",
-      "regex_job_type": "Internship",
-      "regex_category": "Cloud, Infrastructure & DevOps",
-      "regex_experience_text": "Entry level indicated",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "stipend",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Position : Intern - Embedded Systems Engineering Company : Project 2morrow Software Ltd. Department : IoT & Embedded Systems Employment status : Internship (full-time), with opportunity for permanent placement Workplace : Work at office Lab / our factory including field visits for installation and testing Present Job location : Banani, Dhaka Stipend : Negotiable Application deadline : 02-Dec-2026 "
-    },
-    {
-      "id": "linkedin-4497536120",
-      "title": "Penetration Tester",
-      "company": "CipherShield",
-      "location": "Dhaka, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/penetration-tester-at-ciphershield-4497536120",
-      "posted_at": "2026-12-04",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Cybersecurity & Risk",
-      "regex_experience_text": "Seniority level Entry level",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Company Description CipherShield is an Australia-based multinational cybersecurity and GRC consultancy, recognised as a CREST-accredited penetration testing provider and PCI DSS Qualified Security Assessor (QSA). Headquartered in Western Australia with a growing presence across the Asia–Pacific (APAC) region, the company supports organizations in complex regulatory environments to protect critical"
     }
   ]
 }
