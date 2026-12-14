@@ -1,11 +1,11 @@
 {
-  "built_at": "2026-12-13T21:52:37+00:00",
+  "built_at": "2026-12-14T15:59:53+00:00",
   "review_version": 1,
-  "dataset_generated_at": "2026-12-13T21:52:37+00:00",
-  "total_jobs": 174,
-  "needing_review": 132,
+  "dataset_generated_at": "2026-12-14T15:59:53+00:00",
+  "total_jobs": 172,
+  "needing_review": 131,
   "in_this_batch": 40,
-  "remaining_after_batch": 92,
+  "remaining_after_batch": 91,
   "valid_categories": [
     "Software Development & Engineering",
     "AI, Data & Machine Learning",
@@ -47,26 +47,6 @@
       "posted_at": "2026-12-10",
       "regex_job_type": "Fresher job",
       "regex_category": "Cloud, Infrastructure & DevOps",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "company not in the reputation registry",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
-      "id": "linkedin-4497442256",
-      "title": "Product Designer",
-      "company": "PEN Global",
-      "location": "Chattogram, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/product-designer-at-pen-global-4497442256",
-      "posted_at": "2026-12-08",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Product, Design & UI/UX",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -219,66 +199,6 @@
       "description_excerpt": ""
     },
     {
-      "id": "linkedin-4495607202",
-      "title": "Network And System Administrator (Mid/Junior)",
-      "company": "NeuraTech Ltd.",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/network-and-system-administrator-mid-junior-at-neuratech-ltd-4495607202",
-      "posted_at": "2026-11-29",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Cloud, Infrastructure & DevOps",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "company not in the reputation registry",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
-      "id": "linkedin-4496849140",
-      "title": "Cybersecurity Intern (3 Months, Remote, Unpaid)",
-      "company": "Cyber Bit Byte",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/cybersecurity-intern-3-months-remote-unpaid-at-cyber-bit-byte-4496849140",
-      "posted_at": "2026-12-08",
-      "regex_job_type": "Internship",
-      "regex_category": "Cybersecurity & Risk",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Unpaid",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "company not in the reputation registry",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
-      "id": "linkedin-4495362323",
-      "title": "Junior Embedded Systems Engineer",
-      "company": "Project 2morrow Software Ltd.",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/junior-embedded-systems-engineer-at-project-2morrow-software-ltd-4495362323",
-      "posted_at": "2026-11-28",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Cloud, Infrastructure & DevOps",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "company not in the reputation registry",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
       "id": "linkedin-4495384798",
       "title": "IT Executive",
       "company": "Chemist Box",
@@ -287,6 +207,26 @@
       "posted_at": "2026-11-28",
       "regex_job_type": "Fresher job",
       "regex_category": "ITES, Support & Customer Success",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
+      "id": "linkedin-4495248746",
+      "title": "Junior Full-Stack Developer (React & Laravel)",
+      "company": "Jubilee Technology",
+      "location": "Chattogram, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/junior-full-stack-developer-react-laravel-at-jubilee-technology-4495248746",
+      "posted_at": "2026-11-26",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Software Development & Engineering",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -447,6 +387,26 @@
       "posted_at": "2026-11-16",
       "regex_job_type": "Fresher job",
       "regex_category": "Software Development & Engineering",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
+      "id": "linkedin-4488918065",
+      "title": "Security Engineer Partner | AppSec",
+      "company": "Jusbrasil",
+      "location": "Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/security-engineer-partner-appsec-at-jusbrasil-4488918065",
+      "posted_at": "2026-11-13",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Cybersecurity & Risk",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -679,6 +639,64 @@
       "description_excerpt": ""
     },
     {
+      "id": "linkedin-4496849140",
+      "title": "Cybersecurity Intern (3 Months, Remote, Unpaid)",
+      "company": "Cyber Bit Byte",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/cybersecurity-intern-3-months-remote-unpaid-at-cyber-bit-byte-4496849140",
+      "posted_at": "2026-12-08",
+      "regex_job_type": "Internship",
+      "regex_category": "Cybersecurity & Risk",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Unpaid",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
+      "id": "linkedin-4501223994",
+      "title": "Competitive Programmer Intern",
+      "company": "DeshIT-BD",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/competitive-programmer-intern-at-deshit-bd-4501223994",
+      "posted_at": "2026-12-14",
+      "regex_job_type": "Internship",
+      "regex_category": "Software Development & Engineering",
+      "regex_experience_text": "Entry level indicated",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Salary: BDT 7,000",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "Company: DeshIT-BD Location: Dhaka, Bangladesh Workplace Type: On-site Job Type: Internship Monthly Salary: BDT 7,000–10,000 Job Overview DeshIT-BD is looking for a passionate Competitive Programmer Intern with strong analytical thinking, problem-solving skills, and an interest in software development. Key Responsibilities Solve complex programming and algorithmic problems. Develop efficient, opti"
+    },
+    {
+      "id": "linkedin-4499126628",
+      "title": "Pre-Sales Solutions Engineer",
+      "company": "Miter",
+      "location": "Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/pre-sales-solutions-engineer-at-miter-4499126628",
+      "posted_at": "2026-12-11",
+      "regex_job_type": "Fresher job",
+      "regex_category": "ITES, Support & Customer Success",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "salary",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "Listed on SalesJobs.Now, a job board for sales jobs from the team behind AITraining.jobs. A Better Built World At Miter, we’re on a mission to help construction contractors build with confidence. If we’re successful, we’ll make it easier and faster to build critical physical infrastructure - roads, bridges, utilities, data centers, housing, etc. For decades, construction and field services contrac"
+    },
+    {
       "id": "linkedin-4500835028",
       "title": "Data Science Trainee",
       "company": "ifarmer",
@@ -696,6 +714,25 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "Position: Data Science Trainee Salary: BDT 15,000/month Department: Data Science Duration: 6 Months (with a high chance of full-time employment based on performance evaluation) Weekly Holiday: 2 days (Friday & Saturday) Location: Head Office (Gulshan 2) About ifarmer ifarmer is an award-winning agri-fintech company delivering innovative financial services for smallholder farmers. By combining agri"
+    },
+    {
+      "id": "linkedin-4499979816",
+      "title": "Bengali Language AI QA & Labeler Specialist",
+      "company": "Thoth AI",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/bengali-language-ai-qa-labeler-specialist-at-thoth-ai-4499979816",
+      "posted_at": "2026-12-14",
+      "regex_job_type": "Fresher job",
+      "regex_category": "AI, Data & Machine Learning",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "Job Summary : We are seeking detail-oriented Bengali language AI QA and Labeler Specialists to review, label, and categorize content, ensuring accuracy and consistency in daily operations. The role supports AI model training, content moderation, quality improvement, and platform safety through monitoring, reporting, and continuous process improvement. ﻿Key Responsibilities (Quality Assurance) : 1)"
     },
     {
       "id": "linkedin-4489388792",
@@ -772,44 +809,6 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "Duration: 1 Year Compensation: Paid Postdoctoral Program GAO Group & Aperture Venture Studio are looking for recent PhDs and early-career researchers for a paid Postdoctoral Researcher position focused on AI and IoT. The role focuses on IoT systems, intelligent connected devices, edge computing, sensing and AI-enabled systems, with opportunities to develop practical prototypes, applications and po"
-    },
-    {
-      "id": "linkedin-4498413104",
-      "title": "Artificial Intelligence Engineer",
-      "company": "Neufast",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/artificial-intelligence-engineer-at-neufast-4498413104",
-      "posted_at": "2026-12-07",
-      "regex_job_type": "Fresher job",
-      "regex_category": "AI, Data & Machine Learning",
-      "regex_experience_text": "Seniority level Entry level",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Neufast is a VC-backed award-winning HR Tech startup company with the mission to make talent assessment faster and fairer with artificial intelligence. Our AI-powered recruitment and assessment platform is being adopted by educational institute, recruitment firms and corporates in South East Asia and Hong Kong. We are passionately looking for talents to join our growing team. BENEFITS: · Competiti"
-    },
-    {
-      "id": "linkedin-4495352789",
-      "title": "Intern - Embedded Systems Engineering",
-      "company": "Project 2morrow Software Ltd.",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/intern-embedded-systems-engineering-at-project-2morrow-software-ltd-4495352789",
-      "posted_at": "2026-11-28",
-      "regex_job_type": "Internship",
-      "regex_category": "Cloud, Infrastructure & DevOps",
-      "regex_experience_text": "Entry level indicated",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "stipend",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Position : Intern - Embedded Systems Engineering Company : Project 2morrow Software Ltd. Department : IoT & Embedded Systems Employment status : Internship (full-time), with opportunity for permanent placement Workplace : Work at office Lab / our factory including field visits for installation and testing Present Job location : Banani, Dhaka Stipend : Negotiable Application deadline : 02-Dec-2026 "
     }
   ]
 }
