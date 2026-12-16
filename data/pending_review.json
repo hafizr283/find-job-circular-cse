@@ -1,8 +1,8 @@
 {
-  "built_at": "2026-12-15T13:11:10+00:00",
+  "built_at": "2026-12-16T08:16:31+00:00",
   "review_version": 1,
-  "dataset_generated_at": "2026-12-15T13:11:10+00:00",
-  "total_jobs": 162,
+  "dataset_generated_at": "2026-12-16T08:16:31+00:00",
+  "total_jobs": 161,
   "needing_review": 126,
   "in_this_batch": 40,
   "remaining_after_batch": 86,
@@ -18,6 +18,26 @@
     "Other CSE"
   ],
   "pending": [
+    {
+      "id": "linkedin-4481537456",
+      "title": "Technical Support Engineer",
+      "company": "Imou",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/technical-support-engineer-at-imou-4481537456",
+      "posted_at": "2026-12-16",
+      "regex_job_type": "Fresher job",
+      "regex_category": "ITES, Support & Customer Success",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
     {
       "id": "linkedin-4501922269",
       "title": "Analyst, IT Cyber Security",
@@ -54,26 +74,6 @@
       "review_reasons": [
         "posting status not confirmed open",
         "company not in the reputation registry",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
-      "id": "linkedin-4498959666",
-      "title": "VAPT Test Engineer",
-      "company": "Synesis IT PLC.",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/vapt-test-engineer-at-synesis-it-plc-4498959666",
-      "posted_at": "2026-12-06",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Other CSE",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "category unresolved",
         "description missing, classification rests on the title alone"
       ],
       "description_excerpt": ""
@@ -259,6 +259,26 @@
       "description_excerpt": ""
     },
     {
+      "id": "linkedin-4495248746",
+      "title": "Junior Full-Stack Developer (React & Laravel)",
+      "company": "Jubilee Technology",
+      "location": "Chattogram, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/junior-full-stack-developer-react-laravel-at-jubilee-technology-4495248746",
+      "posted_at": "2026-11-26",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Software Development & Engineering",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
       "id": "linkedin-4494162283",
       "title": "UI/UX Designer",
       "company": "WPP Production",
@@ -327,46 +347,6 @@
       "posted_at": "2026-11-18",
       "regex_job_type": "Fresher job",
       "regex_category": "Cybersecurity & Risk",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "company not in the reputation registry",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
-      "id": "linkedin-4491575008",
-      "title": "Data Analyst",
-      "company": "Bangladesh Lamps PLC.",
-      "location": "Banani, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/data-analyst-at-bangladesh-lamps-plc-4491575008",
-      "posted_at": "2026-11-17",
-      "regex_job_type": "Fresher job",
-      "regex_category": "AI, Data & Machine Learning",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "company not in the reputation registry",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
-      "id": "linkedin-4481537456",
-      "title": "Technical Support Engineer",
-      "company": "Imou",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/technical-support-engineer-at-imou-4481537456",
-      "posted_at": "2026-11-17",
-      "regex_job_type": "Fresher job",
-      "regex_category": "ITES, Support & Customer Success",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -539,26 +519,6 @@
       "description_excerpt": ""
     },
     {
-      "id": "linkedin-4489445820",
-      "title": "Jr. WordPress & Elementor Developer (Full Time)",
-      "company": "Razib Marketing",
-      "location": "Savar Cantonment, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/jr-wordpress-elementor-developer-full-time-at-razib-marketing-4489445820",
-      "posted_at": "2026-10-16",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Freelance & Niche Tech",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "company not in the reputation registry",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
       "id": "linkedin-4489455498",
       "title": "UI/UX Designer (Full-Time)",
       "company": "Razib Marketing",
@@ -587,6 +547,26 @@
       "posted_at": "2026-10-07",
       "regex_job_type": "Fresher job",
       "regex_category": "ITES, Support & Customer Success",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
+      "id": "linkedin-4462774205",
+      "title": "Computer Vision & Robotics Engineer",
+      "company": "Worksprout",
+      "location": "Rajshahi, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/computer-vision-robotics-engineer-at-worksprout-4462774205",
+      "posted_at": "2026-09-03",
+      "regex_job_type": "Fresher job",
+      "regex_category": "AI, Data & Machine Learning",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -807,6 +787,25 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "Sticker Visa | Mirpur DOHS, Dhaka | Full-Time, On-Site Do you enjoy communicating with people, understanding their goals, and helping them make important decisions? Sticker Visa is expanding its Student Advisory & Recruitment Team to support students exploring international education and visa opportunities across 40+ countries. Our consultants are supported by an advanced CRM ecosystem and AI-powe"
+    },
+    {
+      "id": "linkedin-4499165185",
+      "title": "Postdoctoral Researcher – AI & IoT",
+      "company": "GAOGROUP Inc.",
+      "location": "Rajshahi, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/postdoctoral-researcher-%E2%80%93-ai-iot-at-gaogroup-inc-4499165185",
+      "posted_at": "2026-12-11",
+      "regex_job_type": "Fresher job",
+      "regex_category": "AI, Data & Machine Learning",
+      "regex_experience_text": "Seniority level Entry level",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "Duration: 1 Year Compensation: Paid Postdoctoral Program GAO Group & Aperture Venture Studio are looking for recent PhDs and early-career researchers for a paid Postdoctoral Researcher position focused on AI and IoT. The role focuses on IoT systems, intelligent connected devices, edge computing, sensing and AI-enabled systems, with opportunities to develop practical prototypes, applications and po"
     }
   ]
 }
