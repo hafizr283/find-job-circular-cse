@@ -1,11 +1,11 @@
 {
-  "built_at": "2026-12-18T07:04:13+00:00",
+  "built_at": "2026-12-18T17:07:13+00:00",
   "review_version": 1,
-  "dataset_generated_at": "2026-12-18T07:04:13+00:00",
-  "total_jobs": 164,
-  "needing_review": 135,
+  "dataset_generated_at": "2026-12-18T17:07:13+00:00",
+  "total_jobs": 158,
+  "needing_review": 127,
   "in_this_batch": 40,
-  "remaining_after_batch": 95,
+  "remaining_after_batch": 87,
   "valid_categories": [
     "Software Development & Engineering",
     "AI, Data & Machine Learning",
@@ -94,26 +94,6 @@
       "review_reasons": [
         "posting status not confirmed open",
         "company not in the reputation registry",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
-      "id": "linkedin-4498959666",
-      "title": "VAPT Test Engineer",
-      "company": "Synesis IT PLC.",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/vapt-test-engineer-at-synesis-it-plc-4498959666",
-      "posted_at": "2026-12-06",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Other CSE",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "category unresolved",
         "description missing, classification rests on the title alone"
       ],
       "description_excerpt": ""
@@ -219,26 +199,6 @@
       "description_excerpt": ""
     },
     {
-      "id": "linkedin-4497133633",
-      "title": "Digital Product Designer (UI/UX), Part-Time Contract",
-      "company": "arcloops",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/digital-product-designer-ui-ux-part-time-contract-at-arcloops-4497133633",
-      "posted_at": "2026-12-03",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Product, Design & UI/UX",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "company not in the reputation registry",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
       "id": "linkedin-4496718095",
       "title": "Baker Technical Support, Bangladesh",
       "company": "Lesaffre",
@@ -327,26 +287,6 @@
       "posted_at": "2026-11-24",
       "regex_job_type": "Fresher job",
       "regex_category": "Product, Design & UI/UX",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "company not in the reputation registry",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
-      "id": "linkedin-4493386028",
-      "title": "Training Specialist - AI & Prompt Engineering",
-      "company": "Shera International Group",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/training-specialist-ai-prompt-engineering-at-shera-international-group-4493386028",
-      "posted_at": "2026-11-22",
-      "regex_job_type": "Fresher job",
-      "regex_category": "AI, Data & Machine Learning",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -539,6 +479,26 @@
       "description_excerpt": ""
     },
     {
+      "id": "linkedin-4488310326",
+      "title": "Technical Support Engineer - xCloud Hosting (Night Shift)",
+      "company": "Startise",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/technical-support-engineer-xcloud-hosting-night-shift-at-startise-4488310326",
+      "posted_at": "2026-11-10",
+      "regex_job_type": "Fresher job",
+      "regex_category": "ITES, Support & Customer Success",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
       "id": "linkedin-4488756906",
       "title": "System Administrator (Linux/Unix)",
       "company": "Gildan",
@@ -695,25 +655,6 @@
       "description_excerpt": "Position: Data Science Trainee Salary: BDT 15,000/month Department: Data Science Duration: 6 Months (with a high chance of full-time employment based on performance evaluation) Weekly Holiday: 2 days (Friday & Saturday) Location: Head Office (Gulshan 2) About ifarmer ifarmer is an award-winning agri-fintech company delivering innovative financial services for smallholder farmers. By combining agri"
     },
     {
-      "id": "linkedin-4502332188",
-      "title": "Associate Manager, Data Engineering & Reporting, Information Technology",
-      "company": "BRAC Bank PLC",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/associate-manager-data-engineering-reporting-information-technology-at-brac-bank-plc-4502332188",
-      "posted_at": "2026-12-17",
-      "regex_job_type": "Fresher job",
-      "regex_category": "AI, Data & Machine Learning",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
       "id": "linkedin-4502432497",
       "title": "Wordpress Developer",
       "company": "Shilpiq",
@@ -807,6 +748,63 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "Project Oracle Optimization Manufacturing Project Project Purpose Optimize and stabilize Oracle usage across manufacturing operations, with a focus on finance, supply chain, security, and integrations. Role Purpose Own and manage Oracle security, roles, and access controls to ensure stable, compliant, and efficient access for manufacturing, plant, and corporate users during ongoing Oracle optimiza"
+    },
+    {
+      "id": "linkedin-4501462493",
+      "title": "Web Developer",
+      "company": "Shuzog",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/web-developer-at-shuzog-4501462493",
+      "posted_at": "2026-12-15",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Software Development & Engineering",
+      "regex_experience_text": "Seniority level Entry level",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "Company Description Shuzog Technologies Ltd is a modern employment technology company focused on connecting employers, job seekers, skilled professionals, and service providers in real time. The company builds digital solutions that streamline hiring, collaboration, and service delivery across multiple sectors. By leveraging innovative technology, Shuzog aims to make employment and professional en"
+    },
+    {
+      "id": "linkedin-4499979816",
+      "title": "Bengali Language AI QA & Labeler Specialist",
+      "company": "Thoth AI",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/bengali-language-ai-qa-labeler-specialist-at-thoth-ai-4499979816",
+      "posted_at": "2026-12-14",
+      "regex_job_type": "Fresher job",
+      "regex_category": "AI, Data & Machine Learning",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "Job Summary : We are seeking detail-oriented Bengali language AI QA and Labeler Specialists to review, label, and categorize content, ensuring accuracy and consistency in daily operations. The role supports AI model training, content moderation, quality improvement, and platform safety through monitoring, reporting, and continuous process improvement. ﻿Key Responsibilities (Quality Assurance) : 1)"
+    },
+    {
+      "id": "linkedin-4489388792",
+      "title": "Strategy & Value Consultant - Data Analyst",
+      "company": "Optimizely",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/strategy-value-consultant-data-analyst-at-optimizely-4489388792",
+      "posted_at": "2026-12-07",
+      "regex_job_type": "Fresher job",
+      "regex_category": "AI, Data & Machine Learning",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
     }
   ]
 }
