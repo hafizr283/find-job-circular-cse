@@ -1,11 +1,11 @@
 {
-  "built_at": "2026-12-18T00:56:43+00:00",
+  "built_at": "2026-12-18T07:04:13+00:00",
   "review_version": 1,
-  "dataset_generated_at": "2026-12-18T00:56:43+00:00",
-  "total_jobs": 161,
-  "needing_review": 131,
+  "dataset_generated_at": "2026-12-18T07:04:13+00:00",
+  "total_jobs": 164,
+  "needing_review": 135,
   "in_this_batch": 40,
-  "remaining_after_batch": 91,
+  "remaining_after_batch": 95,
   "valid_categories": [
     "Software Development & Engineering",
     "AI, Data & Machine Learning",
@@ -19,14 +19,14 @@
   ],
   "pending": [
     {
-      "id": "linkedin-4501922269",
-      "title": "Analyst, IT Cyber Security",
-      "company": "Gildan",
-      "location": "Gulshan, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/analyst-it-cyber-security-at-gildan-4501922269",
-      "posted_at": "2026-12-14",
+      "id": "linkedin-4500762969",
+      "title": "Full Stack Founding Engineer (React & Node.js / Python) – CPaaS & Telecom Messaging Platform(Omnichannel)",
+      "company": "Digital Cloud Communications",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/full-stack-founding-engineer-react-node-js-python-%E2%80%93-cpaas-telecom-messaging-platform-omnichannel-at-digital-cloud-communications-4500762969",
+      "posted_at": "2026-12-15",
       "regex_job_type": "Fresher job",
-      "regex_category": "Cybersecurity & Risk",
+      "regex_category": "Software Development & Engineering",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -59,14 +59,14 @@
       "description_excerpt": ""
     },
     {
-      "id": "linkedin-4500345807",
-      "title": "Frontend UI Engineer | $80-$100/hr Remote",
-      "company": "Remotefolio",
-      "location": "Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/frontend-ui-engineer-%2480-%24100-hr-remote-at-remotefolio-4500345807",
+      "id": "linkedin-4501922269",
+      "title": "Analyst, IT Cyber Security",
+      "company": "Gildan",
+      "location": "Gulshan, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/analyst-it-cyber-security-at-gildan-4501922269",
       "posted_at": "2026-12-14",
       "regex_job_type": "Fresher job",
-      "regex_category": "Software Development & Engineering",
+      "regex_category": "Cybersecurity & Risk",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -94,6 +94,26 @@
       "review_reasons": [
         "posting status not confirmed open",
         "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
+      "id": "linkedin-4498959666",
+      "title": "VAPT Test Engineer",
+      "company": "Synesis IT PLC.",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/vapt-test-engineer-at-synesis-it-plc-4498959666",
+      "posted_at": "2026-12-06",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Other CSE",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "category unresolved",
         "description missing, classification rests on the title alone"
       ],
       "description_excerpt": ""
@@ -279,6 +299,26 @@
       "description_excerpt": ""
     },
     {
+      "id": "linkedin-4495248746",
+      "title": "Junior Full-Stack Developer (React & Laravel)",
+      "company": "Jubilee Technology",
+      "location": "Chattogram, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/junior-full-stack-developer-react-laravel-at-jubilee-technology-4495248746",
+      "posted_at": "2026-11-26",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Software Development & Engineering",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
       "id": "linkedin-4494162283",
       "title": "UI/UX Designer",
       "company": "WPP Production",
@@ -287,6 +327,46 @@
       "posted_at": "2026-11-24",
       "regex_job_type": "Fresher job",
       "regex_category": "Product, Design & UI/UX",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
+      "id": "linkedin-4493386028",
+      "title": "Training Specialist - AI & Prompt Engineering",
+      "company": "Shera International Group",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/training-specialist-ai-prompt-engineering-at-shera-international-group-4493386028",
+      "posted_at": "2026-11-22",
+      "regex_job_type": "Fresher job",
+      "regex_category": "AI, Data & Machine Learning",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
+      "id": "linkedin-4493354878",
+      "title": "Roblox Game Developer & 3D Generalist for ATPL",
+      "company": "Ampec Technologies",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/roblox-game-developer-3d-generalist-for-atpl-at-ampec-technologies-4493354878",
+      "posted_at": "2026-11-22",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Software Development & Engineering",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -459,26 +539,6 @@
       "description_excerpt": ""
     },
     {
-      "id": "linkedin-4488310326",
-      "title": "Technical Support Engineer - xCloud Hosting (Night Shift)",
-      "company": "Startise",
-      "location": "Dhaka, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/technical-support-engineer-xcloud-hosting-night-shift-at-startise-4488310326",
-      "posted_at": "2026-11-10",
-      "regex_job_type": "Fresher job",
-      "regex_category": "ITES, Support & Customer Success",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "company not in the reputation registry",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
       "id": "linkedin-4488756906",
       "title": "System Administrator (Linux/Unix)",
       "company": "Gildan",
@@ -635,6 +695,44 @@
       "description_excerpt": "Position: Data Science Trainee Salary: BDT 15,000/month Department: Data Science Duration: 6 Months (with a high chance of full-time employment based on performance evaluation) Weekly Holiday: 2 days (Friday & Saturday) Location: Head Office (Gulshan 2) About ifarmer ifarmer is an award-winning agri-fintech company delivering innovative financial services for smallholder farmers. By combining agri"
     },
     {
+      "id": "linkedin-4502332188",
+      "title": "Associate Manager, Data Engineering & Reporting, Information Technology",
+      "company": "BRAC Bank PLC",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/associate-manager-data-engineering-reporting-information-technology-at-brac-bank-plc-4502332188",
+      "posted_at": "2026-12-17",
+      "regex_job_type": "Fresher job",
+      "regex_category": "AI, Data & Machine Learning",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
+      "id": "linkedin-4502432497",
+      "title": "Wordpress Developer",
+      "company": "Shilpiq",
+      "location": "Brahmanbaria Sadar Upazila, Chattogram, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/wordpress-developer-at-shilpiq-4502432497",
+      "posted_at": "2026-12-18",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Freelance & Niche Tech",
+      "regex_experience_text": "Seniority level Entry level",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "Company Description Shilpiq is a growing technology-driven company focused on delivering modern web solutions for a diverse range of clients. The team emphasizes high-quality design, robust development, and user-friendly digital experiences. Shilpiq values collaboration, continuous learning, and practical problem-solving to meet client needs effectively. Joining Shilpiq offers opportunities to wor"
+    },
+    {
       "id": "linkedin-4502353615",
       "title": "Secretarial and Legal Associate, Finance Analyst, IT & App Support Analyst, Marketing Executive & Trainee Accounting Executive for BPO",
       "company": "UrBizSol",
@@ -654,14 +752,14 @@
       "description_excerpt": "🚀 Start Your Career Journey with UrBizSol! Are you a fresh graduate or an undergraduate student looking to turn your academic knowledge into practical corporate expertise? UrBizSol is inviting applications for five specialist entry-level positions across two exciting career tracks: 🇧🇩 Track 1: Bangladesh 360° Corporate Operations Secretarial and Legal Associate Finance Analyst IT & App Support Ana"
     },
     {
-      "id": "linkedin-4503271416",
-      "title": "Oracle Applications Security Analyst",
-      "company": "North Point Technology",
+      "id": "linkedin-4500345807",
+      "title": "Frontend UI Engineer | $80-$100/hr Remote",
+      "company": "Remotefolio",
       "location": "Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/oracle-applications-security-analyst-at-north-point-technology-4503271416",
-      "posted_at": "2026-12-16",
+      "url": "https://bd.linkedin.com/jobs/view/frontend-ui-engineer-%2480-%24100-hr-remote-at-remotefolio-4500345807",
+      "posted_at": "2026-12-14",
       "regex_job_type": "Fresher job",
-      "regex_category": "Cybersecurity & Risk",
+      "regex_category": "Software Development & Engineering",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "open",
@@ -670,7 +768,7 @@
         "no experience floor parsed from the description",
         "company not in the reputation registry"
       ],
-      "description_excerpt": "Project Oracle Optimization Manufacturing Project Project Purpose Optimize and stabilize Oracle usage across manufacturing operations, with a focus on finance, supply chain, security, and integrations. Role Purpose Own and manage Oracle security, roles, and access controls to ensure stable, compliant, and efficient access for manufacturing, plant, and corporate users during ongoing Oracle optimiza"
+      "description_excerpt": "Position: Frontend UI Engineer Type: Contract Compensation: $80-$100/hour Location: Remote Commitment: Project-based, about 8 hours per task No prior AI experience required. Role Responsibilities Turn screenshots, mockups and screen recordings into multi-step coding tasks. Set objective pass criteria and build a working reference solution. Review other contributors' tasks and flag any that cannot "
     },
     {
       "id": "linkedin-4481537456",
@@ -692,33 +790,14 @@
       "description_excerpt": "We are currently searching for a Technical Support Engineer to support our business development in Bangladesh . This is for our Smart Home brand IMOU (Pronounced: I-Moe). 1, Who Are We? IMOU is a global leader in Smart Home segment and we have built a reputation in overseas market as the go to vendor for Smart Security & Smart Home. Set up as a subsidiary of Dahua Group which is the second largest"
     },
     {
-      "id": "linkedin-4501462493",
-      "title": "Web Developer",
-      "company": "Shuzog",
-      "location": "Dhaka, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/web-developer-at-shuzog-4501462493",
-      "posted_at": "2026-12-15",
+      "id": "linkedin-4503271416",
+      "title": "Oracle Applications Security Analyst",
+      "company": "North Point Technology",
+      "location": "Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/oracle-applications-security-analyst-at-north-point-technology-4503271416",
+      "posted_at": "2026-12-16",
       "regex_job_type": "Fresher job",
-      "regex_category": "Software Development & Engineering",
-      "regex_experience_text": "Seniority level Entry level",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Company Description Shuzog Technologies Ltd is a modern employment technology company focused on connecting employers, job seekers, skilled professionals, and service providers in real time. The company builds digital solutions that streamline hiring, collaboration, and service delivery across multiple sectors. By leveraging innovative technology, Shuzog aims to make employment and professional en"
-    },
-    {
-      "id": "linkedin-4499979816",
-      "title": "Bengali Language AI QA & Labeler Specialist",
-      "company": "Thoth AI",
-      "location": "Dhaka, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/bengali-language-ai-qa-labeler-specialist-at-thoth-ai-4499979816",
-      "posted_at": "2026-12-14",
-      "regex_job_type": "Fresher job",
-      "regex_category": "AI, Data & Machine Learning",
+      "regex_category": "Cybersecurity & Risk",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "open",
@@ -727,83 +806,7 @@
         "no experience floor parsed from the description",
         "company not in the reputation registry"
       ],
-      "description_excerpt": "Job Summary : We are seeking detail-oriented Bengali language AI QA and Labeler Specialists to review, label, and categorize content, ensuring accuracy and consistency in daily operations. The role supports AI model training, content moderation, quality improvement, and platform safety through monitoring, reporting, and continuous process improvement. ﻿Key Responsibilities (Quality Assurance) : 1)"
-    },
-    {
-      "id": "linkedin-4489388792",
-      "title": "Strategy & Value Consultant - Data Analyst",
-      "company": "Optimizely",
-      "location": "Dhaka, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/strategy-value-consultant-data-analyst-at-optimizely-4489388792",
-      "posted_at": "2026-12-07",
-      "regex_job_type": "Fresher job",
-      "regex_category": "AI, Data & Machine Learning",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
-      "id": "linkedin-4501593434",
-      "title": "Full-stack & Hardware Integration Engineer (biometrics & Devops)",
-      "company": "Infratech Consultants Ltd.",
-      "location": "Dhaka, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/full-stack-hardware-integration-engineer-biometrics-devops-at-infratech-consultants-ltd-4501593434",
-      "posted_at": "2026-12-12",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Cloud, Infrastructure & DevOps",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Job Description & Key Responsibilities Windows Local Hardware Bridge: Develop and maintain a lightweight, resilient C# / .NET 10 (LTS) Windows Service running on 35 Windows 11 Pro reception PCs, exposing secure localhost REST and WebSocket APIs to the PIS web application. Biometric & Peripheral SDKs: Integrate vendor Windows SDKs (C/C++ DLLs via P/Invoke, COM, or .NET wrappers) for IriShield/Eyeco"
-    },
-    {
-      "id": "linkedin-4500550632",
-      "title": "AI-POWERED STUDENT ADVISORY & RECRUITMENT INTERNSHIP",
-      "company": "Sticker Visa",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/ai-powered-student-advisory-recruitment-internship-at-sticker-visa-4500550632",
-      "posted_at": "2026-12-12",
-      "regex_job_type": "Internship",
-      "regex_category": "AI, Data & Machine Learning",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Sticker Visa | Mirpur DOHS, Dhaka | Full-Time, On-Site Do you enjoy communicating with people, understanding their goals, and helping them make important decisions? Sticker Visa is expanding its Student Advisory & Recruitment Team to support students exploring international education and visa opportunities across 40+ countries. Our consultants are supported by an advanced CRM ecosystem and AI-powe"
-    },
-    {
-      "id": "linkedin-4499165185",
-      "title": "Postdoctoral Researcher – AI & IoT",
-      "company": "GAOGROUP Inc.",
-      "location": "Rajshahi, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/postdoctoral-researcher-%E2%80%93-ai-iot-at-gaogroup-inc-4499165185",
-      "posted_at": "2026-12-11",
-      "regex_job_type": "Fresher job",
-      "regex_category": "AI, Data & Machine Learning",
-      "regex_experience_text": "Seniority level Entry level",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Duration: 1 Year Compensation: Paid Postdoctoral Program GAO Group & Aperture Venture Studio are looking for recent PhDs and early-career researchers for a paid Postdoctoral Researcher position focused on AI and IoT. The role focuses on IoT systems, intelligent connected devices, edge computing, sensing and AI-enabled systems, with opportunities to develop practical prototypes, applications and po"
+      "description_excerpt": "Project Oracle Optimization Manufacturing Project Project Purpose Optimize and stabilize Oracle usage across manufacturing operations, with a focus on finance, supply chain, security, and integrations. Role Purpose Own and manage Oracle security, roles, and access controls to ensure stable, compliant, and efficient access for manufacturing, plant, and corporate users during ongoing Oracle optimiza"
     }
   ]
 }
