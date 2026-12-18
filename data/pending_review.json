@@ -1,11 +1,11 @@
 {
-  "built_at": "2026-12-17T21:02:57+00:00",
+  "built_at": "2026-12-18T00:56:43+00:00",
   "review_version": 1,
-  "dataset_generated_at": "2026-12-17T21:02:57+00:00",
-  "total_jobs": 160,
-  "needing_review": 126,
+  "dataset_generated_at": "2026-12-18T00:56:43+00:00",
+  "total_jobs": 161,
+  "needing_review": 131,
   "in_this_batch": 40,
-  "remaining_after_batch": 86,
+  "remaining_after_batch": 91,
   "valid_categories": [
     "Software Development & Engineering",
     "AI, Data & Machine Learning",
@@ -19,14 +19,14 @@
   ],
   "pending": [
     {
-      "id": "linkedin-4500345807",
-      "title": "Frontend UI Engineer | $80-$100/hr Remote",
-      "company": "Remotefolio",
-      "location": "Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/frontend-ui-engineer-%2480-%24100-hr-remote-at-remotefolio-4500345807",
+      "id": "linkedin-4501922269",
+      "title": "Analyst, IT Cyber Security",
+      "company": "Gildan",
+      "location": "Gulshan, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/analyst-it-cyber-security-at-gildan-4501922269",
       "posted_at": "2026-12-14",
       "regex_job_type": "Fresher job",
-      "regex_category": "Software Development & Engineering",
+      "regex_category": "Cybersecurity & Risk",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -59,14 +59,14 @@
       "description_excerpt": ""
     },
     {
-      "id": "linkedin-4501922269",
-      "title": "Analyst, IT Cyber Security",
-      "company": "Gildan",
-      "location": "Gulshan, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/analyst-it-cyber-security-at-gildan-4501922269",
+      "id": "linkedin-4500345807",
+      "title": "Frontend UI Engineer | $80-$100/hr Remote",
+      "company": "Remotefolio",
+      "location": "Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/frontend-ui-engineer-%2480-%24100-hr-remote-at-remotefolio-4500345807",
       "posted_at": "2026-12-14",
       "regex_job_type": "Fresher job",
-      "regex_category": "Cybersecurity & Risk",
+      "regex_category": "Software Development & Engineering",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -119,26 +119,6 @@
       "description_excerpt": ""
     },
     {
-      "id": "linkedin-4496802628",
-      "title": "Security Engineer",
-      "company": "Wynd Labs",
-      "location": "Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/security-engineer-at-wynd-labs-4496802628",
-      "posted_at": "2026-12-07",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Cybersecurity & Risk",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "company not in the reputation registry",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
       "id": "linkedin-4487861723",
       "title": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
       "company": "Canonical",
@@ -157,6 +137,26 @@
         "title bundles several unrelated roles"
       ],
       "description_excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The "
+    },
+    {
+      "id": "linkedin-4496802628",
+      "title": "Security Engineer",
+      "company": "Wynd Labs",
+      "location": "Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/security-engineer-at-wynd-labs-4496802628",
+      "posted_at": "2026-12-07",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Cybersecurity & Risk",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
     },
     {
       "id": "linkedin-4497777647",
@@ -327,26 +327,6 @@
       "posted_at": "2026-11-18",
       "regex_job_type": "Fresher job",
       "regex_category": "Cybersecurity & Risk",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "company not in the reputation registry",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
-      "id": "linkedin-4491120172",
-      "title": "Software Engineer",
-      "company": "TransMedia Inc.",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/software-engineer-at-transmedia-inc-4491120172",
-      "posted_at": "2026-11-17",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Software Development & Engineering",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -674,25 +654,6 @@
       "description_excerpt": "🚀 Start Your Career Journey with UrBizSol! Are you a fresh graduate or an undergraduate student looking to turn your academic knowledge into practical corporate expertise? UrBizSol is inviting applications for five specialist entry-level positions across two exciting career tracks: 🇧🇩 Track 1: Bangladesh 360° Corporate Operations Secretarial and Legal Associate Finance Analyst IT & App Support Ana"
     },
     {
-      "id": "linkedin-4481537456",
-      "title": "Technical Support Engineer",
-      "company": "Imou",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/technical-support-engineer-at-imou-4481537456",
-      "posted_at": "2026-12-16",
-      "regex_job_type": "Fresher job",
-      "regex_category": "ITES, Support & Customer Success",
-      "regex_experience_text": "Entry level indicated",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "We are currently searching for a Technical Support Engineer to support our business development in Bangladesh . This is for our Smart Home brand IMOU (Pronounced: I-Moe). 1, Who Are We? IMOU is a global leader in Smart Home segment and we have built a reputation in overseas market as the go to vendor for Smart Security & Smart Home. Set up as a subsidiary of Dahua Group which is the second largest"
-    },
-    {
       "id": "linkedin-4503271416",
       "title": "Oracle Applications Security Analyst",
       "company": "North Point Technology",
@@ -710,6 +671,25 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "Project Oracle Optimization Manufacturing Project Project Purpose Optimize and stabilize Oracle usage across manufacturing operations, with a focus on finance, supply chain, security, and integrations. Role Purpose Own and manage Oracle security, roles, and access controls to ensure stable, compliant, and efficient access for manufacturing, plant, and corporate users during ongoing Oracle optimiza"
+    },
+    {
+      "id": "linkedin-4481537456",
+      "title": "Technical Support Engineer",
+      "company": "Imou",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/technical-support-engineer-at-imou-4481537456",
+      "posted_at": "2026-12-16",
+      "regex_job_type": "Fresher job",
+      "regex_category": "ITES, Support & Customer Success",
+      "regex_experience_text": "Entry level indicated",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "We are currently searching for a Technical Support Engineer to support our business development in Bangladesh . This is for our Smart Home brand IMOU (Pronounced: I-Moe). 1, Who Are We? IMOU is a global leader in Smart Home segment and we have built a reputation in overseas market as the go to vendor for Smart Security & Smart Home. Set up as a subsidiary of Dahua Group which is the second largest"
     },
     {
       "id": "linkedin-4501462493",
@@ -805,6 +785,25 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "Sticker Visa | Mirpur DOHS, Dhaka | Full-Time, On-Site Do you enjoy communicating with people, understanding their goals, and helping them make important decisions? Sticker Visa is expanding its Student Advisory & Recruitment Team to support students exploring international education and visa opportunities across 40+ countries. Our consultants are supported by an advanced CRM ecosystem and AI-powe"
+    },
+    {
+      "id": "linkedin-4499165185",
+      "title": "Postdoctoral Researcher – AI & IoT",
+      "company": "GAOGROUP Inc.",
+      "location": "Rajshahi, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/postdoctoral-researcher-%E2%80%93-ai-iot-at-gaogroup-inc-4499165185",
+      "posted_at": "2026-12-11",
+      "regex_job_type": "Fresher job",
+      "regex_category": "AI, Data & Machine Learning",
+      "regex_experience_text": "Seniority level Entry level",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "Duration: 1 Year Compensation: Paid Postdoctoral Program GAO Group & Aperture Venture Studio are looking for recent PhDs and early-career researchers for a paid Postdoctoral Researcher position focused on AI and IoT. The role focuses on IoT systems, intelligent connected devices, edge computing, sensing and AI-enabled systems, with opportunities to develop practical prototypes, applications and po"
     }
   ]
 }
