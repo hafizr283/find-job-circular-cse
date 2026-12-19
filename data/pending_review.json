@@ -1,11 +1,11 @@
 {
-  "built_at": "2026-12-19T00:42:40+00:00",
+  "built_at": "2026-12-19T06:22:34+00:00",
   "review_version": 1,
-  "dataset_generated_at": "2026-12-19T00:42:40+00:00",
-  "total_jobs": 158,
-  "needing_review": 126,
+  "dataset_generated_at": "2026-12-19T06:22:34+00:00",
+  "total_jobs": 159,
+  "needing_review": 125,
   "in_this_batch": 40,
-  "remaining_after_batch": 86,
+  "remaining_after_batch": 85,
   "valid_categories": [
     "Software Development & Engineering",
     "AI, Data & Machine Learning",
@@ -18,26 +18,6 @@
     "Other CSE"
   ],
   "pending": [
-    {
-      "id": "linkedin-4500762969",
-      "title": "Full Stack Founding Engineer (React & Node.js / Python) – CPaaS & Telecom Messaging Platform(Omnichannel)",
-      "company": "Digital Cloud Communications",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/full-stack-founding-engineer-react-node-js-python-%E2%80%93-cpaas-telecom-messaging-platform-omnichannel-at-digital-cloud-communications-4500762969",
-      "posted_at": "2026-12-15",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Software Development & Engineering",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "company not in the reputation registry",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
     {
       "id": "linkedin-4501912834",
       "title": "Software Engineer (Node.js)",
@@ -137,26 +117,6 @@
         "title bundles several unrelated roles"
       ],
       "description_excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The "
-    },
-    {
-      "id": "linkedin-4497442256",
-      "title": "Product Designer",
-      "company": "PEN Global",
-      "location": "Chattogram, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/product-designer-at-pen-global-4497442256",
-      "posted_at": "2026-12-08",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Product, Design & UI/UX",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "company not in the reputation registry",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
     },
     {
       "id": "linkedin-4496802628",
@@ -577,6 +537,25 @@
       "description_excerpt": ""
     },
     {
+      "id": "linkedin-4503318884",
+      "title": "SEO Intern",
+      "company": "sbm",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/seo-intern-at-sbm-4503318884",
+      "posted_at": "2026-12-19",
+      "regex_job_type": "Internship",
+      "regex_category": "Freelance & Niche Tech",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "Job Type: Internship Duration: 6 Months (Hybrid) About the Internship We are looking for a motivated and enthusiastic SEO Intern who wants to gain practical experience in Search Engine Optimization (SEO) and digital marketing. This internship will provide hands-on experience in improving website visibility, keyword research, content optimization, and search engine ranking strategies. Responsibilit"
+    },
+    {
       "id": "linkedin-4501223994",
       "title": "Competitive Programmer Intern",
       "company": "DeshIT-BD",
@@ -691,25 +670,6 @@
       "description_excerpt": "Position: Frontend UI Engineer Type: Contract Compensation: $80-$100/hour Location: Remote Commitment: Project-based, about 8 hours per task No prior AI experience required. Role Responsibilities Turn screenshots, mockups and screen recordings into multi-step coding tasks. Set objective pass criteria and build a working reference solution. Review other contributors' tasks and flag any that cannot "
     },
     {
-      "id": "linkedin-4503271416",
-      "title": "Oracle Applications Security Analyst",
-      "company": "North Point Technology",
-      "location": "Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/oracle-applications-security-analyst-at-north-point-technology-4503271416",
-      "posted_at": "2026-12-16",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Cybersecurity & Risk",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Project Oracle Optimization Manufacturing Project Project Purpose Optimize and stabilize Oracle usage across manufacturing operations, with a focus on finance, supply chain, security, and integrations. Role Purpose Own and manage Oracle security, roles, and access controls to ensure stable, compliant, and efficient access for manufacturing, plant, and corporate users during ongoing Oracle optimiza"
-    },
-    {
       "id": "linkedin-4481537456",
       "title": "Technical Support Engineer",
       "company": "Imou",
@@ -727,6 +687,25 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "We are currently searching for a Technical Support Engineer to support our business development in Bangladesh . This is for our Smart Home brand IMOU (Pronounced: I-Moe). 1, Who Are We? IMOU is a global leader in Smart Home segment and we have built a reputation in overseas market as the go to vendor for Smart Security & Smart Home. Set up as a subsidiary of Dahua Group which is the second largest"
+    },
+    {
+      "id": "linkedin-4503271416",
+      "title": "Oracle Applications Security Analyst",
+      "company": "North Point Technology",
+      "location": "Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/oracle-applications-security-analyst-at-north-point-technology-4503271416",
+      "posted_at": "2026-12-16",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Cybersecurity & Risk",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "Project Oracle Optimization Manufacturing Project Project Purpose Optimize and stabilize Oracle usage across manufacturing operations, with a focus on finance, supply chain, security, and integrations. Role Purpose Own and manage Oracle security, roles, and access controls to ensure stable, compliant, and efficient access for manufacturing, plant, and corporate users during ongoing Oracle optimiza"
     },
     {
       "id": "linkedin-4501462493",
@@ -803,6 +782,25 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "Sticker Visa | Mirpur DOHS, Dhaka | Full-Time, On-Site Do you enjoy communicating with people, understanding their goals, and helping them make important decisions? Sticker Visa is expanding its Student Advisory & Recruitment Team to support students exploring international education and visa opportunities across 40+ countries. Our consultants are supported by an advanced CRM ecosystem and AI-powe"
+    },
+    {
+      "id": "linkedin-4499165185",
+      "title": "Postdoctoral Researcher – AI & IoT",
+      "company": "GAOGROUP Inc.",
+      "location": "Rajshahi, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/postdoctoral-researcher-%E2%80%93-ai-iot-at-gaogroup-inc-4499165185",
+      "posted_at": "2026-12-11",
+      "regex_job_type": "Fresher job",
+      "regex_category": "AI, Data & Machine Learning",
+      "regex_experience_text": "Seniority level Entry level",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "Duration: 1 Year Compensation: Paid Postdoctoral Program GAO Group & Aperture Venture Studio are looking for recent PhDs and early-career researchers for a paid Postdoctoral Researcher position focused on AI and IoT. The role focuses on IoT systems, intelligent connected devices, edge computing, sensing and AI-enabled systems, with opportunities to develop practical prototypes, applications and po"
     }
   ]
 }
