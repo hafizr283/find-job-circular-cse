@@ -1,11 +1,11 @@
 {
-  "built_at": "2026-12-19T12:04:54+00:00",
+  "built_at": "2026-12-19T19:53:27+00:00",
   "review_version": 1,
-  "dataset_generated_at": "2026-12-19T12:04:54+00:00",
-  "total_jobs": 156,
-  "needing_review": 124,
+  "dataset_generated_at": "2026-12-19T19:53:27+00:00",
+  "total_jobs": 155,
+  "needing_review": 122,
   "in_this_batch": 40,
-  "remaining_after_batch": 84,
+  "remaining_after_batch": 82,
   "valid_categories": [
     "Software Development & Engineering",
     "AI, Data & Machine Learning",
