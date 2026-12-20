@@ -1,11 +1,11 @@
 {
-  "built_at": "2026-12-20T12:20:38+00:00",
+  "built_at": "2026-12-20T20:05:55+00:00",
   "review_version": 1,
-  "dataset_generated_at": "2026-12-20T12:20:38+00:00",
-  "total_jobs": 155,
-  "needing_review": 121,
+  "dataset_generated_at": "2026-12-20T20:05:55+00:00",
+  "total_jobs": 154,
+  "needing_review": 120,
   "in_this_batch": 40,
-  "remaining_after_batch": 81,
+  "remaining_after_batch": 80,
   "valid_categories": [
     "Software Development & Engineering",
     "AI, Data & Machine Learning",
@@ -18,6 +18,26 @@
     "Other CSE"
   ],
   "pending": [
+    {
+      "id": "linkedin-4499979816",
+      "title": "Bengali Language AI QA & Labeler Specialist",
+      "company": "Thoth AI",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/bengali-language-ai-qa-labeler-specialist-at-thoth-ai-4499979816",
+      "posted_at": "2026-12-14",
+      "regex_job_type": "Fresher job",
+      "regex_category": "AI, Data & Machine Learning",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
     {
       "id": "linkedin-4501912834",
       "title": "Software Engineer (Node.js)",
@@ -147,26 +167,6 @@
       "posted_at": "2026-12-06",
       "regex_job_type": "Fresher job",
       "regex_category": "Freelance & Niche Tech",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "company not in the reputation registry",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
-      "id": "linkedin-4498153634",
-      "title": "Software Engineer - Technical Document Reviewer",
-      "company": "Gramian Consulting",
-      "location": "Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/software-engineer-technical-document-reviewer-at-gramian-consulting-4498153634",
-      "posted_at": "2026-12-03",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Software Development & Engineering",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -707,25 +707,6 @@
       "description_excerpt": "Company Description Shuzog Technologies Ltd is a modern employment technology company focused on connecting employers, job seekers, skilled professionals, and service providers in real time. The company builds digital solutions that streamline hiring, collaboration, and service delivery across multiple sectors. By leveraging innovative technology, Shuzog aims to make employment and professional en"
     },
     {
-      "id": "linkedin-4499979816",
-      "title": "Bengali Language AI QA & Labeler Specialist",
-      "company": "Thoth AI",
-      "location": "Dhaka, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/bengali-language-ai-qa-labeler-specialist-at-thoth-ai-4499979816",
-      "posted_at": "2026-12-14",
-      "regex_job_type": "Fresher job",
-      "regex_category": "AI, Data & Machine Learning",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Job Summary : We are seeking detail-oriented Bengali language AI QA and Labeler Specialists to review, label, and categorize content, ensuring accuracy and consistency in daily operations. The role supports AI model training, content moderation, quality improvement, and platform safety through monitoring, reporting, and continuous process improvement. ﻿Key Responsibilities (Quality Assurance) : 1)"
-    },
-    {
       "id": "linkedin-4501593434",
       "title": "Full-stack & Hardware Integration Engineer (biometrics & Devops)",
       "company": "Infratech Consultants Ltd.",
@@ -800,6 +781,25 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "Job Title: Product Designer Organization: PEN Global (concern of PEN Group) Position: Product Designer Location: On-Site, Agrabad, Chattogram, Bangladesh (no remote or hybrid option) Salary Range: 65,000- to 74,000- BDT Per month (Higher for an exceptional portfolio) Employment Type: Full-Time Reports to: Design Lead Before you apply: this role is fully on-site in Chattogram. If you live elsewhere"
+    },
+    {
+      "id": "linkedin-4492909229",
+      "title": "National Project Officer/ Associate (Natural, Social and Human Sciences)",
+      "company": "UNESCO Dhaka",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/national-project-officer-associate-natural-social-and-human-sciences-at-unesco-dhaka-4492909229",
+      "posted_at": "2026-11-20",
+      "regex_job_type": "Fresher job",
+      "regex_category": "ITES, Support & Customer Success",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "JOB DETAILS Type of contract : Service Contract Level : SC8 Hiring Unit : Social and Human Sciences Sector (SHS) Duty Station : Dhaka Work location : On site Duration of contract : 12 months Hiring open to : External candidates Application deadline (Midnight UTC+6 Time) : 09/12/2026 UNESCO Core Values: Commitment to the Organization, Integrity, Respect for Diversity, Professionalism ORGANIZATIONAL"
     }
   ]
 }
