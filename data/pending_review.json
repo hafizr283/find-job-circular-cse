@@ -1,11 +1,11 @@
 {
-  "built_at": "2026-12-21T07:25:41+00:00",
+  "built_at": "2026-12-21T20:24:14+00:00",
   "review_version": 1,
-  "dataset_generated_at": "2026-12-21T07:25:40+00:00",
+  "dataset_generated_at": "2026-12-21T20:24:14+00:00",
   "total_jobs": 153,
-  "needing_review": 119,
+  "needing_review": 120,
   "in_this_batch": 40,
-  "remaining_after_batch": 79,
+  "remaining_after_batch": 80,
   "valid_categories": [
     "Software Development & Engineering",
     "AI, Data & Machine Learning",
@@ -127,26 +127,6 @@
       "posted_at": "2026-12-07",
       "regex_job_type": "Fresher job",
       "regex_category": "Cybersecurity & Risk",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "company not in the reputation registry",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
-      "id": "linkedin-4497777647",
-      "title": "Junior WordPress Developer",
-      "company": "One Agency",
-      "location": "Sylhet, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/junior-wordpress-developer-at-one-agency-4497777647",
-      "posted_at": "2026-12-06",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Freelance & Niche Tech",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -458,6 +438,25 @@
       "description_excerpt": "Hexa Engineering Limited is looking for a motivated CSE graduate with an interest in full-stack development and software engineering. Requirements B.Sc. in CSE from a UGC-approved university. Understanding of system architecture and full-stack development. Knowledge of software development, deployment, and production environments. Understanding of the software development lifecycle. Personal portf"
     },
     {
+      "id": "linkedin-4504044530",
+      "title": "AI Engineer Intern",
+      "company": "Aultrus",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/ai-engineer-intern-at-aultrus-4504044530",
+      "posted_at": "2026-12-21",
+      "regex_job_type": "Internship",
+      "regex_category": "AI, Data & Machine Learning",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "We're Hiring: AI Engineer Intern At Aultrus , we build AI models, intelligent systems, custom software and scalable SaaS products to solve real-world problems. Our philosophy is simple: Quality Comes First. We are looking for a motivated and curious AI Engineer Intern who wants to go beyond theoretical knowledge and gain hands-on experience in developing real-world AI solutions. This is an opportu"
+    },
+    {
       "id": "linkedin-4501662343",
       "title": "Strategy & Value Consultant - Data Analyst",
       "company": "Optimizely",
@@ -534,6 +533,25 @@
       "description_excerpt": "Company: DeshIT-BD Location: Dhaka, Bangladesh Workplace Type: On-site Job Type: Internship Monthly Salary: BDT 7,000–10,000 Job Overview DeshIT-BD is looking for a passionate Competitive Programmer Intern with strong analytical thinking, problem-solving skills, and an interest in software development. Key Responsibilities Solve complex programming and algorithmic problems. Develop efficient, opti"
     },
     {
+      "id": "linkedin-4504576765",
+      "title": "Project Associate (IT)- Short term (NPSA 9)",
+      "company": "UNDP Careers",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/project-associate-it-short-term-npsa-9-at-undp-careers-4504576765",
+      "posted_at": "2026-12-21",
+      "regex_job_type": "Fresher job",
+      "regex_category": "ITES, Support & Customer Success",
+      "regex_experience_text": "Entry level indicated",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "Job Description Tiered Approach In Line With The Commitment To Safeguard Capacity And Support Personnel Already In The Organization, a Majority Of UNDP UNCDF/UNV Vacancies Are Advertised Using a Tiered Application Process Whereby Tier 0: UNDP/UNCDF/UNV IP staff holding permanent (PA) and fixed-term (FTA) appointments, whose posts will be abolished, or contracts will be terminated or not renewed du"
+    },
+    {
       "id": "linkedin-4499126628",
       "title": "Pre-Sales Solutions Engineer",
       "company": "Miter",
@@ -589,6 +607,25 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "Company Description Shilpiq is a growing technology-driven company focused on delivering modern web solutions for a diverse range of clients. The team emphasizes high-quality design, robust development, and user-friendly digital experiences. Shilpiq values collaboration, continuous learning, and practical problem-solving to meet client needs effectively. Joining Shilpiq offers opportunities to wor"
+    },
+    {
+      "id": "linkedin-4498082926",
+      "title": "Clinical Research Intern",
+      "company": "Maa42",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/clinical-research-intern-at-maa42-4498082926",
+      "posted_at": "2026-12-21",
+      "regex_job_type": "Internship",
+      "regex_category": "AI, Data & Machine Learning",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Unpaid",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "Clinical Research Intern Department: Clinical Research Unit (CRU) Employment Type: Internship (Unpaid) Working Model: Remote Duration: 6 months (January–June 2027) Vacancies: 5 Application Deadline: 22 December 2026 About Maa42 Maa42 is an emerging HealthTech startup dedicated to transforming maternal healthcare through artificial intelligence, evidence-based research and digital innovation. We ai"
     },
     {
       "id": "linkedin-4502353615",
@@ -667,6 +704,25 @@
       "description_excerpt": "Project Oracle Optimization Manufacturing Project Project Purpose Optimize and stabilize Oracle usage across manufacturing operations, with a focus on finance, supply chain, security, and integrations. Role Purpose Own and manage Oracle security, roles, and access controls to ensure stable, compliant, and efficient access for manufacturing, plant, and corporate users during ongoing Oracle optimiza"
     },
     {
+      "id": "linkedin-4501942665",
+      "title": "Project Manager [Open to internal and external applicants]",
+      "company": "UNDP Careers",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/project-manager-open-to-internal-and-external-applicants-at-undp-careers-4501942665",
+      "posted_at": "2026-12-15",
+      "regex_job_type": "Fresher job",
+      "regex_category": "ITES, Support & Customer Success",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "Job Description Tiered Approach In Line With The Commitment To Safeguard Capacity And Support Personnel Already In The Organization, a Majority Of UNDP UNCDF/UNV Vacancies Are Advertised Using a Tiered Application Process Whereby Tier 0: UNDP/UNCDF/UNV IP staff holding permanent (PA) and fixed-term (FTA) appointments, whose posts will be abolished, or contracts will be terminated or not renewed du"
+    },
+    {
       "id": "linkedin-4501462493",
       "title": "Web Developer",
       "company": "Shuzog",
@@ -705,6 +761,25 @@
       "description_excerpt": "Job Summary : We are seeking detail-oriented Bengali language AI QA and Labeler Specialists to review, label, and categorize content, ensuring accuracy and consistency in daily operations. The role supports AI model training, content moderation, quality improvement, and platform safety through monitoring, reporting, and continuous process improvement. ﻿Key Responsibilities (Quality Assurance) : 1)"
     },
     {
+      "id": "linkedin-4447245601",
+      "title": "Salesforce Technical Consultant – Interns (Paid) – Onsite",
+      "company": "GFGG IT Solutions",
+      "location": "Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/salesforce-technical-consultant-%E2%80%93-interns-paid-%E2%80%93-onsite-at-gfgg-it-solutions-4447245601",
+      "posted_at": "2026-07-31",
+      "regex_job_type": "Internship",
+      "regex_category": "Software Development & Engineering",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Paid internship",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
       "id": "linkedin-4501593434",
       "title": "Full-stack & Hardware Integration Engineer (biometrics & Devops)",
       "company": "Infratech Consultants Ltd.",
@@ -722,82 +797,6 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "Job Description & Key Responsibilities Windows Local Hardware Bridge: Develop and maintain a lightweight, resilient C# / .NET 10 (LTS) Windows Service running on 35 Windows 11 Pro reception PCs, exposing secure localhost REST and WebSocket APIs to the PIS web application. Biometric & Peripheral SDKs: Integrate vendor Windows SDKs (C/C++ DLLs via P/Invoke, COM, or .NET wrappers) for IriShield/Eyeco"
-    },
-    {
-      "id": "linkedin-4500550632",
-      "title": "AI-POWERED STUDENT ADVISORY & RECRUITMENT INTERNSHIP",
-      "company": "Sticker Visa",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/ai-powered-student-advisory-recruitment-internship-at-sticker-visa-4500550632",
-      "posted_at": "2026-12-12",
-      "regex_job_type": "Internship",
-      "regex_category": "AI, Data & Machine Learning",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Sticker Visa | Mirpur DOHS, Dhaka | Full-Time, On-Site Do you enjoy communicating with people, understanding their goals, and helping them make important decisions? Sticker Visa is expanding its Student Advisory & Recruitment Team to support students exploring international education and visa opportunities across 40+ countries. Our consultants are supported by an advanced CRM ecosystem and AI-powe"
-    },
-    {
-      "id": "linkedin-4499165185",
-      "title": "Postdoctoral Researcher – AI & IoT",
-      "company": "GAOGROUP Inc.",
-      "location": "Rajshahi, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/postdoctoral-researcher-%E2%80%93-ai-iot-at-gaogroup-inc-4499165185",
-      "posted_at": "2026-12-11",
-      "regex_job_type": "Fresher job",
-      "regex_category": "AI, Data & Machine Learning",
-      "regex_experience_text": "Seniority level Entry level",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Duration: 1 Year Compensation: Paid Postdoctoral Program GAO Group & Aperture Venture Studio are looking for recent PhDs and early-career researchers for a paid Postdoctoral Researcher position focused on AI and IoT. The role focuses on IoT systems, intelligent connected devices, edge computing, sensing and AI-enabled systems, with opportunities to develop practical prototypes, applications and po"
-    },
-    {
-      "id": "linkedin-4497442256",
-      "title": "Product Designer",
-      "company": "PEN Global",
-      "location": "Chattogram, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/product-designer-at-pen-global-4497442256",
-      "posted_at": "2026-12-08",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Product, Design & UI/UX",
-      "regex_experience_text": "Entry level indicated",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Job Title: Product Designer Organization: PEN Global (concern of PEN Group) Position: Product Designer Location: On-Site, Agrabad, Chattogram, Bangladesh (no remote or hybrid option) Salary Range: 65,000- to 74,000- BDT Per month (Higher for an exceptional portfolio) Employment Type: Full-Time Reports to: Design Lead Before you apply: this role is fully on-site in Chattogram. If you live elsewhere"
-    },
-    {
-      "id": "linkedin-4492909229",
-      "title": "National Project Officer/ Associate (Natural, Social and Human Sciences)",
-      "company": "UNESCO Dhaka",
-      "location": "Dhaka, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/national-project-officer-associate-natural-social-and-human-sciences-at-unesco-dhaka-4492909229",
-      "posted_at": "2026-11-20",
-      "regex_job_type": "Fresher job",
-      "regex_category": "ITES, Support & Customer Success",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "JOB DETAILS Type of contract : Service Contract Level : SC8 Hiring Unit : Social and Human Sciences Sector (SHS) Duty Station : Dhaka Work location : On site Duration of contract : 12 months Hiring open to : External candidates Application deadline (Midnight UTC+6 Time) : 09/12/2026 UNESCO Core Values: Commitment to the Organization, Integrity, Respect for Diversity, Professionalism ORGANIZATIONAL"
     }
   ]
 }
