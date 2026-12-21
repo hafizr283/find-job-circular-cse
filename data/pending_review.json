@@ -1,11 +1,11 @@
 {
-  "built_at": "2026-12-21T00:31:21+00:00",
+  "built_at": "2026-12-21T07:25:41+00:00",
   "review_version": 1,
-  "dataset_generated_at": "2026-12-21T00:31:21+00:00",
+  "dataset_generated_at": "2026-12-21T07:25:40+00:00",
   "total_jobs": 153,
-  "needing_review": 120,
+  "needing_review": 119,
   "in_this_batch": 40,
-  "remaining_after_batch": 80,
+  "remaining_after_batch": 79,
   "valid_categories": [
     "Software Development & Engineering",
     "AI, Data & Machine Learning",
@@ -572,25 +572,6 @@
       "description_excerpt": "Position: Data Science Trainee Salary: BDT 15,000/month Department: Data Science Duration: 6 Months (with a high chance of full-time employment based on performance evaluation) Weekly Holiday: 2 days (Friday & Saturday) Location: Head Office (Gulshan 2) About ifarmer ifarmer is an award-winning agri-fintech company delivering innovative financial services for smallholder farmers. By combining agri"
     },
     {
-      "id": "linkedin-4502332188",
-      "title": "Associate Manager, Data Engineering & Reporting, Information Technology",
-      "company": "BRAC Bank PLC",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/associate-manager-data-engineering-reporting-information-technology-at-brac-bank-plc-4502332188",
-      "posted_at": "2026-12-17",
-      "regex_job_type": "Fresher job",
-      "regex_category": "AI, Data & Machine Learning",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
       "id": "linkedin-4502432497",
       "title": "Wordpress Developer",
       "company": "Shilpiq",
@@ -648,25 +629,6 @@
       "description_excerpt": "Position: Frontend UI Engineer Type: Contract Compensation: $80-$100/hour Location: Remote Commitment: Project-based, about 8 hours per task No prior AI experience required. Role Responsibilities Turn screenshots, mockups and screen recordings into multi-step coding tasks. Set objective pass criteria and build a working reference solution. Review other contributors' tasks and flag any that cannot "
     },
     {
-      "id": "linkedin-4503271416",
-      "title": "Oracle Applications Security Analyst",
-      "company": "North Point Technology",
-      "location": "Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/oracle-applications-security-analyst-at-north-point-technology-4503271416",
-      "posted_at": "2026-12-16",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Cybersecurity & Risk",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Project Oracle Optimization Manufacturing Project Project Purpose Optimize and stabilize Oracle usage across manufacturing operations, with a focus on finance, supply chain, security, and integrations. Role Purpose Own and manage Oracle security, roles, and access controls to ensure stable, compliant, and efficient access for manufacturing, plant, and corporate users during ongoing Oracle optimiza"
-    },
-    {
       "id": "linkedin-4481537456",
       "title": "Technical Support Engineer",
       "company": "Imou",
@@ -684,6 +646,25 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "We are currently searching for a Technical Support Engineer to support our business development in Bangladesh . This is for our Smart Home brand IMOU (Pronounced: I-Moe). 1, Who Are We? IMOU is a global leader in Smart Home segment and we have built a reputation in overseas market as the go to vendor for Smart Security & Smart Home. Set up as a subsidiary of Dahua Group which is the second largest"
+    },
+    {
+      "id": "linkedin-4503271416",
+      "title": "Oracle Applications Security Analyst",
+      "company": "North Point Technology",
+      "location": "Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/oracle-applications-security-analyst-at-north-point-technology-4503271416",
+      "posted_at": "2026-12-16",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Cybersecurity & Risk",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "Project Oracle Optimization Manufacturing Project Project Purpose Optimize and stabilize Oracle usage across manufacturing operations, with a focus on finance, supply chain, security, and integrations. Role Purpose Own and manage Oracle security, roles, and access controls to ensure stable, compliant, and efficient access for manufacturing, plant, and corporate users during ongoing Oracle optimiza"
     },
     {
       "id": "linkedin-4501462493",
@@ -724,25 +705,6 @@
       "description_excerpt": "Job Summary : We are seeking detail-oriented Bengali language AI QA and Labeler Specialists to review, label, and categorize content, ensuring accuracy and consistency in daily operations. The role supports AI model training, content moderation, quality improvement, and platform safety through monitoring, reporting, and continuous process improvement. ﻿Key Responsibilities (Quality Assurance) : 1)"
     },
     {
-      "id": "linkedin-4500550632",
-      "title": "AI-POWERED STUDENT ADVISORY & RECRUITMENT INTERNSHIP",
-      "company": "Sticker Visa",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/ai-powered-student-advisory-recruitment-internship-at-sticker-visa-4500550632",
-      "posted_at": "2026-12-12",
-      "regex_job_type": "Internship",
-      "regex_category": "AI, Data & Machine Learning",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Sticker Visa | Mirpur DOHS, Dhaka | Full-Time, On-Site Do you enjoy communicating with people, understanding their goals, and helping them make important decisions? Sticker Visa is expanding its Student Advisory & Recruitment Team to support students exploring international education and visa opportunities across 40+ countries. Our consultants are supported by an advanced CRM ecosystem and AI-powe"
-    },
-    {
       "id": "linkedin-4501593434",
       "title": "Full-stack & Hardware Integration Engineer (biometrics & Devops)",
       "company": "Infratech Consultants Ltd.",
@@ -760,6 +722,25 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "Job Description & Key Responsibilities Windows Local Hardware Bridge: Develop and maintain a lightweight, resilient C# / .NET 10 (LTS) Windows Service running on 35 Windows 11 Pro reception PCs, exposing secure localhost REST and WebSocket APIs to the PIS web application. Biometric & Peripheral SDKs: Integrate vendor Windows SDKs (C/C++ DLLs via P/Invoke, COM, or .NET wrappers) for IriShield/Eyeco"
+    },
+    {
+      "id": "linkedin-4500550632",
+      "title": "AI-POWERED STUDENT ADVISORY & RECRUITMENT INTERNSHIP",
+      "company": "Sticker Visa",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/ai-powered-student-advisory-recruitment-internship-at-sticker-visa-4500550632",
+      "posted_at": "2026-12-12",
+      "regex_job_type": "Internship",
+      "regex_category": "AI, Data & Machine Learning",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "Sticker Visa | Mirpur DOHS, Dhaka | Full-Time, On-Site Do you enjoy communicating with people, understanding their goals, and helping them make important decisions? Sticker Visa is expanding its Student Advisory & Recruitment Team to support students exploring international education and visa opportunities across 40+ countries. Our consultants are supported by an advanced CRM ecosystem and AI-powe"
     },
     {
       "id": "linkedin-4499165185",
@@ -798,6 +779,25 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "Job Title: Product Designer Organization: PEN Global (concern of PEN Group) Position: Product Designer Location: On-Site, Agrabad, Chattogram, Bangladesh (no remote or hybrid option) Salary Range: 65,000- to 74,000- BDT Per month (Higher for an exceptional portfolio) Employment Type: Full-Time Reports to: Design Lead Before you apply: this role is fully on-site in Chattogram. If you live elsewhere"
+    },
+    {
+      "id": "linkedin-4492909229",
+      "title": "National Project Officer/ Associate (Natural, Social and Human Sciences)",
+      "company": "UNESCO Dhaka",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/national-project-officer-associate-natural-social-and-human-sciences-at-unesco-dhaka-4492909229",
+      "posted_at": "2026-11-20",
+      "regex_job_type": "Fresher job",
+      "regex_category": "ITES, Support & Customer Success",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "JOB DETAILS Type of contract : Service Contract Level : SC8 Hiring Unit : Social and Human Sciences Sector (SHS) Duty Station : Dhaka Work location : On site Duration of contract : 12 months Hiring open to : External candidates Application deadline (Midnight UTC+6 Time) : 09/12/2026 UNESCO Core Values: Commitment to the Organization, Integrity, Respect for Diversity, Professionalism ORGANIZATIONAL"
     }
   ]
 }
