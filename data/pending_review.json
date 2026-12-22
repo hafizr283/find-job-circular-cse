@@ -1,11 +1,11 @@
 {
-  "built_at": "2026-12-22T14:00:21+00:00",
+  "built_at": "2026-12-22T21:45:07+00:00",
   "review_version": 1,
-  "dataset_generated_at": "2026-12-22T14:00:21+00:00",
-  "total_jobs": 152,
-  "needing_review": 119,
+  "dataset_generated_at": "2026-12-22T21:45:07+00:00",
+  "total_jobs": 145,
+  "needing_review": 115,
   "in_this_batch": 40,
-  "remaining_after_batch": 79,
+  "remaining_after_batch": 75,
   "valid_categories": [
     "Software Development & Engineering",
     "AI, Data & Machine Learning",
@@ -339,26 +339,6 @@
       "description_excerpt": ""
     },
     {
-      "id": "linkedin-4488756906",
-      "title": "System Administrator (Linux/Unix)",
-      "company": "Gildan",
-      "location": "Gulshan, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/system-administrator-linux-unix-at-gildan-4488756906",
-      "posted_at": "2026-11-08",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Cloud, Infrastructure & DevOps",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "company not in the reputation registry",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
       "id": "linkedin-4489455498",
       "title": "UI/UX Designer (Full-Time)",
       "company": "Razib Marketing",
@@ -533,6 +513,25 @@
       "description_excerpt": "Company Description ROAS Tool Kit is a unified platform that helps WordPress and WooCommerce businesses manage product feeds, conversion tracking, and catalog synchronization across multiple marketing channels. By replacing multiple plugins with one solution, it simplifies connections to Google Merchant Center, Meta Catalog, TikTok Catalog, and other advertising networks. The platform enables auto"
     },
     {
+      "id": "linkedin-4504576765",
+      "title": "Project Associate (IT)- Short term (NPSA 7)",
+      "company": "UNDP Careers",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/project-associate-it-short-term-npsa-7-at-undp-careers-4504576765",
+      "posted_at": "2026-12-22",
+      "regex_job_type": "Fresher job",
+      "regex_category": "ITES, Support & Customer Success",
+      "regex_experience_text": "Entry level indicated",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "Job Description Tiered Approach In Line With The Commitment To Safeguard Capacity And Support Personnel Already In The Organization, a Majority Of UNDP UNCDF/UNV Vacancies Are Advertised Using a Tiered Application Process Whereby Tier 0: UNDP/UNCDF/UNV IP staff holding permanent (PA) and fixed-term (FTA) appointments, whose posts will be abolished, or contracts will be terminated or not renewed du"
+    },
+    {
       "id": "linkedin-4503318884",
       "title": "SEO Intern",
       "company": "sbm",
@@ -569,25 +568,6 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "Company: DeshIT-BD Location: Dhaka, Bangladesh Workplace Type: On-site Job Type: Internship Monthly Salary: BDT 7,000–10,000 Job Overview DeshIT-BD is looking for a passionate Competitive Programmer Intern with strong analytical thinking, problem-solving skills, and an interest in software development. Key Responsibilities Solve complex programming and algorithmic problems. Develop efficient, opti"
-    },
-    {
-      "id": "linkedin-4504576765",
-      "title": "Project Associate (IT)- Short term (NPSA 7)",
-      "company": "UNDP Careers",
-      "location": "Dhaka, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/project-associate-it-short-term-npsa-7-at-undp-careers-4504576765",
-      "posted_at": "2026-12-21",
-      "regex_job_type": "Fresher job",
-      "regex_category": "ITES, Support & Customer Success",
-      "regex_experience_text": "Entry level indicated",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Job Description Tiered Approach In Line With The Commitment To Safeguard Capacity And Support Personnel Already In The Organization, a Majority Of UNDP UNCDF/UNV Vacancies Are Advertised Using a Tiered Application Process Whereby Tier 0: UNDP/UNCDF/UNV IP staff holding permanent (PA) and fixed-term (FTA) appointments, whose posts will be abolished, or contracts will be terminated or not renewed du"
     },
     {
       "id": "linkedin-4499126628",
@@ -797,6 +777,25 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "Job Summary : We are seeking detail-oriented Bengali language AI QA and Labeler Specialists to review, label, and categorize content, ensuring accuracy and consistency in daily operations. The role supports AI model training, content moderation, quality improvement, and platform safety through monitoring, reporting, and continuous process improvement. ﻿Key Responsibilities (Quality Assurance) : 1)"
+    },
+    {
+      "id": "linkedin-4501593434",
+      "title": "Full-stack & Hardware Integration Engineer (biometrics & Devops)",
+      "company": "Infratech Consultants Ltd.",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/full-stack-hardware-integration-engineer-biometrics-devops-at-infratech-consultants-ltd-4501593434",
+      "posted_at": "2026-12-12",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Cloud, Infrastructure & DevOps",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "Job Description & Key Responsibilities Windows Local Hardware Bridge: Develop and maintain a lightweight, resilient C# / .NET 10 (LTS) Windows Service running on 35 Windows 11 Pro reception PCs, exposing secure localhost REST and WebSocket APIs to the PIS web application. Biometric & Peripheral SDKs: Integrate vendor Windows SDKs (C/C++ DLLs via P/Invoke, COM, or .NET wrappers) for IriShield/Eyeco"
     }
   ]
 }
