@@ -1,11 +1,11 @@
 {
-  "built_at": "2026-12-21T20:24:14+00:00",
+  "built_at": "2026-12-22T02:46:21+00:00",
   "review_version": 1,
-  "dataset_generated_at": "2026-12-21T20:24:14+00:00",
-  "total_jobs": 153,
-  "needing_review": 120,
+  "dataset_generated_at": "2026-12-22T02:46:21+00:00",
+  "total_jobs": 151,
+  "needing_review": 118,
   "in_this_batch": 40,
-  "remaining_after_batch": 80,
+  "remaining_after_batch": 78,
   "valid_categories": [
     "Software Development & Engineering",
     "AI, Data & Machine Learning",
@@ -187,6 +187,26 @@
       "posted_at": "2026-11-28",
       "regex_job_type": "Fresher job",
       "regex_category": "ITES, Support & Customer Success",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
+      "id": "linkedin-4495248746",
+      "title": "Junior Full-Stack Developer (React & Laravel)",
+      "company": "Jubilee Technology",
+      "location": "Chattogram, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/junior-full-stack-developer-react-laravel-at-jubilee-technology-4495248746",
+      "posted_at": "2026-11-26",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Software Development & Engineering",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -476,6 +496,25 @@
       "description_excerpt": ""
     },
     {
+      "id": "linkedin-4504085295",
+      "title": "Computer Vision QA Specialist – Remote (Bangladesh, US & India)",
+      "company": "RemoteJobsOne",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/computer-vision-qa-specialist-%E2%80%93-remote-bangladesh-us-india-at-remotejobsone-4504085295",
+      "posted_at": "2026-12-21",
+      "regex_job_type": "Fresher job",
+      "regex_category": "AI, Data & Machine Learning",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "IMPORTANT: after you apply, please check your email. We send you a link to complete your application — it is not considered until that last step is done. If you do not see it, check your spam folder. This is a fully remote position , open to candidates based in Bangladesh, United States and India. Pay: $3/hr In this hourly, remote contractor role, you will work as a Computer Vision QA Specialist t"
+    },
+    {
       "id": "linkedin-4503617707",
       "title": "Wordpress Plug In Tester",
       "company": "ROAS TOOL KIT",
@@ -533,25 +572,6 @@
       "description_excerpt": "Company: DeshIT-BD Location: Dhaka, Bangladesh Workplace Type: On-site Job Type: Internship Monthly Salary: BDT 7,000–10,000 Job Overview DeshIT-BD is looking for a passionate Competitive Programmer Intern with strong analytical thinking, problem-solving skills, and an interest in software development. Key Responsibilities Solve complex programming and algorithmic problems. Develop efficient, opti"
     },
     {
-      "id": "linkedin-4504576765",
-      "title": "Project Associate (IT)- Short term (NPSA 9)",
-      "company": "UNDP Careers",
-      "location": "Dhaka, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/project-associate-it-short-term-npsa-9-at-undp-careers-4504576765",
-      "posted_at": "2026-12-21",
-      "regex_job_type": "Fresher job",
-      "regex_category": "ITES, Support & Customer Success",
-      "regex_experience_text": "Entry level indicated",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Job Description Tiered Approach In Line With The Commitment To Safeguard Capacity And Support Personnel Already In The Organization, a Majority Of UNDP UNCDF/UNV Vacancies Are Advertised Using a Tiered Application Process Whereby Tier 0: UNDP/UNCDF/UNV IP staff holding permanent (PA) and fixed-term (FTA) appointments, whose posts will be abolished, or contracts will be terminated or not renewed du"
-    },
-    {
       "id": "linkedin-4499126628",
       "title": "Pre-Sales Solutions Engineer",
       "company": "Miter",
@@ -569,6 +589,25 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "Listed on SalesJobs.Now, a job board for sales jobs from the team behind AITraining.jobs. A Better Built World At Miter, we’re on a mission to help construction contractors build with confidence. If we’re successful, we’ll make it easier and faster to build critical physical infrastructure - roads, bridges, utilities, data centers, housing, etc. For decades, construction and field services contrac"
+    },
+    {
+      "id": "linkedin-4504576765",
+      "title": "Project Associate (IT)- Short term (NPSA 9)",
+      "company": "UNDP Careers",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/project-associate-it-short-term-npsa-9-at-undp-careers-4504576765",
+      "posted_at": "2026-12-21",
+      "regex_job_type": "Fresher job",
+      "regex_category": "ITES, Support & Customer Success",
+      "regex_experience_text": "Entry level indicated",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "Job Description Tiered Approach In Line With The Commitment To Safeguard Capacity And Support Personnel Already In The Organization, a Majority Of UNDP UNCDF/UNV Vacancies Are Advertised Using a Tiered Application Process Whereby Tier 0: UNDP/UNCDF/UNV IP staff holding permanent (PA) and fixed-term (FTA) appointments, whose posts will be abolished, or contracts will be terminated or not renewed du"
     },
     {
       "id": "linkedin-4500835028",
@@ -666,25 +705,6 @@
       "description_excerpt": "Position: Frontend UI Engineer Type: Contract Compensation: $80-$100/hour Location: Remote Commitment: Project-based, about 8 hours per task No prior AI experience required. Role Responsibilities Turn screenshots, mockups and screen recordings into multi-step coding tasks. Set objective pass criteria and build a working reference solution. Review other contributors' tasks and flag any that cannot "
     },
     {
-      "id": "linkedin-4481537456",
-      "title": "Technical Support Engineer",
-      "company": "Imou",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/technical-support-engineer-at-imou-4481537456",
-      "posted_at": "2026-12-16",
-      "regex_job_type": "Fresher job",
-      "regex_category": "ITES, Support & Customer Success",
-      "regex_experience_text": "Entry level indicated",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "We are currently searching for a Technical Support Engineer to support our business development in Bangladesh . This is for our Smart Home brand IMOU (Pronounced: I-Moe). 1, Who Are We? IMOU is a global leader in Smart Home segment and we have built a reputation in overseas market as the go to vendor for Smart Security & Smart Home. Set up as a subsidiary of Dahua Group which is the second largest"
-    },
-    {
       "id": "linkedin-4503271416",
       "title": "Oracle Applications Security Analyst",
       "company": "North Point Technology",
@@ -704,15 +724,15 @@
       "description_excerpt": "Project Oracle Optimization Manufacturing Project Project Purpose Optimize and stabilize Oracle usage across manufacturing operations, with a focus on finance, supply chain, security, and integrations. Role Purpose Own and manage Oracle security, roles, and access controls to ensure stable, compliant, and efficient access for manufacturing, plant, and corporate users during ongoing Oracle optimiza"
     },
     {
-      "id": "linkedin-4501942665",
-      "title": "Project Manager [Open to internal and external applicants]",
-      "company": "UNDP Careers",
-      "location": "Dhaka, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/project-manager-open-to-internal-and-external-applicants-at-undp-careers-4501942665",
-      "posted_at": "2026-12-15",
+      "id": "linkedin-4481537456",
+      "title": "Technical Support Engineer",
+      "company": "Imou",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/technical-support-engineer-at-imou-4481537456",
+      "posted_at": "2026-12-16",
       "regex_job_type": "Fresher job",
       "regex_category": "ITES, Support & Customer Success",
-      "regex_experience_text": "",
+      "regex_experience_text": "Entry level indicated",
       "regex_experience_years_min": null,
       "regex_posting_status": "open",
       "pay_text": "Pay not stated",
@@ -720,7 +740,7 @@
         "no experience floor parsed from the description",
         "company not in the reputation registry"
       ],
-      "description_excerpt": "Job Description Tiered Approach In Line With The Commitment To Safeguard Capacity And Support Personnel Already In The Organization, a Majority Of UNDP UNCDF/UNV Vacancies Are Advertised Using a Tiered Application Process Whereby Tier 0: UNDP/UNCDF/UNV IP staff holding permanent (PA) and fixed-term (FTA) appointments, whose posts will be abolished, or contracts will be terminated or not renewed du"
+      "description_excerpt": "We are currently searching for a Technical Support Engineer to support our business development in Bangladesh . This is for our Smart Home brand IMOU (Pronounced: I-Moe). 1, Who Are We? IMOU is a global leader in Smart Home segment and we have built a reputation in overseas market as the go to vendor for Smart Security & Smart Home. Set up as a subsidiary of Dahua Group which is the second largest"
     },
     {
       "id": "linkedin-4501462493",
@@ -742,6 +762,25 @@
       "description_excerpt": "Company Description Shuzog Technologies Ltd is a modern employment technology company focused on connecting employers, job seekers, skilled professionals, and service providers in real time. The company builds digital solutions that streamline hiring, collaboration, and service delivery across multiple sectors. By leveraging innovative technology, Shuzog aims to make employment and professional en"
     },
     {
+      "id": "linkedin-4501942665",
+      "title": "Project Manager [Open to internal and external applicants]",
+      "company": "UNDP Careers",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/project-manager-open-to-internal-and-external-applicants-at-undp-careers-4501942665",
+      "posted_at": "2026-12-15",
+      "regex_job_type": "Fresher job",
+      "regex_category": "ITES, Support & Customer Success",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "Job Description Tiered Approach In Line With The Commitment To Safeguard Capacity And Support Personnel Already In The Organization, a Majority Of UNDP UNCDF/UNV Vacancies Are Advertised Using a Tiered Application Process Whereby Tier 0: UNDP/UNCDF/UNV IP staff holding permanent (PA) and fixed-term (FTA) appointments, whose posts will be abolished, or contracts will be terminated or not renewed du"
+    },
+    {
       "id": "linkedin-4499979816",
       "title": "Bengali Language AI QA & Labeler Specialist",
       "company": "Thoth AI",
@@ -759,44 +798,6 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "Job Summary : We are seeking detail-oriented Bengali language AI QA and Labeler Specialists to review, label, and categorize content, ensuring accuracy and consistency in daily operations. The role supports AI model training, content moderation, quality improvement, and platform safety through monitoring, reporting, and continuous process improvement. ﻿Key Responsibilities (Quality Assurance) : 1)"
-    },
-    {
-      "id": "linkedin-4447245601",
-      "title": "Salesforce Technical Consultant – Interns (Paid) – Onsite",
-      "company": "GFGG IT Solutions",
-      "location": "Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/salesforce-technical-consultant-%E2%80%93-interns-paid-%E2%80%93-onsite-at-gfgg-it-solutions-4447245601",
-      "posted_at": "2026-07-31",
-      "regex_job_type": "Internship",
-      "regex_category": "Software Development & Engineering",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Paid internship",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
-      "id": "linkedin-4501593434",
-      "title": "Full-stack & Hardware Integration Engineer (biometrics & Devops)",
-      "company": "Infratech Consultants Ltd.",
-      "location": "Dhaka, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/full-stack-hardware-integration-engineer-biometrics-devops-at-infratech-consultants-ltd-4501593434",
-      "posted_at": "2026-12-12",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Cloud, Infrastructure & DevOps",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Job Description & Key Responsibilities Windows Local Hardware Bridge: Develop and maintain a lightweight, resilient C# / .NET 10 (LTS) Windows Service running on 35 Windows 11 Pro reception PCs, exposing secure localhost REST and WebSocket APIs to the PIS web application. Biometric & Peripheral SDKs: Integrate vendor Windows SDKs (C/C++ DLLs via P/Invoke, COM, or .NET wrappers) for IriShield/Eyeco"
     }
   ]
 }
