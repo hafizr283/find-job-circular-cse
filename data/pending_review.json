@@ -1,11 +1,11 @@
 {
-  "built_at": "2026-12-22T21:45:07+00:00",
+  "built_at": "2026-12-23T07:29:21+00:00",
   "review_version": 1,
-  "dataset_generated_at": "2026-12-22T21:45:07+00:00",
-  "total_jobs": 145,
-  "needing_review": 115,
+  "dataset_generated_at": "2026-12-23T07:29:21+00:00",
+  "total_jobs": 147,
+  "needing_review": 114,
   "in_this_batch": 40,
-  "remaining_after_batch": 75,
+  "remaining_after_batch": 74,
   "valid_categories": [
     "Software Development & Engineering",
     "AI, Data & Machine Learning",
@@ -18,6 +18,46 @@
     "Other CSE"
   ],
   "pending": [
+    {
+      "id": "linkedin-4504629915",
+      "title": "Competitive Data Scientist (Kaggle) – Remote (Worldwide)",
+      "company": "RemoteJobsOne",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/competitive-data-scientist-kaggle-%E2%80%93-remote-worldwide-at-remotejobsone-4504629915",
+      "posted_at": "2026-12-23",
+      "regex_job_type": "Fresher job",
+      "regex_category": "AI, Data & Machine Learning",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
+      "id": "linkedin-4504077501",
+      "title": "Media Programmer (Audio, Video, Graphics & 3D) – Remote (Worldwide)",
+      "company": "RemoteJobsOne",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/media-programmer-audio-video-graphics-3d-%E2%80%93-remote-worldwide-at-remotejobsone-4504077501",
+      "posted_at": "2026-12-21",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Software Development & Engineering",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
     {
       "id": "linkedin-4501912834",
       "title": "Software Engineer (Node.js)",
@@ -59,26 +99,6 @@
       "description_excerpt": ""
     },
     {
-      "id": "linkedin-4500557555",
-      "title": "Software Engineer (Data Engineering Focus)",
-      "company": "ZeuZ",
-      "location": "Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/software-engineer-data-engineering-focus-at-zeuz-4500557555",
-      "posted_at": "2026-12-12",
-      "regex_job_type": "Fresher job",
-      "regex_category": "AI, Data & Machine Learning",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "company not in the reputation registry",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
       "id": "linkedin-4487861723",
       "title": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
       "company": "Canonical",
@@ -97,6 +117,26 @@
         "title bundles several unrelated roles"
       ],
       "description_excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The "
+    },
+    {
+      "id": "linkedin-4500557555",
+      "title": "Software Engineer (Data Engineering Focus)",
+      "company": "ZeuZ",
+      "location": "Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/software-engineer-data-engineering-focus-at-zeuz-4500557555",
+      "posted_at": "2026-12-12",
+      "regex_job_type": "Fresher job",
+      "regex_category": "AI, Data & Machine Learning",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
     },
     {
       "id": "linkedin-4499674578",
@@ -147,6 +187,26 @@
       "posted_at": "2026-12-01",
       "regex_job_type": "Fresher job",
       "regex_category": "ITES, Support & Customer Success",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
+      "id": "linkedin-4484381321",
+      "title": "ML Engineer | $60-$120/hr Remote",
+      "company": "Remotefolio",
+      "location": "Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/ml-engineer-%2460-%24120-hr-remote-at-remotefolio-4484381321",
+      "posted_at": "2026-11-30",
+      "regex_job_type": "Fresher job",
+      "regex_category": "AI, Data & Machine Learning",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -259,26 +319,6 @@
       "description_excerpt": ""
     },
     {
-      "id": "linkedin-4490294672",
-      "title": "Associate Software Engineer (Full Stack)",
-      "company": "Sheba Technologies Limited",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/associate-software-engineer-full-stack-at-sheba-technologies-limited-4490294672",
-      "posted_at": "2026-11-16",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Software Development & Engineering",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "company not in the reputation registry",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
       "id": "linkedin-4488918065",
       "title": "Security Engineer Partner | AppSec",
       "company": "Jusbrasil",
@@ -287,26 +327,6 @@
       "posted_at": "2026-11-13",
       "regex_job_type": "Fresher job",
       "regex_category": "Cybersecurity & Risk",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "company not in the reputation registry",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
-      "id": "linkedin-4488913264",
-      "title": "PhD Data Scientist Consultant",
-      "company": "Aligned Labs",
-      "location": "Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/phd-data-scientist-consultant-at-aligned-labs-4488913264",
-      "posted_at": "2026-11-13",
-      "regex_job_type": "Fresher job",
-      "regex_category": "AI, Data & Machine Learning",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -379,24 +399,62 @@
       "description_excerpt": ""
     },
     {
-      "id": "linkedin-4496849140",
-      "title": "Cybersecurity Intern (3 Months, Remote, Unpaid)",
-      "company": "Cyber Bit Byte",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/cybersecurity-intern-3-months-remote-unpaid-at-cyber-bit-byte-4496849140",
-      "posted_at": "2026-12-08",
-      "regex_job_type": "Internship",
-      "regex_category": "Cybersecurity & Risk",
+      "id": "linkedin-4462774205",
+      "title": "Computer Vision & Robotics Engineer",
+      "company": "Worksprout",
+      "location": "Rajshahi, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/computer-vision-robotics-engineer-at-worksprout-4462774205",
+      "posted_at": "2026-09-03",
+      "regex_job_type": "Fresher job",
+      "regex_category": "AI, Data & Machine Learning",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
-      "pay_text": "Unpaid",
+      "pay_text": "Pay not stated",
       "review_reasons": [
         "posting status not confirmed open",
         "company not in the reputation registry",
         "description missing, classification rests on the title alone"
       ],
       "description_excerpt": ""
+    },
+    {
+      "id": "linkedin-4504637582",
+      "title": "AI/ML Engineer, Internal Platforms – Remote (Worldwide)",
+      "company": "RemoteJobsOne",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/ai-ml-engineer-internal-platforms-%E2%80%93-remote-worldwide-at-remotejobsone-4504637582",
+      "posted_at": "2026-12-23",
+      "regex_job_type": "Fresher job",
+      "regex_category": "AI, Data & Machine Learning",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "compensation",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "IMPORTANT: after you apply, please check your email. We send you a link to complete your application — it is not considered until that last step is done. If you do not see it, check your spam folder. This is a fully remote position , open to candidates based in 55 countries, including Bangladesh, United States, United Kingdom, Canada, Germany, India, France, Netherlands. Pay: $220,000–$300,000/yr "
+    },
+    {
+      "id": "linkedin-4504649208",
+      "title": "ML Engineer – Remote (Worldwide)",
+      "company": "RemoteJobsOne",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/ml-engineer-%E2%80%93-remote-worldwide-at-remotejobsone-4504649208",
+      "posted_at": "2026-12-23",
+      "regex_job_type": "Fresher job",
+      "regex_category": "AI, Data & Machine Learning",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "IMPORTANT: after you apply, please check your email. We send you a link to complete your application — it is not considered until that last step is done. If you do not see it, check your spam folder. This is a fully remote position , open to candidates based in 26 countries, including Bangladesh, Spain, Brazil, United States, Canada, Mexico, Argentina, Chile. Pay: $60–$120/hr Senior ML Engineer Pa"
     },
     {
       "id": "linkedin-4502369704",
@@ -416,44 +474,6 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "Hexa Engineering Limited is looking for a motivated CSE graduate with an interest in full-stack development and software engineering. Requirements B.Sc. in CSE from a UGC-approved university. Understanding of system architecture and full-stack development. Knowledge of software development, deployment, and production environments. Understanding of the software development lifecycle. Personal portf"
-    },
-    {
-      "id": "linkedin-4504077501",
-      "title": "Media Programmer (Audio, Video, Graphics & 3D) – Remote (Worldwide)",
-      "company": "RemoteJobsOne",
-      "location": "Dhaka, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/media-programmer-audio-video-graphics-3d-%E2%80%93-remote-worldwide-at-remotejobsone-4504077501",
-      "posted_at": "2026-12-21",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Software Development & Engineering",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "IMPORTANT: after you apply, please check your email. We send you a link to complete your application — it is not considered until that last step is done. If you do not see it, check your spam folder. This is a fully remote position , open to candidates based in 55 countries, including Bangladesh, United States, United Kingdom, Canada, Germany, India, France, Netherlands. Pay: $60–$120/hr Pay: $60–"
-    },
-    {
-      "id": "linkedin-4504085295",
-      "title": "Computer Vision QA Specialist – Remote (Bangladesh, US & India)",
-      "company": "RemoteJobsOne",
-      "location": "Dhaka, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/computer-vision-qa-specialist-%E2%80%93-remote-bangladesh-us-india-at-remotejobsone-4504085295",
-      "posted_at": "2026-12-21",
-      "regex_job_type": "Fresher job",
-      "regex_category": "AI, Data & Machine Learning",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "IMPORTANT: after you apply, please check your email. We send you a link to complete your application — it is not considered until that last step is done. If you do not see it, check your spam folder. This is a fully remote position , open to candidates based in Bangladesh, United States and India. Pay: $3/hr In this hourly, remote contractor role, you will work as a Computer Vision QA Specialist t"
     },
     {
       "id": "linkedin-4504044530",
@@ -492,6 +512,25 @@
         "description missing, classification rests on the title alone"
       ],
       "description_excerpt": ""
+    },
+    {
+      "id": "linkedin-4504085295",
+      "title": "Computer Vision QA Specialist – Remote (Bangladesh, US & India)",
+      "company": "RemoteJobsOne",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/computer-vision-qa-specialist-%E2%80%93-remote-bangladesh-us-india-at-remotejobsone-4504085295",
+      "posted_at": "2026-12-21",
+      "regex_job_type": "Fresher job",
+      "regex_category": "AI, Data & Machine Learning",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "IMPORTANT: after you apply, please check your email. We send you a link to complete your application — it is not considered until that last step is done. If you do not see it, check your spam folder. This is a fully remote position , open to candidates based in Bangladesh, United States and India. Pay: $3/hr In this hourly, remote contractor role, you will work as a Computer Vision QA Specialist t"
     },
     {
       "id": "linkedin-4503617707",
@@ -684,25 +723,6 @@
       "description_excerpt": "Position: Frontend UI Engineer Type: Contract Compensation: $80-$100/hour Location: Remote Commitment: Project-based, about 8 hours per task No prior AI experience required. Role Responsibilities Turn screenshots, mockups and screen recordings into multi-step coding tasks. Set objective pass criteria and build a working reference solution. Review other contributors' tasks and flag any that cannot "
     },
     {
-      "id": "linkedin-4481537456",
-      "title": "Technical Support Engineer",
-      "company": "Imou",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/technical-support-engineer-at-imou-4481537456",
-      "posted_at": "2026-12-16",
-      "regex_job_type": "Fresher job",
-      "regex_category": "ITES, Support & Customer Success",
-      "regex_experience_text": "Entry level indicated",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "We are currently searching for a Technical Support Engineer to support our business development in Bangladesh . This is for our Smart Home brand IMOU (Pronounced: I-Moe). 1, Who Are We? IMOU is a global leader in Smart Home segment and we have built a reputation in overseas market as the go to vendor for Smart Security & Smart Home. Set up as a subsidiary of Dahua Group which is the second largest"
-    },
-    {
       "id": "linkedin-4503271416",
       "title": "Oracle Applications Security Analyst",
       "company": "North Point Technology",
@@ -722,15 +742,15 @@
       "description_excerpt": "Project Oracle Optimization Manufacturing Project Project Purpose Optimize and stabilize Oracle usage across manufacturing operations, with a focus on finance, supply chain, security, and integrations. Role Purpose Own and manage Oracle security, roles, and access controls to ensure stable, compliant, and efficient access for manufacturing, plant, and corporate users during ongoing Oracle optimiza"
     },
     {
-      "id": "linkedin-4501942665",
-      "title": "Project Manager [Open to internal and external applicants]",
-      "company": "UNDP Careers",
-      "location": "Dhaka, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/project-manager-open-to-internal-and-external-applicants-at-undp-careers-4501942665",
-      "posted_at": "2026-12-15",
+      "id": "linkedin-4481537456",
+      "title": "Technical Support Engineer",
+      "company": "Imou",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/technical-support-engineer-at-imou-4481537456",
+      "posted_at": "2026-12-16",
       "regex_job_type": "Fresher job",
       "regex_category": "ITES, Support & Customer Success",
-      "regex_experience_text": "",
+      "regex_experience_text": "Entry level indicated",
       "regex_experience_years_min": null,
       "regex_posting_status": "open",
       "pay_text": "Pay not stated",
@@ -738,7 +758,7 @@
         "no experience floor parsed from the description",
         "company not in the reputation registry"
       ],
-      "description_excerpt": "Job Description Tiered Approach In Line With The Commitment To Safeguard Capacity And Support Personnel Already In The Organization, a Majority Of UNDP UNCDF/UNV Vacancies Are Advertised Using a Tiered Application Process Whereby Tier 0: UNDP/UNCDF/UNV IP staff holding permanent (PA) and fixed-term (FTA) appointments, whose posts will be abolished, or contracts will be terminated or not renewed du"
+      "description_excerpt": "We are currently searching for a Technical Support Engineer to support our business development in Bangladesh . This is for our Smart Home brand IMOU (Pronounced: I-Moe). 1, Who Are We? IMOU is a global leader in Smart Home segment and we have built a reputation in overseas market as the go to vendor for Smart Security & Smart Home. Set up as a subsidiary of Dahua Group which is the second largest"
     },
     {
       "id": "linkedin-4501462493",
@@ -760,14 +780,14 @@
       "description_excerpt": "Company Description Shuzog Technologies Ltd is a modern employment technology company focused on connecting employers, job seekers, skilled professionals, and service providers in real time. The company builds digital solutions that streamline hiring, collaboration, and service delivery across multiple sectors. By leveraging innovative technology, Shuzog aims to make employment and professional en"
     },
     {
-      "id": "linkedin-4499979816",
-      "title": "Bengali Language AI QA & Labeler Specialist",
-      "company": "Thoth AI",
+      "id": "linkedin-4501942665",
+      "title": "Project Manager [Open to internal and external applicants]",
+      "company": "UNDP Careers",
       "location": "Dhaka, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/bengali-language-ai-qa-labeler-specialist-at-thoth-ai-4499979816",
-      "posted_at": "2026-12-14",
+      "url": "https://bd.linkedin.com/jobs/view/project-manager-open-to-internal-and-external-applicants-at-undp-careers-4501942665",
+      "posted_at": "2026-12-15",
       "regex_job_type": "Fresher job",
-      "regex_category": "AI, Data & Machine Learning",
+      "regex_category": "ITES, Support & Customer Success",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "open",
@@ -776,26 +796,7 @@
         "no experience floor parsed from the description",
         "company not in the reputation registry"
       ],
-      "description_excerpt": "Job Summary : We are seeking detail-oriented Bengali language AI QA and Labeler Specialists to review, label, and categorize content, ensuring accuracy and consistency in daily operations. The role supports AI model training, content moderation, quality improvement, and platform safety through monitoring, reporting, and continuous process improvement. ﻿Key Responsibilities (Quality Assurance) : 1)"
-    },
-    {
-      "id": "linkedin-4501593434",
-      "title": "Full-stack & Hardware Integration Engineer (biometrics & Devops)",
-      "company": "Infratech Consultants Ltd.",
-      "location": "Dhaka, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/full-stack-hardware-integration-engineer-biometrics-devops-at-infratech-consultants-ltd-4501593434",
-      "posted_at": "2026-12-12",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Cloud, Infrastructure & DevOps",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Job Description & Key Responsibilities Windows Local Hardware Bridge: Develop and maintain a lightweight, resilient C# / .NET 10 (LTS) Windows Service running on 35 Windows 11 Pro reception PCs, exposing secure localhost REST and WebSocket APIs to the PIS web application. Biometric & Peripheral SDKs: Integrate vendor Windows SDKs (C/C++ DLLs via P/Invoke, COM, or .NET wrappers) for IriShield/Eyeco"
+      "description_excerpt": "Job Description Tiered Approach In Line With The Commitment To Safeguard Capacity And Support Personnel Already In The Organization, a Majority Of UNDP UNCDF/UNV Vacancies Are Advertised Using a Tiered Application Process Whereby Tier 0: UNDP/UNCDF/UNV IP staff holding permanent (PA) and fixed-term (FTA) appointments, whose posts will be abolished, or contracts will be terminated or not renewed du"
     }
   ]
 }
