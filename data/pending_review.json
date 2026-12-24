@@ -1,11 +1,11 @@
 {
-  "built_at": "2026-12-24T13:51:28+00:00",
+  "built_at": "2026-12-24T21:22:15+00:00",
   "review_version": 1,
-  "dataset_generated_at": "2026-12-24T13:51:28+00:00",
-  "total_jobs": 150,
-  "needing_review": 113,
+  "dataset_generated_at": "2026-12-24T21:22:15+00:00",
+  "total_jobs": 152,
+  "needing_review": 115,
   "in_this_batch": 40,
-  "remaining_after_batch": 73,
+  "remaining_after_batch": 75,
   "valid_categories": [
     "Software Development & Engineering",
     "AI, Data & Machine Learning",
@@ -359,6 +359,25 @@
       "description_excerpt": ""
     },
     {
+      "id": "linkedin-4505216065",
+      "title": "Machine Learning PreDoc",
+      "company": "TransHelp",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/machine-learning-predoc-at-transhelp-4505216065",
+      "posted_at": "2026-12-24",
+      "regex_job_type": "Fresher job",
+      "regex_category": "AI, Data & Machine Learning",
+      "regex_experience_text": "Seniority level Entry level",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Remuneration : 30,000",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "Company Description: TransHelp is an award-winning health-tech startup dedicated to making affordable and accessible health care and legal aid available to marginalized communities. The organization combines behavioral economics, artificial intelligence, GeoAI and creative arts to address STDs, climate-related disasters, and endemic diseases. TransHelp also provides maternal and child health servi"
+    },
+    {
       "id": "linkedin-4504637582",
       "title": "AI/ML Engineer, Internal Platforms – Remote (Worldwide)",
       "company": "RemoteJobsOne",
@@ -378,14 +397,14 @@
       "description_excerpt": "IMPORTANT: after you apply, please check your email. We send you a link to complete your application — it is not considered until that last step is done. If you do not see it, check your spam folder. This is a fully remote position , open to candidates based in 55 countries, including Bangladesh, United States, United Kingdom, Canada, Germany, India, France, Netherlands. Pay: $220,000–$300,000/yr "
     },
     {
-      "id": "linkedin-4504629915",
-      "title": "Competitive Data Scientist (Kaggle) – Remote (Worldwide)",
+      "id": "linkedin-4505204592",
+      "title": "GPU Programming Software Engineer – Remote (Worldwide)",
       "company": "RemoteJobsOne",
       "location": "Dhaka, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/competitive-data-scientist-kaggle-%E2%80%93-remote-worldwide-at-remotejobsone-4504629915",
-      "posted_at": "2026-12-23",
+      "url": "https://bd.linkedin.com/jobs/view/gpu-programming-software-engineer-%E2%80%93-remote-worldwide-at-remotejobsone-4505204592",
+      "posted_at": "2026-12-24",
       "regex_job_type": "Fresher job",
-      "regex_category": "AI, Data & Machine Learning",
+      "regex_category": "Software Development & Engineering",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "open",
@@ -394,7 +413,7 @@
         "no experience floor parsed from the description",
         "company not in the reputation registry"
       ],
-      "description_excerpt": "IMPORTANT: after you apply, please check your email. We send you a link to complete your application — it is not considered until that last step is done. If you do not see it, check your spam folder. This is a fully remote position , open to candidates based in 26 countries, including Bangladesh, Spain, Brazil, United States, Canada, Mexico, Argentina, Chile. Pay: $60–$120/hr Role Title: Competiti"
+      "description_excerpt": "IMPORTANT: after you apply, please check your email. We send you a link to complete your application — it is not considered until that last step is done. If you do not see it, check your spam folder. This is a fully remote position , open to candidates based in 55 countries, including Bangladesh, United States, United Kingdom, Canada, Germany, India, France, Netherlands. Pay: $50–$120/hr Role Titl"
     },
     {
       "id": "linkedin-4504649208",
@@ -414,6 +433,25 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "IMPORTANT: after you apply, please check your email. We send you a link to complete your application — it is not considered until that last step is done. If you do not see it, check your spam folder. This is a fully remote position , open to candidates based in 26 countries, including Bangladesh, Spain, Brazil, United States, Canada, Mexico, Argentina, Chile. Pay: $60–$120/hr Senior ML Engineer Pa"
+    },
+    {
+      "id": "linkedin-4504629915",
+      "title": "Competitive Data Scientist (Kaggle) – Remote (Worldwide)",
+      "company": "RemoteJobsOne",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/competitive-data-scientist-kaggle-%E2%80%93-remote-worldwide-at-remotejobsone-4504629915",
+      "posted_at": "2026-12-23",
+      "regex_job_type": "Fresher job",
+      "regex_category": "AI, Data & Machine Learning",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "IMPORTANT: after you apply, please check your email. We send you a link to complete your application — it is not considered until that last step is done. If you do not see it, check your spam folder. This is a fully remote position , open to candidates based in 26 countries, including Bangladesh, Spain, Brazil, United States, Canada, Mexico, Argentina, Chile. Pay: $60–$120/hr Role Title: Competiti"
     },
     {
       "id": "linkedin-4502369704",
@@ -756,44 +794,6 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "Project Oracle Optimization Manufacturing Project Project Purpose Optimize and stabilize Oracle usage across manufacturing operations, with a focus on finance, supply chain, security, and integrations. Role Purpose Own and manage Oracle security, roles, and access controls to ensure stable, compliant, and efficient access for manufacturing, plant, and corporate users during ongoing Oracle optimiza"
-    },
-    {
-      "id": "linkedin-4501462493",
-      "title": "Web Developer",
-      "company": "Shuzog",
-      "location": "Dhaka, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/web-developer-at-shuzog-4501462493",
-      "posted_at": "2026-12-15",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Software Development & Engineering",
-      "regex_experience_text": "Seniority level Entry level",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Company Description Shuzog Technologies Ltd is a modern employment technology company focused on connecting employers, job seekers, skilled professionals, and service providers in real time. The company builds digital solutions that streamline hiring, collaboration, and service delivery across multiple sectors. By leveraging innovative technology, Shuzog aims to make employment and professional en"
-    },
-    {
-      "id": "linkedin-4501942665",
-      "title": "Project Manager [Open to internal and external applicants]",
-      "company": "UNDP Careers",
-      "location": "Dhaka, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/project-manager-open-to-internal-and-external-applicants-at-undp-careers-4501942665",
-      "posted_at": "2026-12-15",
-      "regex_job_type": "Fresher job",
-      "regex_category": "ITES, Support & Customer Success",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Job Description Tiered Approach In Line With The Commitment To Safeguard Capacity And Support Personnel Already In The Organization, a Majority Of UNDP UNCDF/UNV Vacancies Are Advertised Using a Tiered Application Process Whereby Tier 0: UNDP/UNCDF/UNV IP staff holding permanent (PA) and fixed-term (FTA) appointments, whose posts will be abolished, or contracts will be terminated or not renewed du"
     }
   ]
 }
