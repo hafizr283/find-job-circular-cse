@@ -1,8 +1,8 @@
 {
-  "built_at": "2026-12-26T07:19:19+00:00",
+  "built_at": "2026-12-26T17:00:05+00:00",
   "review_version": 1,
-  "dataset_generated_at": "2026-12-26T07:19:19+00:00",
-  "total_jobs": 154,
+  "dataset_generated_at": "2026-12-26T17:00:05+00:00",
+  "total_jobs": 153,
   "needing_review": 118,
   "in_this_batch": 40,
   "remaining_after_batch": 78,
@@ -378,6 +378,25 @@
       "description_excerpt": "Company Description: TransHelp is an award-winning health-tech startup dedicated to making affordable and accessible health care and legal aid available to marginalized communities. The organization combines behavioral economics, artificial intelligence, GeoAI and creative arts to address STDs, climate-related disasters, and endemic diseases. TransHelp also provides maternal and child health servi"
     },
     {
+      "id": "linkedin-4505286700",
+      "title": "Intern - Business Development & Customer Success",
+      "company": "MAXIMO INTERNATIONAL",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/intern-business-development-customer-success-at-maximo-international-4505286700",
+      "posted_at": "2026-12-26",
+      "regex_job_type": "Internship",
+      "regex_category": "ITES, Support & Customer Success",
+      "regex_experience_text": "Entry level indicated",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Paid internship",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "We’re Hiring Interns | Kickstart Your Career in Global B2B E-Commerce! Are you a fresh graduate who has completed your academic internship and is ready to take the next step towards a career in Business Development, Key Account Management, or International Trade? Maximo International , an Official Channel Partner of Alibaba.com in Bangladesh, is looking for passionate and motivated individuals to "
+    },
+    {
       "id": "linkedin-4504637582",
       "title": "AI/ML Engineer, Internal Platforms – Remote (Worldwide)",
       "company": "RemoteJobsOne",
@@ -395,6 +414,25 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "IMPORTANT: after you apply, please check your email. We send you a link to complete your application — it is not considered until that last step is done. If you do not see it, check your spam folder. This is a fully remote position , open to candidates based in 55 countries, including Bangladesh, United States, United Kingdom, Canada, Germany, India, France, Netherlands. Pay: $220,000–$300,000/yr "
+    },
+    {
+      "id": "linkedin-4505282933",
+      "title": "Artificial Intelligence Intern",
+      "company": "ELITE.Org",
+      "location": "Chattogram, Chattogram, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/artificial-intelligence-intern-at-elite-org-4505282933",
+      "posted_at": "2026-12-26",
+      "regex_job_type": "Internship",
+      "regex_category": "AI, Data & Machine Learning",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "We are a Global organisation dedicated to enlightening, empowering, and elevating learners around the world providing a digital platform that supports accessible, knowledge-driven growth for diverse communities. A focused four-week internship designed to accelerate your AI acedamic concepts to hands-on projects. Mail your updated resumes to:applications@elite-an.org with AI Enthusiast in the subje"
     },
     {
       "id": "linkedin-4484381321",
@@ -756,44 +794,6 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "🚀 Start Your Career Journey with UrBizSol! Are you a fresh graduate or an undergraduate student looking to turn your academic knowledge into practical corporate expertise? UrBizSol is inviting applications for five specialist entry-level positions across two exciting career tracks: 🇧🇩 Track 1: Bangladesh 360° Corporate Operations Secretarial and Legal Associate Finance Analyst IT & App Support Ana"
-    },
-    {
-      "id": "linkedin-4500345807",
-      "title": "Frontend UI Engineer | $80-$100/hr Remote",
-      "company": "Remotefolio",
-      "location": "Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/frontend-ui-engineer-%2480-%24100-hr-remote-at-remotefolio-4500345807",
-      "posted_at": "2026-12-14",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Software Development & Engineering",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Position: Frontend UI Engineer Type: Contract Compensation: $80-$100/hour Location: Remote Commitment: Project-based, about 8 hours per task No prior AI experience required. Role Responsibilities Turn screenshots, mockups and screen recordings into multi-step coding tasks. Set objective pass criteria and build a working reference solution. Review other contributors' tasks and flag any that cannot "
-    },
-    {
-      "id": "linkedin-4481537456",
-      "title": "Technical Support Engineer",
-      "company": "Imou",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/technical-support-engineer-at-imou-4481537456",
-      "posted_at": "2026-12-16",
-      "regex_job_type": "Fresher job",
-      "regex_category": "ITES, Support & Customer Success",
-      "regex_experience_text": "Entry level indicated",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "We are currently searching for a Technical Support Engineer to support our business development in Bangladesh . This is for our Smart Home brand IMOU (Pronounced: I-Moe). 1, Who Are We? IMOU is a global leader in Smart Home segment and we have built a reputation in overseas market as the go to vendor for Smart Security & Smart Home. Set up as a subsidiary of Dahua Group which is the second largest"
     }
   ]
 }
