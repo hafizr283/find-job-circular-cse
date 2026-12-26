@@ -1,11 +1,11 @@
 {
-  "built_at": "2026-12-26T01:13:22+00:00",
+  "built_at": "2026-12-26T07:19:19+00:00",
   "review_version": 1,
-  "dataset_generated_at": "2026-12-26T01:13:22+00:00",
-  "total_jobs": 153,
-  "needing_review": 117,
+  "dataset_generated_at": "2026-12-26T07:19:19+00:00",
+  "total_jobs": 154,
+  "needing_review": 118,
   "in_this_batch": 40,
-  "remaining_after_batch": 77,
+  "remaining_after_batch": 78,
   "valid_categories": [
     "Software Development & Engineering",
     "AI, Data & Machine Learning",
@@ -511,44 +511,6 @@
       "description_excerpt": "Company Description Borno Code is a Dhaka-based software company that designs and builds websites, web apps, mobile apps, and business software such as ERP, POS, HR, payroll, and e-commerce solutions. The team delivers end-to-end services from development to support and maintenance after launch, working with clients in Bangladesh and internationally. Borno Code also develops its own products, incl"
     },
     {
-      "id": "linkedin-4504044530",
-      "title": "AI Engineer Intern",
-      "company": "Aultrus",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/ai-engineer-intern-at-aultrus-4504044530",
-      "posted_at": "2026-12-21",
-      "regex_job_type": "Internship",
-      "regex_category": "AI, Data & Machine Learning",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "We're Hiring: AI Engineer Intern At Aultrus , we build AI models, intelligent systems, custom software and scalable SaaS products to solve real-world problems. Our philosophy is simple: Quality Comes First. We are looking for a motivated and curious AI Engineer Intern who wants to go beyond theoretical knowledge and gain hands-on experience in developing real-world AI solutions. This is an opportu"
-    },
-    {
-      "id": "linkedin-4501662343",
-      "title": "Strategy & Value Consultant - Data Analyst",
-      "company": "Optimizely",
-      "location": "Dhaka, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/strategy-value-consultant-data-analyst-at-optimizely-4501662343",
-      "posted_at": "2026-12-17",
-      "regex_job_type": "Fresher job",
-      "regex_category": "AI, Data & Machine Learning",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
       "id": "linkedin-4504077501",
       "title": "Media Programmer (Audio, Video, Graphics & 3D) – Remote (Worldwide)",
       "company": "RemoteJobsOne",
@@ -585,6 +547,44 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "IMPORTANT: after you apply, please check your email. We send you a link to complete your application — it is not considered until that last step is done. If you do not see it, check your spam folder. This is a fully remote position , open to candidates based in Bangladesh, United States and India. Pay: $3/hr In this hourly, remote contractor role, you will work as a Computer Vision QA Specialist t"
+    },
+    {
+      "id": "linkedin-4504044530",
+      "title": "AI Engineer Intern",
+      "company": "Aultrus",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/ai-engineer-intern-at-aultrus-4504044530",
+      "posted_at": "2026-12-21",
+      "regex_job_type": "Internship",
+      "regex_category": "AI, Data & Machine Learning",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "We're Hiring: AI Engineer Intern At Aultrus , we build AI models, intelligent systems, custom software and scalable SaaS products to solve real-world problems. Our philosophy is simple: Quality Comes First. We are looking for a motivated and curious AI Engineer Intern who wants to go beyond theoretical knowledge and gain hands-on experience in developing real-world AI solutions. This is an opportu"
+    },
+    {
+      "id": "linkedin-4501662343",
+      "title": "Strategy & Value Consultant - Data Analyst",
+      "company": "Optimizely",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/strategy-value-consultant-data-analyst-at-optimizely-4501662343",
+      "posted_at": "2026-12-17",
+      "regex_job_type": "Fresher job",
+      "regex_category": "AI, Data & Machine Learning",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
     },
     {
       "id": "linkedin-4503617707",
@@ -777,15 +777,15 @@
       "description_excerpt": "Position: Frontend UI Engineer Type: Contract Compensation: $80-$100/hour Location: Remote Commitment: Project-based, about 8 hours per task No prior AI experience required. Role Responsibilities Turn screenshots, mockups and screen recordings into multi-step coding tasks. Set objective pass criteria and build a working reference solution. Review other contributors' tasks and flag any that cannot "
     },
     {
-      "id": "linkedin-4503271416",
-      "title": "Oracle Applications Security Analyst",
-      "company": "North Point Technology",
-      "location": "Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/oracle-applications-security-analyst-at-north-point-technology-4503271416",
+      "id": "linkedin-4481537456",
+      "title": "Technical Support Engineer",
+      "company": "Imou",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/technical-support-engineer-at-imou-4481537456",
       "posted_at": "2026-12-16",
       "regex_job_type": "Fresher job",
-      "regex_category": "Cybersecurity & Risk",
-      "regex_experience_text": "",
+      "regex_category": "ITES, Support & Customer Success",
+      "regex_experience_text": "Entry level indicated",
       "regex_experience_years_min": null,
       "regex_posting_status": "open",
       "pay_text": "Pay not stated",
@@ -793,7 +793,7 @@
         "no experience floor parsed from the description",
         "company not in the reputation registry"
       ],
-      "description_excerpt": "Project Oracle Optimization Manufacturing Project Project Purpose Optimize and stabilize Oracle usage across manufacturing operations, with a focus on finance, supply chain, security, and integrations. Role Purpose Own and manage Oracle security, roles, and access controls to ensure stable, compliant, and efficient access for manufacturing, plant, and corporate users during ongoing Oracle optimiza"
+      "description_excerpt": "We are currently searching for a Technical Support Engineer to support our business development in Bangladesh . This is for our Smart Home brand IMOU (Pronounced: I-Moe). 1, Who Are We? IMOU is a global leader in Smart Home segment and we have built a reputation in overseas market as the go to vendor for Smart Security & Smart Home. Set up as a subsidiary of Dahua Group which is the second largest"
     }
   ]
 }
