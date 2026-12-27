@@ -1,8 +1,8 @@
 {
-  "built_at": "2026-12-26T17:00:05+00:00",
+  "built_at": "2026-12-27T00:49:40+00:00",
   "review_version": 1,
-  "dataset_generated_at": "2026-12-26T17:00:05+00:00",
-  "total_jobs": 153,
+  "dataset_generated_at": "2026-12-27T00:49:40+00:00",
+  "total_jobs": 151,
   "needing_review": 118,
   "in_this_batch": 40,
   "remaining_after_batch": 78,
@@ -568,25 +568,6 @@
       "description_excerpt": "IMPORTANT: after you apply, please check your email. We send you a link to complete your application — it is not considered until that last step is done. If you do not see it, check your spam folder. This is a fully remote position , open to candidates based in 55 countries, including Bangladesh, United States, United Kingdom, Canada, Germany, India, France, Netherlands. Pay: $60–$120/hr Pay: $60–"
     },
     {
-      "id": "linkedin-4504085295",
-      "title": "Computer Vision QA Specialist – Remote (Bangladesh, US & India)",
-      "company": "RemoteJobsOne",
-      "location": "Dhaka, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/computer-vision-qa-specialist-%E2%80%93-remote-bangladesh-us-india-at-remotejobsone-4504085295",
-      "posted_at": "2026-12-21",
-      "regex_job_type": "Fresher job",
-      "regex_category": "AI, Data & Machine Learning",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "IMPORTANT: after you apply, please check your email. We send you a link to complete your application — it is not considered until that last step is done. If you do not see it, check your spam folder. This is a fully remote position , open to candidates based in Bangladesh, United States and India. Pay: $3/hr In this hourly, remote contractor role, you will work as a Computer Vision QA Specialist t"
-    },
-    {
       "id": "linkedin-4504044530",
       "title": "AI Engineer Intern",
       "company": "Aultrus",
@@ -623,6 +604,25 @@
         "description missing, classification rests on the title alone"
       ],
       "description_excerpt": ""
+    },
+    {
+      "id": "linkedin-4504085295",
+      "title": "Computer Vision QA Specialist – Remote (Bangladesh, US & India)",
+      "company": "RemoteJobsOne",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/computer-vision-qa-specialist-%E2%80%93-remote-bangladesh-us-india-at-remotejobsone-4504085295",
+      "posted_at": "2026-12-21",
+      "regex_job_type": "Fresher job",
+      "regex_category": "AI, Data & Machine Learning",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "IMPORTANT: after you apply, please check your email. We send you a link to complete your application — it is not considered until that last step is done. If you do not see it, check your spam folder. This is a fully remote position , open to candidates based in Bangladesh, United States and India. Pay: $3/hr In this hourly, remote contractor role, you will work as a Computer Vision QA Specialist t"
     },
     {
       "id": "linkedin-4503617707",
@@ -663,44 +663,6 @@
       "description_excerpt": "Job Description Tiered Approach In Line With The Commitment To Safeguard Capacity And Support Personnel Already In The Organization, a Majority Of UNDP UNCDF/UNV Vacancies Are Advertised Using a Tiered Application Process Whereby Tier 0: UNDP/UNCDF/UNV IP staff holding permanent (PA) and fixed-term (FTA) appointments, whose posts will be abolished, or contracts will be terminated or not renewed du"
     },
     {
-      "id": "linkedin-4503318884",
-      "title": "SEO Intern",
-      "company": "sbm",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/seo-intern-at-sbm-4503318884",
-      "posted_at": "2026-12-19",
-      "regex_job_type": "Internship",
-      "regex_category": "Freelance & Niche Tech",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Job Type: Internship Duration: 6 Months (Hybrid) About the Internship We are looking for a motivated and enthusiastic SEO Intern who wants to gain practical experience in Search Engine Optimization (SEO) and digital marketing. This internship will provide hands-on experience in improving website visibility, keyword research, content optimization, and search engine ranking strategies. Responsibilit"
-    },
-    {
-      "id": "linkedin-4501223994",
-      "title": "Competitive Programmer Intern",
-      "company": "DeshIT-BD",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/competitive-programmer-intern-at-deshit-bd-4501223994",
-      "posted_at": "2026-12-14",
-      "regex_job_type": "Internship",
-      "regex_category": "Software Development & Engineering",
-      "regex_experience_text": "Entry level indicated",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Salary: BDT 7,000",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Company: DeshIT-BD Location: Dhaka, Bangladesh Workplace Type: On-site Job Type: Internship Monthly Salary: BDT 7,000–10,000 Job Overview DeshIT-BD is looking for a passionate Competitive Programmer Intern with strong analytical thinking, problem-solving skills, and an interest in software development. Key Responsibilities Solve complex programming and algorithmic problems. Develop efficient, opti"
-    },
-    {
       "id": "linkedin-4499126628",
       "title": "Pre-Sales Solutions Engineer",
       "company": "Miter",
@@ -737,6 +699,44 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "Position: Data Science Trainee Salary: BDT 15,000/month Department: Data Science Duration: 6 Months (with a high chance of full-time employment based on performance evaluation) Weekly Holiday: 2 days (Friday & Saturday) Location: Head Office (Gulshan 2) About ifarmer ifarmer is an award-winning agri-fintech company delivering innovative financial services for smallholder farmers. By combining agri"
+    },
+    {
+      "id": "linkedin-4503318884",
+      "title": "SEO Intern",
+      "company": "sbm",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/seo-intern-at-sbm-4503318884",
+      "posted_at": "2026-12-19",
+      "regex_job_type": "Internship",
+      "regex_category": "Freelance & Niche Tech",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "Job Type: Internship Duration: 6 Months (Hybrid) About the Internship We are looking for a motivated and enthusiastic SEO Intern who wants to gain practical experience in Search Engine Optimization (SEO) and digital marketing. This internship will provide hands-on experience in improving website visibility, keyword research, content optimization, and search engine ranking strategies. Responsibilit"
+    },
+    {
+      "id": "linkedin-4501223994",
+      "title": "Competitive Programmer Intern",
+      "company": "DeshIT-BD",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/competitive-programmer-intern-at-deshit-bd-4501223994",
+      "posted_at": "2026-12-14",
+      "regex_job_type": "Internship",
+      "regex_category": "Software Development & Engineering",
+      "regex_experience_text": "Entry level indicated",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Salary: BDT 7,000",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "Company: DeshIT-BD Location: Dhaka, Bangladesh Workplace Type: On-site Job Type: Internship Monthly Salary: BDT 7,000–10,000 Job Overview DeshIT-BD is looking for a passionate Competitive Programmer Intern with strong analytical thinking, problem-solving skills, and an interest in software development. Key Responsibilities Solve complex programming and algorithmic problems. Develop efficient, opti"
     },
     {
       "id": "linkedin-4502432497",
