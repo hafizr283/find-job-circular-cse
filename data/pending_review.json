@@ -1,11 +1,11 @@
 {
-  "built_at": "2026-12-27T00:49:40+00:00",
+  "built_at": "2026-12-27T07:16:23+00:00",
   "review_version": 1,
-  "dataset_generated_at": "2026-12-27T00:49:40+00:00",
+  "dataset_generated_at": "2026-12-27T07:16:23+00:00",
   "total_jobs": 151,
-  "needing_review": 118,
+  "needing_review": 117,
   "in_this_batch": 40,
-  "remaining_after_batch": 78,
+  "remaining_after_batch": 77,
   "valid_categories": [
     "Software Development & Engineering",
     "AI, Data & Machine Learning",
@@ -549,6 +549,25 @@
       "description_excerpt": "Company Description Borno Code is a Dhaka-based software company that designs and builds websites, web apps, mobile apps, and business software such as ERP, POS, HR, payroll, and e-commerce solutions. The team delivers end-to-end services from development to support and maintenance after launch, working with clients in Bangladesh and internationally. Borno Code also develops its own products, incl"
     },
     {
+      "id": "linkedin-4504085295",
+      "title": "Computer Vision QA Specialist – Remote (Bangladesh, US & India)",
+      "company": "RemoteJobsOne",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/computer-vision-qa-specialist-%E2%80%93-remote-bangladesh-us-india-at-remotejobsone-4504085295",
+      "posted_at": "2026-12-21",
+      "regex_job_type": "Fresher job",
+      "regex_category": "AI, Data & Machine Learning",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "IMPORTANT: after you apply, please check your email. We send you a link to complete your application — it is not considered until that last step is done. If you do not see it, check your spam folder. This is a fully remote position , open to candidates based in Bangladesh, United States and India. Pay: $3/hr In this hourly, remote contractor role, you will work as a Computer Vision QA Specialist t"
+    },
+    {
       "id": "linkedin-4504077501",
       "title": "Media Programmer (Audio, Video, Graphics & 3D) – Remote (Worldwide)",
       "company": "RemoteJobsOne",
@@ -604,25 +623,6 @@
         "description missing, classification rests on the title alone"
       ],
       "description_excerpt": ""
-    },
-    {
-      "id": "linkedin-4504085295",
-      "title": "Computer Vision QA Specialist – Remote (Bangladesh, US & India)",
-      "company": "RemoteJobsOne",
-      "location": "Dhaka, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/computer-vision-qa-specialist-%E2%80%93-remote-bangladesh-us-india-at-remotejobsone-4504085295",
-      "posted_at": "2026-12-21",
-      "regex_job_type": "Fresher job",
-      "regex_category": "AI, Data & Machine Learning",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "IMPORTANT: after you apply, please check your email. We send you a link to complete your application — it is not considered until that last step is done. If you do not see it, check your spam folder. This is a fully remote position , open to candidates based in Bangladesh, United States and India. Pay: $3/hr In this hourly, remote contractor role, you will work as a Computer Vision QA Specialist t"
     },
     {
       "id": "linkedin-4503617707",
