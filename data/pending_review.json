@@ -1,11 +1,11 @@
 {
-  "built_at": "2026-12-28T08:11:35+00:00",
+  "built_at": "2026-12-28T21:35:37+00:00",
   "review_version": 1,
-  "dataset_generated_at": "2026-12-28T08:11:35+00:00",
-  "total_jobs": 143,
-  "needing_review": 112,
+  "dataset_generated_at": "2026-12-28T21:35:37+00:00",
+  "total_jobs": 145,
+  "needing_review": 111,
   "in_this_batch": 40,
-  "remaining_after_batch": 72,
+  "remaining_after_batch": 71,
   "valid_categories": [
     "Software Development & Engineering",
     "AI, Data & Machine Learning",
@@ -127,26 +127,6 @@
       "posted_at": "2026-12-12",
       "regex_job_type": "Fresher job",
       "regex_category": "AI, Data & Machine Learning",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "company not in the reputation registry",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
-      "id": "linkedin-4499674578",
-      "title": "Network Engineer",
-      "company": "Techify Care",
-      "location": "Khilkhet Thana, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/network-engineer-at-techify-care-4499674578",
-      "posted_at": "2026-12-10",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Cloud, Infrastructure & DevOps",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -412,7 +392,7 @@
         "no experience floor parsed from the description",
         "company not in the reputation registry"
       ],
-      "description_excerpt": "Company Description Modulina LTD. develops MODULINA®, an open-architecture hardware ecosystem built from linearly interlocking cylindrical modules that communicate via an internal data bus. This modular platform enables rapid development and construction of rockets, fixed-wing drones, and unmanned aerial, land, and underwater vehicles, as well as hybrid systems. MODULINA® serves a wide range of ap"
+      "description_excerpt": "Company Description Modulina LTD. develops MODULINA®, an open-architecture hardware ecosystem built from linearly interlocking cylindrical modules that communicate via an internal data bus. This modular platform enables rapid development and construction of rockets, fixed-wing drones, and unmanned aerial, land, and underwater vehicles, as well as hybrid systems. MODULINA® supports applications ran"
     },
     {
       "id": "linkedin-4505282933",
@@ -793,6 +773,25 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "🚀 Start Your Career Journey with UrBizSol! Are you a fresh graduate or an undergraduate student looking to turn your academic knowledge into practical corporate expertise? UrBizSol is inviting applications for five specialist entry-level positions across two exciting career tracks: 🇧🇩 Track 1: Bangladesh 360° Corporate Operations Secretarial and Legal Associate Finance Analyst IT & App Support Ana"
+    },
+    {
+      "id": "linkedin-4477348901",
+      "title": "Embedded Systems & SBC Engineer",
+      "company": "Worksprout",
+      "location": "Rajshahi, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/embedded-systems-sbc-engineer-at-worksprout-4477348901",
+      "posted_at": "2026-10-16",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Software Development & Engineering",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Salary negotiable",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "Back to all opportunities JOB OPPORTUNITY: Hardware & IoT Embedded Systems & SBC Engineer Rajshahi, Bangladesh (Onsite) Full-time 08:00 – 17:00 (BST) Onsite 2 Openings Apply for This Role About WorkSprout WorkSprout is a deep-tech engineering and design partner across twelve practice areas — TinyML & Edge AI, Custom AI Development, AI Automation & Agents, Data Engineering & Collection, IoT Solutio"
     }
   ]
 }
