@@ -1,11 +1,11 @@
 {
-  "built_at": "2026-12-27T17:29:07+00:00",
+  "built_at": "2026-12-28T01:07:13+00:00",
   "review_version": 1,
-  "dataset_generated_at": "2026-12-27T17:29:07+00:00",
-  "total_jobs": 149,
-  "needing_review": 116,
+  "dataset_generated_at": "2026-12-28T01:07:13+00:00",
+  "total_jobs": 150,
+  "needing_review": 118,
   "in_this_batch": 40,
-  "remaining_after_batch": 76,
+  "remaining_after_batch": 78,
   "valid_categories": [
     "Software Development & Engineering",
     "AI, Data & Machine Learning",
@@ -396,6 +396,25 @@
       "description_excerpt": "IMPORTANT: after you apply, please check your email. We send you a link to complete your application — it is not considered until that last step is done. If you do not see it, check your spam folder. This is a fully remote position , open to candidates based in 55 countries, including Bangladesh, United States, United Kingdom, Canada, Germany, India, France, Netherlands. Pay: $220,000–$300,000/yr "
     },
     {
+      "id": "linkedin-4505527567",
+      "title": "Embedded Engineer",
+      "company": "Modulina LTD.",
+      "location": "Gournadi Upazila, Barisāl, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/embedded-engineer-at-modulina-ltd-4505527567",
+      "posted_at": "2026-12-27",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Software Development & Engineering",
+      "regex_experience_text": "Seniority level Entry level",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "Company Description Modulina LTD. develops MODULINA®, an open-architecture hardware ecosystem built from linearly interlocking cylindrical modules that communicate via an internal data bus. This modular platform enables rapid development and construction of rockets, fixed-wing drones, and unmanned aerial, land, and underwater vehicles, as well as hybrid systems. MODULINA® serves a wide range of ap"
+    },
+    {
       "id": "linkedin-4505282933",
       "title": "Artificial Intelligence Intern",
       "company": "ELITE.Org",
@@ -605,44 +624,6 @@
       "description_excerpt": ""
     },
     {
-      "id": "linkedin-4503617707",
-      "title": "Wordpress Plug In Tester",
-      "company": "ROAS TOOL KIT",
-      "location": "Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/wordpress-plug-in-tester-at-roas-tool-kit-4503617707",
-      "posted_at": "2026-12-20",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Freelance & Niche Tech",
-      "regex_experience_text": "Seniority level Entry level",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Company Description ROAS Tool Kit is a unified platform that helps WordPress and WooCommerce businesses manage product feeds, conversion tracking, and catalog synchronization across multiple marketing channels. By replacing multiple plugins with one solution, it simplifies connections to Google Merchant Center, Meta Catalog, TikTok Catalog, and other advertising networks. The platform enables auto"
-    },
-    {
-      "id": "linkedin-4504576765",
-      "title": "Project Associate (IT)- Short term (NPSA 7)",
-      "company": "UNDP Careers",
-      "location": "Dhaka, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/project-associate-it-short-term-npsa-7-at-undp-careers-4504576765",
-      "posted_at": "2026-12-22",
-      "regex_job_type": "Fresher job",
-      "regex_category": "ITES, Support & Customer Success",
-      "regex_experience_text": "Entry level indicated",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Job Description Tiered Approach In Line With The Commitment To Safeguard Capacity And Support Personnel Already In The Organization, a Majority Of UNDP UNCDF/UNV Vacancies Are Advertised Using a Tiered Application Process Whereby Tier 0: UNDP/UNCDF/UNV IP staff holding permanent (PA) and fixed-term (FTA) appointments, whose posts will be abolished, or contracts will be terminated or not renewed du"
-    },
-    {
       "id": "linkedin-4499126628",
       "title": "Pre-Sales Solutions Engineer",
       "company": "Miter",
@@ -679,6 +660,44 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "Position: Data Science Trainee Salary: BDT 15,000/month Department: Data Science Duration: 6 Months (with a high chance of full-time employment based on performance evaluation) Weekly Holiday: 2 days (Friday & Saturday) Location: Head Office (Gulshan 2) About ifarmer ifarmer is an award-winning agri-fintech company delivering innovative financial services for smallholder farmers. By combining agri"
+    },
+    {
+      "id": "linkedin-4503617707",
+      "title": "Wordpress Plug In Tester",
+      "company": "ROAS TOOL KIT",
+      "location": "Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/wordpress-plug-in-tester-at-roas-tool-kit-4503617707",
+      "posted_at": "2026-12-20",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Freelance & Niche Tech",
+      "regex_experience_text": "Seniority level Entry level",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "Company Description ROAS Tool Kit is a unified platform that helps WordPress and WooCommerce businesses manage product feeds, conversion tracking, and catalog synchronization across multiple marketing channels. By replacing multiple plugins with one solution, it simplifies connections to Google Merchant Center, Meta Catalog, TikTok Catalog, and other advertising networks. The platform enables auto"
+    },
+    {
+      "id": "linkedin-4504576765",
+      "title": "Project Associate (IT)- Short term (NPSA 7)",
+      "company": "UNDP Careers",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/project-associate-it-short-term-npsa-7-at-undp-careers-4504576765",
+      "posted_at": "2026-12-22",
+      "regex_job_type": "Fresher job",
+      "regex_category": "ITES, Support & Customer Success",
+      "regex_experience_text": "Entry level indicated",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "Job Description Tiered Approach In Line With The Commitment To Safeguard Capacity And Support Personnel Already In The Organization, a Majority Of UNDP UNCDF/UNV Vacancies Are Advertised Using a Tiered Application Process Whereby Tier 0: UNDP/UNCDF/UNV IP staff holding permanent (PA) and fixed-term (FTA) appointments, whose posts will be abolished, or contracts will be terminated or not renewed du"
     },
     {
       "id": "linkedin-4503318884",
@@ -774,25 +793,6 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "🚀 Start Your Career Journey with UrBizSol! Are you a fresh graduate or an undergraduate student looking to turn your academic knowledge into practical corporate expertise? UrBizSol is inviting applications for five specialist entry-level positions across two exciting career tracks: 🇧🇩 Track 1: Bangladesh 360° Corporate Operations Secretarial and Legal Associate Finance Analyst IT & App Support Ana"
-    },
-    {
-      "id": "linkedin-4500345807",
-      "title": "Frontend UI Engineer | $80-$100/hr Remote",
-      "company": "Remotefolio",
-      "location": "Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/frontend-ui-engineer-%2480-%24100-hr-remote-at-remotefolio-4500345807",
-      "posted_at": "2026-12-14",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Software Development & Engineering",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Position: Frontend UI Engineer Type: Contract Compensation: $80-$100/hour Location: Remote Commitment: Project-based, about 8 hours per task No prior AI experience required. Role Responsibilities Turn screenshots, mockups and screen recordings into multi-step coding tasks. Set objective pass criteria and build a working reference solution. Review other contributors' tasks and flag any that cannot "
     }
   ]
 }
