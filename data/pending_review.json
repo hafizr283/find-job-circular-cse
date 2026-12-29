@@ -1,8 +1,8 @@
 {
-  "built_at": "2026-12-29T08:25:17+00:00",
+  "built_at": "2026-12-29T19:16:47+00:00",
   "review_version": 1,
-  "dataset_generated_at": "2026-12-29T08:25:17+00:00",
-  "total_jobs": 148,
+  "dataset_generated_at": "2026-12-29T19:16:47+00:00",
+  "total_jobs": 145,
   "needing_review": 114,
   "in_this_batch": 40,
   "remaining_after_batch": 74,
@@ -74,6 +74,26 @@
       "review_reasons": [
         "posting status not confirmed open",
         "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
+      "id": "linkedin-4498959666",
+      "title": "VAPT Test Engineer",
+      "company": "Synesis IT PLC.",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/vapt-test-engineer-at-synesis-it-plc-4498959666",
+      "posted_at": "2026-12-06",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Other CSE",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "category unresolved",
         "description missing, classification rests on the title alone"
       ],
       "description_excerpt": ""
@@ -239,12 +259,12 @@
       "description_excerpt": ""
     },
     {
-      "id": "linkedin-4490293766",
-      "title": "Full-Stack Software Engineer (UI and Backend)",
-      "company": "Sheba Technologies Limited",
+      "id": "linkedin-4491120172",
+      "title": "Software Engineer",
+      "company": "TransMedia Inc.",
       "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/full-stack-software-engineer-ui-and-backend-at-sheba-technologies-limited-4490293766",
-      "posted_at": "2026-11-16",
+      "url": "https://bd.linkedin.com/jobs/view/software-engineer-at-transmedia-inc-4491120172",
+      "posted_at": "2026-11-17",
       "regex_job_type": "Fresher job",
       "regex_category": "Software Development & Engineering",
       "regex_experience_text": "",
@@ -259,14 +279,14 @@
       "description_excerpt": ""
     },
     {
-      "id": "linkedin-4488918065",
-      "title": "Security Engineer Partner | AppSec",
-      "company": "Jusbrasil",
-      "location": "Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/security-engineer-partner-appsec-at-jusbrasil-4488918065",
-      "posted_at": "2026-11-13",
+      "id": "linkedin-4490293766",
+      "title": "Full-Stack Software Engineer (UI and Backend)",
+      "company": "Sheba Technologies Limited",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/full-stack-software-engineer-ui-and-backend-at-sheba-technologies-limited-4490293766",
+      "posted_at": "2026-11-16",
       "regex_job_type": "Fresher job",
-      "regex_category": "Cybersecurity & Risk",
+      "regex_category": "Software Development & Engineering",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -374,6 +394,25 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "IMPORTANT: after you apply, please check your email. We send you a link to complete your application — it is not considered until that last step is done. If you do not see it, check your spam folder. This is a fully remote position , open to candidates based in 55 countries, including Bangladesh, United States, United Kingdom, Canada, Germany, India, France, Netherlands. Pay: $220,000–$300,000/yr "
+    },
+    {
+      "id": "linkedin-4507028854",
+      "title": "Technical Intern",
+      "company": "QIMA",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/technical-intern-at-qima-4507028854",
+      "posted_at": "2026-12-29",
+      "regex_job_type": "Internship",
+      "regex_category": "ITES, Support & Customer Success",
+      "regex_experience_text": "No prior experience required",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "Company Description At QIMA, we’re on a mission to help our clients make products consumers can trust. Working with over 30,000 global brands, retailers, manufacturers and food growers, we are on the ground wherever products are made. We help businesses secure every step of their supply chain with quality inspections, supplier audits, certifications, and lab testing, all powered by our intelligent"
     },
     {
       "id": "linkedin-4505062004",
@@ -737,25 +776,6 @@
       "description_excerpt": "Job Type: Internship Duration: 6 Months (Hybrid) About the Internship We are looking for a motivated and enthusiastic SEO Intern who wants to gain practical experience in Search Engine Optimization (SEO) and digital marketing. This internship will provide hands-on experience in improving website visibility, keyword research, content optimization, and search engine ranking strategies. Responsibilit"
     },
     {
-      "id": "linkedin-4501223994",
-      "title": "Competitive Programmer Intern",
-      "company": "DeshIT-BD",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/competitive-programmer-intern-at-deshit-bd-4501223994",
-      "posted_at": "2026-12-14",
-      "regex_job_type": "Internship",
-      "regex_category": "Software Development & Engineering",
-      "regex_experience_text": "Entry level indicated",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Salary: BDT 7,000",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Company: DeshIT-BD Location: Dhaka, Bangladesh Workplace Type: On-site Job Type: Internship Monthly Salary: BDT 7,000–10,000 Job Overview DeshIT-BD is looking for a passionate Competitive Programmer Intern with strong analytical thinking, problem-solving skills, and an interest in software development. Key Responsibilities Solve complex programming and algorithmic problems. Develop efficient, opti"
-    },
-    {
       "id": "linkedin-4502432497",
       "title": "Wordpress Developer",
       "company": "Shilpiq",
@@ -773,25 +793,6 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "Company Description Shilpiq is a growing technology-driven company focused on delivering modern web solutions for a diverse range of clients. The team emphasizes high-quality design, robust development, and user-friendly digital experiences. Shilpiq values collaboration, continuous learning, and practical problem-solving to meet client needs effectively. Joining Shilpiq offers opportunities to wor"
-    },
-    {
-      "id": "linkedin-4477348901",
-      "title": "Embedded Systems & SBC Engineer",
-      "company": "Worksprout",
-      "location": "Rajshahi, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/embedded-systems-sbc-engineer-at-worksprout-4477348901",
-      "posted_at": "2026-10-16",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Software Development & Engineering",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Salary negotiable",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Back to all opportunities JOB OPPORTUNITY: Hardware & IoT Embedded Systems & SBC Engineer Rajshahi, Bangladesh (Onsite) Full-time 08:00 – 17:00 (BST) Onsite 2 Openings Apply for This Role About WorkSprout WorkSprout is a deep-tech engineering and design partner across twelve practice areas — TinyML & Edge AI, Custom AI Development, AI Automation & Agents, Data Engineering & Collection, IoT Solutio"
     }
   ]
 }
