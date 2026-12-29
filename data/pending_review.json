@@ -1,11 +1,11 @@
 {
-  "built_at": "2026-12-28T21:35:37+00:00",
+  "built_at": "2026-12-29T08:25:17+00:00",
   "review_version": 1,
-  "dataset_generated_at": "2026-12-28T21:35:37+00:00",
-  "total_jobs": 145,
-  "needing_review": 111,
+  "dataset_generated_at": "2026-12-29T08:25:17+00:00",
+  "total_jobs": 148,
+  "needing_review": 114,
   "in_this_batch": 40,
-  "remaining_after_batch": 71,
+  "remaining_after_batch": 74,
   "valid_categories": [
     "Software Development & Engineering",
     "AI, Data & Machine Learning",
@@ -376,6 +376,25 @@
       "description_excerpt": "IMPORTANT: after you apply, please check your email. We send you a link to complete your application — it is not considered until that last step is done. If you do not see it, check your spam folder. This is a fully remote position , open to candidates based in 55 countries, including Bangladesh, United States, United Kingdom, Canada, Germany, India, France, Netherlands. Pay: $220,000–$300,000/yr "
     },
     {
+      "id": "linkedin-4505062004",
+      "title": "Software Engineer | $240-$280/hr Remote",
+      "company": "Remotefolio",
+      "location": "Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/software-engineer-%24240-%24280-hr-remote-at-remotefolio-4505062004",
+      "posted_at": "2026-12-29",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Software Development & Engineering",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "Position: Software Engineer Type: Contract Compensation: $240-$280/hour Location: Remote Commitment: Part-time, flexible hours No prior AI experience required. Role Responsibilities Read through AI-written engineering documents, spreadsheets and slide decks. Judge whether each deliverable is correct, clear and well made, and flag the mistakes you find. Write short, practical feedback that the team"
+    },
+    {
       "id": "linkedin-4505527567",
       "title": "Embedded Engineer",
       "company": "Modulina LTD.",
@@ -393,6 +412,25 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "Company Description Modulina LTD. develops MODULINA®, an open-architecture hardware ecosystem built from linearly interlocking cylindrical modules that communicate via an internal data bus. This modular platform enables rapid development and construction of rockets, fixed-wing drones, and unmanned aerial, land, and underwater vehicles, as well as hybrid systems. MODULINA® supports applications ran"
+    },
+    {
+      "id": "linkedin-4505848298",
+      "title": "AI Engineer",
+      "company": "Neufast",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/ai-engineer-at-neufast-4505848298",
+      "posted_at": "2026-12-29",
+      "regex_job_type": "Fresher job",
+      "regex_category": "AI, Data & Machine Learning",
+      "regex_experience_text": "Seniority level Entry level",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "Neufast is a VC-backed award-winning HR Tech startup company with the mission to make talent assessment faster and fairer with artificial intelligence. Our AI-powered recruitment and assessment platform is being adopted by educational institute, recruitment firms and corporates in South East Asia and Hong Kong. We are passionately looking for talents to join our growing team. BENEFITS: · Competiti"
     },
     {
       "id": "linkedin-4505282933",
@@ -528,6 +566,44 @@
       "description_excerpt": "Company Description Borno Code is a Dhaka-based software company that designs and builds websites, web apps, mobile apps, and business software such as ERP, POS, HR, payroll, and e-commerce solutions. The team delivers end-to-end services from development to support and maintenance after launch, working with clients in Bangladesh and internationally. Borno Code also develops its own products, incl"
     },
     {
+      "id": "linkedin-4499126628",
+      "title": "Pre-Sales Solutions Engineer",
+      "company": "Miter",
+      "location": "Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/pre-sales-solutions-engineer-at-miter-4499126628",
+      "posted_at": "2026-12-11",
+      "regex_job_type": "Fresher job",
+      "regex_category": "ITES, Support & Customer Success",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "salary",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "Listed on SalesJobs.Now, a job board for sales jobs from the team behind AITraining.jobs. A Better Built World At Miter, we’re on a mission to help construction contractors build with confidence. If we’re successful, we’ll make it easier and faster to build critical physical infrastructure - roads, bridges, utilities, data centers, housing, etc. For decades, construction and field services contrac"
+    },
+    {
+      "id": "linkedin-4500835028",
+      "title": "Data Science Trainee",
+      "company": "ifarmer",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/data-science-trainee-at-ifarmer-4500835028",
+      "posted_at": "2026-12-10",
+      "regex_job_type": "Fresher job",
+      "regex_category": "AI, Data & Machine Learning",
+      "regex_experience_text": "Seniority level Entry level",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Salary: BDT 15,000/month",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "Position: Data Science Trainee Salary: BDT 15,000/month Department: Data Science Duration: 6 Months (with a high chance of full-time employment based on performance evaluation) Weekly Holiday: 2 days (Friday & Saturday) Location: Head Office (Gulshan 2) About ifarmer ifarmer is an award-winning agri-fintech company delivering innovative financial services for smallholder farmers. By combining agri"
+    },
+    {
       "id": "linkedin-4504085295",
       "title": "Computer Vision QA Specialist – Remote (Bangladesh, US & India)",
       "company": "RemoteJobsOne",
@@ -602,44 +678,6 @@
         "description missing, classification rests on the title alone"
       ],
       "description_excerpt": ""
-    },
-    {
-      "id": "linkedin-4499126628",
-      "title": "Pre-Sales Solutions Engineer",
-      "company": "Miter",
-      "location": "Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/pre-sales-solutions-engineer-at-miter-4499126628",
-      "posted_at": "2026-12-11",
-      "regex_job_type": "Fresher job",
-      "regex_category": "ITES, Support & Customer Success",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "salary",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Listed on SalesJobs.Now, a job board for sales jobs from the team behind AITraining.jobs. A Better Built World At Miter, we’re on a mission to help construction contractors build with confidence. If we’re successful, we’ll make it easier and faster to build critical physical infrastructure - roads, bridges, utilities, data centers, housing, etc. For decades, construction and field services contrac"
-    },
-    {
-      "id": "linkedin-4500835028",
-      "title": "Data Science Trainee",
-      "company": "ifarmer",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/data-science-trainee-at-ifarmer-4500835028",
-      "posted_at": "2026-12-10",
-      "regex_job_type": "Fresher job",
-      "regex_category": "AI, Data & Machine Learning",
-      "regex_experience_text": "Seniority level Entry level",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Salary: BDT 15,000/month",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Position: Data Science Trainee Salary: BDT 15,000/month Department: Data Science Duration: 6 Months (with a high chance of full-time employment based on performance evaluation) Weekly Holiday: 2 days (Friday & Saturday) Location: Head Office (Gulshan 2) About ifarmer ifarmer is an award-winning agri-fintech company delivering innovative financial services for smallholder farmers. By combining agri"
     },
     {
       "id": "linkedin-4503617707",
@@ -735,44 +773,6 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "Company Description Shilpiq is a growing technology-driven company focused on delivering modern web solutions for a diverse range of clients. The team emphasizes high-quality design, robust development, and user-friendly digital experiences. Shilpiq values collaboration, continuous learning, and practical problem-solving to meet client needs effectively. Joining Shilpiq offers opportunities to wor"
-    },
-    {
-      "id": "linkedin-4498082926",
-      "title": "Clinical Research Intern",
-      "company": "Maa42",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/clinical-research-intern-at-maa42-4498082926",
-      "posted_at": "2026-12-21",
-      "regex_job_type": "Internship",
-      "regex_category": "AI, Data & Machine Learning",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Unpaid",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Clinical Research Intern Department: Clinical Research Unit (CRU) Employment Type: Internship (Unpaid) Working Model: Remote Duration: 6 months (January–June 2027) Vacancies: 5 Application Deadline: 22 December 2026 About Maa42 Maa42 is an emerging HealthTech startup dedicated to transforming maternal healthcare through artificial intelligence, evidence-based research and digital innovation. We ai"
-    },
-    {
-      "id": "linkedin-4502353615",
-      "title": "Secretarial and Legal Associate, Finance Analyst, IT & App Support Analyst, Marketing Executive & Trainee Accounting Executive for BPO",
-      "company": "UrBizSol",
-      "location": "Mirpur, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/secretarial-and-legal-associate-finance-analyst-it-app-support-analyst-marketing-executive-trainee-accounting-executive-for-bpo-at-urbizsol-4502353615",
-      "posted_at": "2026-12-17",
-      "regex_job_type": "Fresher job",
-      "regex_category": "ITES, Support & Customer Success",
-      "regex_experience_text": "Seniority level Entry level",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "🚀 Start Your Career Journey with UrBizSol! Are you a fresh graduate or an undergraduate student looking to turn your academic knowledge into practical corporate expertise? UrBizSol is inviting applications for five specialist entry-level positions across two exciting career tracks: 🇧🇩 Track 1: Bangladesh 360° Corporate Operations Secretarial and Legal Associate Finance Analyst IT & App Support Ana"
     },
     {
       "id": "linkedin-4477348901",
