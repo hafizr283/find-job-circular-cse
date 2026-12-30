@@ -1,11 +1,11 @@
 {
-  "built_at": "2026-12-29T19:16:47+00:00",
+  "built_at": "2026-12-30T02:16:42+00:00",
   "review_version": 1,
-  "dataset_generated_at": "2026-12-29T19:16:47+00:00",
-  "total_jobs": 145,
-  "needing_review": 114,
+  "dataset_generated_at": "2026-12-30T02:16:42+00:00",
+  "total_jobs": 146,
+  "needing_review": 115,
   "in_this_batch": 40,
-  "remaining_after_batch": 74,
+  "remaining_after_batch": 75,
   "valid_categories": [
     "Software Development & Engineering",
     "AI, Data & Machine Learning",
@@ -18,6 +18,26 @@
     "Other CSE"
   ],
   "pending": [
+    {
+      "id": "linkedin-4505848298",
+      "title": "AI Engineer",
+      "company": "Neufast",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/ai-engineer-at-neufast-4505848298",
+      "posted_at": "2026-12-29",
+      "regex_job_type": "Fresher job",
+      "regex_category": "AI, Data & Machine Learning",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
     {
       "id": "linkedin-4487861723",
       "title": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
@@ -59,6 +79,26 @@
       "description_excerpt": ""
     },
     {
+      "id": "linkedin-4506145988",
+      "title": "Software Engineer, Information Technology",
+      "company": "MetLife Bangladesh",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/software-engineer-information-technology-at-metlife-bangladesh-4506145988",
+      "posted_at": "2026-12-24",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Software Development & Engineering",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
       "id": "linkedin-4503391773",
       "title": "Artificial Intelligence Engineer",
       "company": "Bangladesh Software Solution",
@@ -74,26 +114,6 @@
       "review_reasons": [
         "posting status not confirmed open",
         "company not in the reputation registry",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
-      "id": "linkedin-4498959666",
-      "title": "VAPT Test Engineer",
-      "company": "Synesis IT PLC.",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/vapt-test-engineer-at-synesis-it-plc-4498959666",
-      "posted_at": "2026-12-06",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Other CSE",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "category unresolved",
         "description missing, classification rests on the title alone"
       ],
       "description_excerpt": ""
@@ -245,26 +265,6 @@
       "location": "Dhaka, Dhaka, Bangladesh",
       "url": "https://bd.linkedin.com/jobs/view/mobile-app-developer-android-at-next-ventures-4490256530",
       "posted_at": "2026-11-18",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Software Development & Engineering",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "company not in the reputation registry",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
-      "id": "linkedin-4491120172",
-      "title": "Software Engineer",
-      "company": "TransMedia Inc.",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/software-engineer-at-transmedia-inc-4491120172",
-      "posted_at": "2026-11-17",
       "regex_job_type": "Fresher job",
       "regex_category": "Software Development & Engineering",
       "regex_experience_text": "",
@@ -434,6 +434,25 @@
       "description_excerpt": "Position: Software Engineer Type: Contract Compensation: $240-$280/hour Location: Remote Commitment: Part-time, flexible hours No prior AI experience required. Role Responsibilities Read through AI-written engineering documents, spreadsheets and slide decks. Judge whether each deliverable is correct, clear and well made, and flag the mistakes you find. Write short, practical feedback that the team"
     },
     {
+      "id": "linkedin-4507051691",
+      "title": "SOC Analyst",
+      "company": "Synesis IT PLC.",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/soc-analyst-at-synesis-it-plc-4507051691",
+      "posted_at": "2026-12-29",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Cybersecurity & Risk",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
       "id": "linkedin-4505527567",
       "title": "Embedded Engineer",
       "company": "Modulina LTD.",
@@ -451,25 +470,6 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "Company Description Modulina LTD. develops MODULINA®, an open-architecture hardware ecosystem built from linearly interlocking cylindrical modules that communicate via an internal data bus. This modular platform enables rapid development and construction of rockets, fixed-wing drones, and unmanned aerial, land, and underwater vehicles, as well as hybrid systems. MODULINA® supports applications ran"
-    },
-    {
-      "id": "linkedin-4505848298",
-      "title": "AI Engineer",
-      "company": "Neufast",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/ai-engineer-at-neufast-4505848298",
-      "posted_at": "2026-12-29",
-      "regex_job_type": "Fresher job",
-      "regex_category": "AI, Data & Machine Learning",
-      "regex_experience_text": "Seniority level Entry level",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Neufast is a VC-backed award-winning HR Tech startup company with the mission to make talent assessment faster and fairer with artificial intelligence. Our AI-powered recruitment and assessment platform is being adopted by educational institute, recruitment firms and corporates in South East Asia and Hong Kong. We are passionately looking for talents to join our growing team. BENEFITS: · Competiti"
     },
     {
       "id": "linkedin-4505282933",
@@ -567,44 +567,6 @@
       "description_excerpt": "IMPORTANT: after you apply, please check your email. We send you a link to complete your application — it is not considered until that last step is done. If you do not see it, check your spam folder. This is a fully remote position , open to candidates based in 26 countries, including Bangladesh, Spain, Brazil, United States, Canada, Mexico, Argentina, Chile. Pay: $60–$120/hr Role Title: Competiti"
     },
     {
-      "id": "linkedin-4502369704",
-      "title": "URGENT HIRING | CSE Fresh Graduate Intern",
-      "company": "Hexa Engineering Limited",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/urgent-hiring-cse-fresh-graduate-intern-at-hexa-engineering-limited-4502369704",
-      "posted_at": "2026-12-17",
-      "regex_job_type": "Internship",
-      "regex_category": "Software Development & Engineering",
-      "regex_experience_text": "Entry level indicated",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Remuneration: BDT 12,000/month",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Hexa Engineering Limited is looking for a motivated CSE graduate with an interest in full-stack development and software engineering. Requirements B.Sc. in CSE from a UGC-approved university. Understanding of system architecture and full-stack development. Knowledge of software development, deployment, and production environments. Understanding of the software development lifecycle. Personal portf"
-    },
-    {
-      "id": "linkedin-4504974680",
-      "title": "Mobile Application Developer",
-      "company": "Borno Code",
-      "location": "Faridpur, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/mobile-application-developer-at-borno-code-4504974680",
-      "posted_at": "2026-12-24",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Software Development & Engineering",
-      "regex_experience_text": "Seniority level Entry level",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Company Description Borno Code is a Dhaka-based software company that designs and builds websites, web apps, mobile apps, and business software such as ERP, POS, HR, payroll, and e-commerce solutions. The team delivers end-to-end services from development to support and maintenance after launch, working with clients in Bangladesh and internationally. Borno Code also develops its own products, incl"
-    },
-    {
       "id": "linkedin-4499126628",
       "title": "Pre-Sales Solutions Engineer",
       "company": "Miter",
@@ -641,6 +603,44 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "Position: Data Science Trainee Salary: BDT 15,000/month Department: Data Science Duration: 6 Months (with a high chance of full-time employment based on performance evaluation) Weekly Holiday: 2 days (Friday & Saturday) Location: Head Office (Gulshan 2) About ifarmer ifarmer is an award-winning agri-fintech company delivering innovative financial services for smallholder farmers. By combining agri"
+    },
+    {
+      "id": "linkedin-4502369704",
+      "title": "URGENT HIRING | CSE Fresh Graduate Intern",
+      "company": "Hexa Engineering Limited",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/urgent-hiring-cse-fresh-graduate-intern-at-hexa-engineering-limited-4502369704",
+      "posted_at": "2026-12-17",
+      "regex_job_type": "Internship",
+      "regex_category": "Software Development & Engineering",
+      "regex_experience_text": "Entry level indicated",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Remuneration: BDT 12,000/month",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "Hexa Engineering Limited is looking for a motivated CSE graduate with an interest in full-stack development and software engineering. Requirements B.Sc. in CSE from a UGC-approved university. Understanding of system architecture and full-stack development. Knowledge of software development, deployment, and production environments. Understanding of the software development lifecycle. Personal portf"
+    },
+    {
+      "id": "linkedin-4504974680",
+      "title": "Mobile Application Developer",
+      "company": "Borno Code",
+      "location": "Faridpur, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/mobile-application-developer-at-borno-code-4504974680",
+      "posted_at": "2026-12-24",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Software Development & Engineering",
+      "regex_experience_text": "Seniority level Entry level",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "Company Description Borno Code is a Dhaka-based software company that designs and builds websites, web apps, mobile apps, and business software such as ERP, POS, HR, payroll, and e-commerce solutions. The team delivers end-to-end services from development to support and maintenance after launch, working with clients in Bangladesh and internationally. Borno Code also develops its own products, incl"
     },
     {
       "id": "linkedin-4504085295",
@@ -719,6 +719,25 @@
       "description_excerpt": ""
     },
     {
+      "id": "linkedin-4501671283",
+      "title": "Technical Writer II",
+      "company": "Optimizely",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/technical-writer-ii-at-optimizely-4501671283",
+      "posted_at": "2026-12-17",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Freelance & Niche Tech",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
       "id": "linkedin-4503617707",
       "title": "Wordpress Plug In Tester",
       "company": "ROAS TOOL KIT",
@@ -774,25 +793,6 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "Job Type: Internship Duration: 6 Months (Hybrid) About the Internship We are looking for a motivated and enthusiastic SEO Intern who wants to gain practical experience in Search Engine Optimization (SEO) and digital marketing. This internship will provide hands-on experience in improving website visibility, keyword research, content optimization, and search engine ranking strategies. Responsibilit"
-    },
-    {
-      "id": "linkedin-4502432497",
-      "title": "Wordpress Developer",
-      "company": "Shilpiq",
-      "location": "Brahmanbaria Sadar Upazila, Chattogram, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/wordpress-developer-at-shilpiq-4502432497",
-      "posted_at": "2026-12-18",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Freelance & Niche Tech",
-      "regex_experience_text": "Seniority level Entry level",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Company Description Shilpiq is a growing technology-driven company focused on delivering modern web solutions for a diverse range of clients. The team emphasizes high-quality design, robust development, and user-friendly digital experiences. Shilpiq values collaboration, continuous learning, and practical problem-solving to meet client needs effectively. Joining Shilpiq offers opportunities to wor"
     }
   ]
 }
