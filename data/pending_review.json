@@ -1,11 +1,11 @@
 {
-  "built_at": "2026-12-30T14:39:03+00:00",
+  "built_at": "2026-12-30T22:35:32+00:00",
   "review_version": 1,
-  "dataset_generated_at": "2026-12-30T14:39:03+00:00",
-  "total_jobs": 143,
-  "needing_review": 112,
+  "dataset_generated_at": "2026-12-30T22:35:32+00:00",
+  "total_jobs": 146,
+  "needing_review": 116,
   "in_this_batch": 40,
-  "remaining_after_batch": 72,
+  "remaining_after_batch": 76,
   "valid_categories": [
     "Software Development & Engineering",
     "AI, Data & Machine Learning",
@@ -18,26 +18,6 @@
     "Other CSE"
   ],
   "pending": [
-    {
-      "id": "linkedin-4506530224",
-      "title": "Prompt Engineering Intern",
-      "company": "Thinkovity Ltd",
-      "location": "Dhaka, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/prompt-engineering-intern-at-thinkovity-ltd-4506530224",
-      "posted_at": "2026-12-30",
-      "regex_job_type": "Internship",
-      "regex_category": "AI, Data & Machine Learning",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "company not in the reputation registry",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
     {
       "id": "linkedin-4487861723",
       "title": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
@@ -119,6 +99,66 @@
       "description_excerpt": ""
     },
     {
+      "id": "linkedin-4498959666",
+      "title": "VAPT Test Engineer",
+      "company": "Synesis IT PLC.",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/vapt-test-engineer-at-synesis-it-plc-4498959666",
+      "posted_at": "2026-12-06",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Other CSE",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "category unresolved",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
+      "id": "linkedin-4481537456",
+      "title": "Technical Support Engineer",
+      "company": "Imou",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/technical-support-engineer-at-imou-4481537456",
+      "posted_at": "2026-12-16",
+      "regex_job_type": "Fresher job",
+      "regex_category": "ITES, Support & Customer Success",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
+      "id": "linkedin-4501922269",
+      "title": "Analyst, IT Cyber Security",
+      "company": "Gildan",
+      "location": "Gulshan, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/analyst-it-cyber-security-at-gildan-4501922269",
+      "posted_at": "2026-12-14",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Cybersecurity & Risk",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
       "id": "linkedin-4501912834",
       "title": "Software Engineer (Node.js)",
       "company": "ERA-InfoTech Limited",
@@ -127,6 +167,26 @@
       "posted_at": "2026-12-14",
       "regex_job_type": "Fresher job",
       "regex_category": "Software Development & Engineering",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
+      "id": "linkedin-4497442256",
+      "title": "Product Designer",
+      "company": "PEN Global",
+      "location": "Chattogram, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/product-designer-at-pen-global-4497442256",
+      "posted_at": "2026-12-08",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Product, Design & UI/UX",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -239,6 +299,26 @@
       "description_excerpt": ""
     },
     {
+      "id": "linkedin-4491120172",
+      "title": "Software Engineer",
+      "company": "TransMedia Inc.",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/software-engineer-at-transmedia-inc-4491120172",
+      "posted_at": "2026-11-17",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Software Development & Engineering",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
       "id": "linkedin-4489214121",
       "title": "Database Administrator",
       "company": "Schertech • The All-in-one MES Platform",
@@ -297,6 +377,25 @@
         "description missing, classification rests on the title alone"
       ],
       "description_excerpt": ""
+    },
+    {
+      "id": "linkedin-4506530224",
+      "title": "Prompt Engineering Intern",
+      "company": "Thinkovity Ltd",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/prompt-engineering-intern-at-thinkovity-ltd-4506530224",
+      "posted_at": "2026-12-30",
+      "regex_job_type": "Internship",
+      "regex_category": "AI, Data & Machine Learning",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "allowance: 8,000",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "Thinkovity is hiring a Prompt Engineering Intern. What you will do • Write and test prompts for AI tools used in our daily work • Check AI output for accuracy and quality • Build a simple prompt library for our teams What we look for • Good written English • Regular use of ChatGPT, Claude or similar tools • Curiosity to test and improve Details • Monthly allowance: 8,000 BDT • Duty: 5 days a week,"
     },
     {
       "id": "linkedin-4505216065",
@@ -392,25 +491,6 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "Position: Software Engineer Type: Contract Compensation: $240-$280/hour Location: Remote Commitment: Part-time, flexible hours No prior AI experience required. Role Responsibilities Read through AI-written engineering documents, spreadsheets and slide decks. Judge whether each deliverable is correct, clear and well made, and flag the mistakes you find. Write short, practical feedback that the team"
-    },
-    {
-      "id": "linkedin-4507051691",
-      "title": "SOC Analyst",
-      "company": "Synesis IT PLC.",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/soc-analyst-at-synesis-it-plc-4507051691",
-      "posted_at": "2026-12-29",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Cybersecurity & Risk",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
     },
     {
       "id": "linkedin-4505527567",
@@ -544,25 +624,6 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "IMPORTANT: after you apply, please check your email. We send you a link to complete your application — it is not considered until that last step is done. If you do not see it, check your spam folder. This is a fully remote position , open to candidates based in 26 countries, including Bangladesh, Spain, Brazil, United States, Canada, Mexico, Argentina, Chile. Pay: $60–$120/hr Role Title: Competiti"
-    },
-    {
-      "id": "linkedin-4504674911",
-      "title": "SOC Analyst (L1/L2), Information Security",
-      "company": "BRAC Bank PLC",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/soc-analyst-l1-l2-information-security-at-brac-bank-plc-4504674911",
-      "posted_at": "2026-12-23",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Cybersecurity & Risk",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
     },
     {
       "id": "linkedin-4499126628",
@@ -734,63 +795,6 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "Company Description ROAS Tool Kit is a unified platform that helps WordPress and WooCommerce businesses manage product feeds, conversion tracking, and catalog synchronization across multiple marketing channels. By replacing multiple plugins with one solution, it simplifies connections to Google Merchant Center, Meta Catalog, TikTok Catalog, and other advertising networks. The platform enables auto"
-    },
-    {
-      "id": "linkedin-4504576765",
-      "title": "Project Associate (IT)- Short term (NPSA 7)",
-      "company": "UNDP Careers",
-      "location": "Dhaka, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/project-associate-it-short-term-npsa-7-at-undp-careers-4504576765",
-      "posted_at": "2026-12-22",
-      "regex_job_type": "Fresher job",
-      "regex_category": "ITES, Support & Customer Success",
-      "regex_experience_text": "Entry level indicated",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Job Description Tiered Approach In Line With The Commitment To Safeguard Capacity And Support Personnel Already In The Organization, a Majority Of UNDP UNCDF/UNV Vacancies Are Advertised Using a Tiered Application Process Whereby Tier 0: UNDP/UNCDF/UNV IP staff holding permanent (PA) and fixed-term (FTA) appointments, whose posts will be abolished, or contracts will be terminated or not renewed du"
-    },
-    {
-      "id": "linkedin-4503318884",
-      "title": "SEO Intern",
-      "company": "sbm",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/seo-intern-at-sbm-4503318884",
-      "posted_at": "2026-12-19",
-      "regex_job_type": "Internship",
-      "regex_category": "Freelance & Niche Tech",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Job Type: Internship Duration: 6 Months (Hybrid) About the Internship We are looking for a motivated and enthusiastic SEO Intern who wants to gain practical experience in Search Engine Optimization (SEO) and digital marketing. This internship will provide hands-on experience in improving website visibility, keyword research, content optimization, and search engine ranking strategies. Responsibilit"
-    },
-    {
-      "id": "linkedin-4477348901",
-      "title": "Embedded Systems & SBC Engineer",
-      "company": "Worksprout",
-      "location": "Rajshahi, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/embedded-systems-sbc-engineer-at-worksprout-4477348901",
-      "posted_at": "2026-10-16",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Software Development & Engineering",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Salary negotiable",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Back to all opportunities JOB OPPORTUNITY: Hardware & IoT Embedded Systems & SBC Engineer Rajshahi, Bangladesh (Onsite) Full-time 08:00 – 17:00 (BST) Onsite 2 Openings Apply for This Role About WorkSprout WorkSprout is a deep-tech engineering and design partner across twelve practice areas — TinyML & Edge AI, Custom AI Development, AI Automation & Agents, Data Engineering & Collection, IoT Solutio"
     }
   ]
 }
