@@ -1,11 +1,11 @@
 {
-  "built_at": "2026-12-30T02:16:42+00:00",
+  "built_at": "2026-12-30T14:39:03+00:00",
   "review_version": 1,
-  "dataset_generated_at": "2026-12-30T02:16:42+00:00",
-  "total_jobs": 146,
-  "needing_review": 115,
+  "dataset_generated_at": "2026-12-30T14:39:03+00:00",
+  "total_jobs": 143,
+  "needing_review": 112,
   "in_this_batch": 40,
-  "remaining_after_batch": 75,
+  "remaining_after_batch": 72,
   "valid_categories": [
     "Software Development & Engineering",
     "AI, Data & Machine Learning",
@@ -19,13 +19,13 @@
   ],
   "pending": [
     {
-      "id": "linkedin-4505848298",
-      "title": "AI Engineer",
-      "company": "Neufast",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/ai-engineer-at-neufast-4505848298",
-      "posted_at": "2026-12-29",
-      "regex_job_type": "Fresher job",
+      "id": "linkedin-4506530224",
+      "title": "Prompt Engineering Intern",
+      "company": "Thinkovity Ltd",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/prompt-engineering-intern-at-thinkovity-ltd-4506530224",
+      "posted_at": "2026-12-30",
+      "regex_job_type": "Internship",
       "regex_category": "AI, Data & Machine Learning",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
@@ -139,46 +139,6 @@
       "description_excerpt": ""
     },
     {
-      "id": "linkedin-4501922269",
-      "title": "Analyst, IT Cyber Security",
-      "company": "Gildan",
-      "location": "Gulshan, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/analyst-it-cyber-security-at-gildan-4501922269",
-      "posted_at": "2026-12-14",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Cybersecurity & Risk",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "company not in the reputation registry",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
-      "id": "linkedin-4500557555",
-      "title": "Software Engineer (Data Engineering Focus)",
-      "company": "ZeuZ",
-      "location": "Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/software-engineer-data-engineering-focus-at-zeuz-4500557555",
-      "posted_at": "2026-12-12",
-      "regex_job_type": "Fresher job",
-      "regex_category": "AI, Data & Machine Learning",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "company not in the reputation registry",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
       "id": "linkedin-4496802628",
       "title": "Security Engineer",
       "company": "Wynd Labs",
@@ -279,26 +239,6 @@
       "description_excerpt": ""
     },
     {
-      "id": "linkedin-4490293766",
-      "title": "Full-Stack Software Engineer (UI and Backend)",
-      "company": "Sheba Technologies Limited",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/full-stack-software-engineer-ui-and-backend-at-sheba-technologies-limited-4490293766",
-      "posted_at": "2026-11-16",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Software Development & Engineering",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "company not in the reputation registry",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
       "id": "linkedin-4489214121",
       "title": "Database Administrator",
       "company": "Schertech • The All-in-one MES Platform",
@@ -327,6 +267,26 @@
       "posted_at": "2026-10-16",
       "regex_job_type": "Fresher job",
       "regex_category": "Product, Design & UI/UX",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
+      "id": "linkedin-4462914288",
+      "title": "GPU Programmer - Remote",
+      "company": "YO IT Consulting",
+      "location": "Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/gpu-programmer-remote-at-yo-it-consulting-4462914288",
+      "posted_at": "2026-09-07",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Software Development & Engineering",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -472,6 +432,25 @@
       "description_excerpt": "Company Description Modulina LTD. develops MODULINA®, an open-architecture hardware ecosystem built from linearly interlocking cylindrical modules that communicate via an internal data bus. This modular platform enables rapid development and construction of rockets, fixed-wing drones, and unmanned aerial, land, and underwater vehicles, as well as hybrid systems. MODULINA® supports applications ran"
     },
     {
+      "id": "linkedin-4505848298",
+      "title": "AI Engineer",
+      "company": "Neufast",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/ai-engineer-at-neufast-4505848298",
+      "posted_at": "2026-12-29",
+      "regex_job_type": "Fresher job",
+      "regex_category": "AI, Data & Machine Learning",
+      "regex_experience_text": "Seniority level Entry level",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "Neufast is a VC-backed award-winning HR Tech startup company with the mission to make talent assessment faster and fairer with artificial intelligence. Our AI-powered recruitment and assessment platform is being adopted by educational institute, recruitment firms and corporates in South East Asia and Hong Kong. We are passionately looking for talents to join our growing team. BENEFITS: · Competiti"
+    },
+    {
       "id": "linkedin-4505282933",
       "title": "Artificial Intelligence Intern",
       "company": "ELITE.Org",
@@ -565,6 +544,25 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "IMPORTANT: after you apply, please check your email. We send you a link to complete your application — it is not considered until that last step is done. If you do not see it, check your spam folder. This is a fully remote position , open to candidates based in 26 countries, including Bangladesh, Spain, Brazil, United States, Canada, Mexico, Argentina, Chile. Pay: $60–$120/hr Role Title: Competiti"
+    },
+    {
+      "id": "linkedin-4504674911",
+      "title": "SOC Analyst (L1/L2), Information Security",
+      "company": "BRAC Bank PLC",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/soc-analyst-l1-l2-information-security-at-brac-bank-plc-4504674911",
+      "posted_at": "2026-12-23",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Cybersecurity & Risk",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
     },
     {
       "id": "linkedin-4499126628",
@@ -719,25 +717,6 @@
       "description_excerpt": ""
     },
     {
-      "id": "linkedin-4501671283",
-      "title": "Technical Writer II",
-      "company": "Optimizely",
-      "location": "Dhaka, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/technical-writer-ii-at-optimizely-4501671283",
-      "posted_at": "2026-12-17",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Freelance & Niche Tech",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
       "id": "linkedin-4503617707",
       "title": "Wordpress Plug In Tester",
       "company": "ROAS TOOL KIT",
@@ -793,6 +772,25 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "Job Type: Internship Duration: 6 Months (Hybrid) About the Internship We are looking for a motivated and enthusiastic SEO Intern who wants to gain practical experience in Search Engine Optimization (SEO) and digital marketing. This internship will provide hands-on experience in improving website visibility, keyword research, content optimization, and search engine ranking strategies. Responsibilit"
+    },
+    {
+      "id": "linkedin-4477348901",
+      "title": "Embedded Systems & SBC Engineer",
+      "company": "Worksprout",
+      "location": "Rajshahi, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/embedded-systems-sbc-engineer-at-worksprout-4477348901",
+      "posted_at": "2026-10-16",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Software Development & Engineering",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Salary negotiable",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "Back to all opportunities JOB OPPORTUNITY: Hardware & IoT Embedded Systems & SBC Engineer Rajshahi, Bangladesh (Onsite) Full-time 08:00 – 17:00 (BST) Onsite 2 Openings Apply for This Role About WorkSprout WorkSprout is a deep-tech engineering and design partner across twelve practice areas — TinyML & Edge AI, Custom AI Development, AI Automation & Agents, Data Engineering & Collection, IoT Solutio"
     }
   ]
 }
