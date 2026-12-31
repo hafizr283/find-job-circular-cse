@@ -1,11 +1,11 @@
 {
-  "built_at": "2026-12-31T08:32:32+00:00",
+  "built_at": "2026-12-31T19:15:13+00:00",
   "review_version": 1,
-  "dataset_generated_at": "2026-12-31T08:32:32+00:00",
-  "total_jobs": 150,
-  "needing_review": 124,
+  "dataset_generated_at": "2026-12-31T19:15:12+00:00",
+  "total_jobs": 149,
+  "needing_review": 120,
   "in_this_batch": 40,
-  "remaining_after_batch": 84,
+  "remaining_after_batch": 80,
   "valid_categories": [
     "Software Development & Engineering",
     "AI, Data & Machine Learning",
@@ -18,27 +18,6 @@
     "Other CSE"
   ],
   "pending": [
-    {
-      "id": "linkedin-4487861723",
-      "title": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
-      "company": "Canonical",
-      "location": "Dhaka, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-at-canonical-4487861723",
-      "posted_at": "2026-12-23",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Software Development & Engineering",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "company not in the reputation registry",
-        "title bundles several unrelated roles",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
     {
       "id": "linkedin-4506708018",
       "title": "IoT & Embedded System Engineer",
@@ -60,12 +39,32 @@
       "description_excerpt": ""
     },
     {
-      "id": "linkedin-4506547351",
-      "title": "Layer 1 Blockchain Developer",
-      "company": "AsifDevX",
-      "location": "Rajshahi, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/layer-1-blockchain-developer-at-asifdevx-4506547351",
-      "posted_at": "2026-12-30",
+      "id": "linkedin-4487861723",
+      "title": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
+      "company": "Canonical",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-at-canonical-4487861723",
+      "posted_at": "2026-12-23",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Software Development & Engineering",
+      "regex_experience_text": "Entry level indicated",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry",
+        "title bundles several unrelated roles"
+      ],
+      "description_excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The "
+    },
+    {
+      "id": "linkedin-4506145988",
+      "title": "Software Engineer, Information Technology",
+      "company": "MetLife Bangladesh",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/software-engineer-information-technology-at-metlife-bangladesh-4506145988",
+      "posted_at": "2026-12-24",
       "regex_job_type": "Fresher job",
       "regex_category": "Software Development & Engineering",
       "regex_experience_text": "",
@@ -88,26 +87,6 @@
       "posted_at": "2026-12-24",
       "regex_job_type": "Fresher job",
       "regex_category": "Cloud, Infrastructure & DevOps",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "company not in the reputation registry",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
-      "id": "linkedin-4506145988",
-      "title": "Software Engineer, Information Technology",
-      "company": "MetLife Bangladesh",
-      "location": "Dhaka, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/software-engineer-information-technology-at-metlife-bangladesh-4506145988",
-      "posted_at": "2026-12-24",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Software Development & Engineering",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -160,14 +139,14 @@
       "description_excerpt": ""
     },
     {
-      "id": "linkedin-4501922269",
-      "title": "Analyst, IT Cyber Security",
-      "company": "Gildan",
-      "location": "Gulshan, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/analyst-it-cyber-security-at-gildan-4501922269",
-      "posted_at": "2026-12-14",
+      "id": "linkedin-4481537456",
+      "title": "Technical Support Engineer",
+      "company": "Imou",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/technical-support-engineer-at-imou-4481537456",
+      "posted_at": "2026-12-16",
       "regex_job_type": "Fresher job",
-      "regex_category": "Cybersecurity & Risk",
+      "regex_category": "ITES, Support & Customer Success",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -188,6 +167,26 @@
       "posted_at": "2026-12-14",
       "regex_job_type": "Fresher job",
       "regex_category": "Software Development & Engineering",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
+      "id": "linkedin-4501922269",
+      "title": "Analyst, IT Cyber Security",
+      "company": "Gildan",
+      "location": "Gulshan, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/analyst-it-cyber-security-at-gildan-4501922269",
+      "posted_at": "2026-12-14",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Cybersecurity & Risk",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -320,14 +319,14 @@
       "description_excerpt": ""
     },
     {
-      "id": "linkedin-4491120172",
-      "title": "Software Engineer",
-      "company": "TransMedia Inc.",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/software-engineer-at-transmedia-inc-4491120172",
-      "posted_at": "2026-11-17",
+      "id": "linkedin-4489214121",
+      "title": "Database Administrator",
+      "company": "Schertech • The All-in-one MES Platform",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/database-administrator-at-schertech-%E2%80%A2-the-all-in-one-mes-platform-4489214121",
+      "posted_at": "2026-11-11",
       "regex_job_type": "Fresher job",
-      "regex_category": "Software Development & Engineering",
+      "regex_category": "Cloud, Infrastructure & DevOps",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -340,14 +339,14 @@
       "description_excerpt": ""
     },
     {
-      "id": "linkedin-4489214121",
-      "title": "Database Administrator",
-      "company": "Schertech • The All-in-one MES Platform",
-      "location": "Dhaka, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/database-administrator-at-schertech-%E2%80%A2-the-all-in-one-mes-platform-4489214121",
-      "posted_at": "2026-11-11",
+      "id": "linkedin-4477348901",
+      "title": "Embedded Systems & SBC Engineer",
+      "company": "Worksprout",
+      "location": "Rajshahi, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/embedded-systems-sbc-engineer-at-worksprout-4477348901",
+      "posted_at": "2026-10-16",
       "regex_job_type": "Fresher job",
-      "regex_category": "Cloud, Infrastructure & DevOps",
+      "regex_category": "Software Development & Engineering",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -516,15 +515,15 @@
       "description_excerpt": "IMPORTANT: after you apply, please check your email. We send you a link to complete your application — it is not considered until that last step is done. If you do not see it, check your spam folder. This is a fully remote position , open to candidates based in 55 countries, including Bangladesh, United States, United Kingdom, Canada, Germany, India, France, Netherlands. Pay: $220,000–$300,000/yr "
     },
     {
-      "id": "linkedin-4505062004",
-      "title": "Software Engineer | $240-$280/hr Remote",
-      "company": "Remotefolio",
-      "location": "Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/software-engineer-%24240-%24280-hr-remote-at-remotefolio-4505062004",
-      "posted_at": "2026-12-29",
+      "id": "linkedin-4506547351",
+      "title": "Layer 1 Blockchain Developer",
+      "company": "AsifDevX",
+      "location": "Rajshahi, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/layer-1-blockchain-developer-at-asifdevx-4506547351",
+      "posted_at": "2026-12-30",
       "regex_job_type": "Fresher job",
       "regex_category": "Software Development & Engineering",
-      "regex_experience_text": "",
+      "regex_experience_text": "Seniority level Entry level",
       "regex_experience_years_min": null,
       "regex_posting_status": "open",
       "pay_text": "Pay not stated",
@@ -532,7 +531,7 @@
         "no experience floor parsed from the description",
         "company not in the reputation registry"
       ],
-      "description_excerpt": "Position: Software Engineer Type: Contract Compensation: $240-$280/hour Location: Remote Commitment: Part-time, flexible hours No prior AI experience required. Role Responsibilities Read through AI-written engineering documents, spreadsheets and slide decks. Judge whether each deliverable is correct, clear and well made, and flag the mistakes you find. Write short, practical feedback that the team"
+      "description_excerpt": "Location: Rajshahi District, Bangladesh Work Mode: On-site Only Employment Type: Full-time About the Role We are looking for a passionate and technically strong Blockchain Protocol Engineer to join our team and contribute to the research, design, development, and optimization of next-generation Layer 1 blockchain infrastructure. The ideal candidate should have a strong understanding of blockchain "
     },
     {
       "id": "linkedin-4507028854",
@@ -554,23 +553,23 @@
       "description_excerpt": "Company Description At QIMA, we’re on a mission to help our clients make products consumers can trust. Working with over 30,000 global brands, retailers, manufacturers and food growers, we are on the ground wherever products are made. We help businesses secure every step of their supply chain with quality inspections, supplier audits, certifications, and lab testing, all powered by our intelligent"
     },
     {
-      "id": "linkedin-4507051691",
-      "title": "SOC Analyst",
-      "company": "Synesis IT PLC.",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/soc-analyst-at-synesis-it-plc-4507051691",
+      "id": "linkedin-4505062004",
+      "title": "Software Engineer | $240-$280/hr Remote",
+      "company": "Remotefolio",
+      "location": "Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/software-engineer-%24240-%24280-hr-remote-at-remotefolio-4505062004",
       "posted_at": "2026-12-29",
       "regex_job_type": "Fresher job",
-      "regex_category": "Cybersecurity & Risk",
+      "regex_category": "Software Development & Engineering",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
+      "regex_posting_status": "open",
       "pay_text": "Pay not stated",
       "review_reasons": [
-        "posting status not confirmed open",
-        "description missing, classification rests on the title alone"
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
       ],
-      "description_excerpt": ""
+      "description_excerpt": "Position: Software Engineer Type: Contract Compensation: $240-$280/hour Location: Remote Commitment: Part-time, flexible hours No prior AI experience required. Role Responsibilities Read through AI-written engineering documents, spreadsheets and slide decks. Judge whether each deliverable is correct, clear and well made, and flag the mistakes you find. Write short, practical feedback that the team"
     },
     {
       "id": "linkedin-4505527567",
@@ -744,25 +743,6 @@
       "description_excerpt": "IMPORTANT: after you apply, please check your email. We send you a link to complete your application — it is not considered until that last step is done. If you do not see it, check your spam folder. This is a fully remote position , open to candidates based in 26 countries, including Bangladesh, Spain, Brazil, United States, Canada, Mexico, Argentina, Chile. Pay: $60–$120/hr Role Title: Competiti"
     },
     {
-      "id": "linkedin-4504674911",
-      "title": "SOC Analyst (L1/L2), Information Security",
-      "company": "BRAC Bank PLC",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/soc-analyst-l1-l2-information-security-at-brac-bank-plc-4504674911",
-      "posted_at": "2026-12-23",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Cybersecurity & Risk",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
       "id": "linkedin-4502369704",
       "title": "URGENT HIRING | CSE Fresh Graduate Intern",
       "company": "Hexa Engineering Limited",
@@ -799,6 +779,25 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "Company Description Borno Code is a Dhaka-based software company that designs and builds websites, web apps, mobile apps, and business software such as ERP, POS, HR, payroll, and e-commerce solutions. The team delivers end-to-end services from development to support and maintenance after launch, working with clients in Bangladesh and internationally. Borno Code also develops its own products, incl"
+    },
+    {
+      "id": "linkedin-4504085295",
+      "title": "Computer Vision QA Specialist – Remote (Bangladesh, US & India)",
+      "company": "RemoteJobsOne",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/computer-vision-qa-specialist-%E2%80%93-remote-bangladesh-us-india-at-remotejobsone-4504085295",
+      "posted_at": "2026-12-21",
+      "regex_job_type": "Fresher job",
+      "regex_category": "AI, Data & Machine Learning",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "IMPORTANT: after you apply, please check your email. We send you a link to complete your application — it is not considered until that last step is done. If you do not see it, check your spam folder. This is a fully remote position , open to candidates based in Bangladesh, United States and India. Pay: $3/hr In this hourly, remote contractor role, you will work as a Computer Vision QA Specialist t"
     }
   ]
 }
