@@ -1,11 +1,11 @@
 {
-  "built_at": "2027-01-01T02:36:23+00:00",
+  "built_at": "2027-01-01T15:32:11+00:00",
   "review_version": 1,
-  "dataset_generated_at": "2027-01-01T02:36:23+00:00",
-  "total_jobs": 147,
-  "needing_review": 121,
+  "dataset_generated_at": "2027-01-01T15:32:10+00:00",
+  "total_jobs": 140,
+  "needing_review": 114,
   "in_this_batch": 40,
-  "remaining_after_batch": 81,
+  "remaining_after_batch": 74,
   "valid_categories": [
     "Software Development & Engineering",
     "AI, Data & Machine Learning",
@@ -68,6 +68,26 @@
       "posted_at": "2026-12-31",
       "regex_job_type": "Fresher job",
       "regex_category": "ITES, Support & Customer Success",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
+      "id": "linkedin-4506547351",
+      "title": "Layer 1 Blockchain Developer",
+      "company": "AsifDevX",
+      "location": "Rajshahi, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/layer-1-blockchain-developer-at-asifdevx-4506547351",
+      "posted_at": "2026-12-30",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Software Development & Engineering",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -180,14 +200,14 @@
       "description_excerpt": ""
     },
     {
-      "id": "linkedin-4481537456",
-      "title": "Technical Support Engineer",
-      "company": "Imou",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/technical-support-engineer-at-imou-4481537456",
-      "posted_at": "2026-12-16",
+      "id": "linkedin-4502707398",
+      "title": "Data Engineer",
+      "company": "WPP Production",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/data-engineer-at-wpp-production-4502707398",
+      "posted_at": "2026-12-15",
       "regex_job_type": "Fresher job",
-      "regex_category": "ITES, Support & Customer Success",
+      "regex_category": "AI, Data & Machine Learning",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -240,66 +260,6 @@
       "description_excerpt": ""
     },
     {
-      "id": "linkedin-4497442256",
-      "title": "Product Designer",
-      "company": "PEN Global",
-      "location": "Chattogram, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/product-designer-at-pen-global-4497442256",
-      "posted_at": "2026-12-08",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Product, Design & UI/UX",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "company not in the reputation registry",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
-      "id": "linkedin-4495702179",
-      "title": "Cloud Engineer",
-      "company": "PEN Global",
-      "location": "Chattogram, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/cloud-engineer-at-pen-global-4495702179",
-      "posted_at": "2026-12-03",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Cloud, Infrastructure & DevOps",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "company not in the reputation registry",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
-      "id": "linkedin-4496076431",
-      "title": "Applied AI Engineer (Computer Vision and LLM)",
-      "company": "Betopia Limited",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/applied-ai-engineer-computer-vision-and-llm-at-betopia-limited-4496076431",
-      "posted_at": "2026-11-29",
-      "regex_job_type": "Fresher job",
-      "regex_category": "AI, Data & Machine Learning",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "company not in the reputation registry",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
       "id": "linkedin-4494162283",
       "title": "UI/UX Designer",
       "company": "WPP Production",
@@ -320,46 +280,6 @@
       "description_excerpt": ""
     },
     {
-      "id": "linkedin-4490256530",
-      "title": "Mobile App Developer - Android",
-      "company": "NEXT Ventures",
-      "location": "Dhaka, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/mobile-app-developer-android-at-next-ventures-4490256530",
-      "posted_at": "2026-11-18",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Software Development & Engineering",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "company not in the reputation registry",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
-      "id": "linkedin-4491120172",
-      "title": "Software Engineer",
-      "company": "TransMedia Inc.",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/software-engineer-at-transmedia-inc-4491120172",
-      "posted_at": "2026-11-17",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Software Development & Engineering",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "company not in the reputation registry",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
       "id": "linkedin-4489214121",
       "title": "Database Administrator",
       "company": "Schertech • The All-in-one MES Platform",
@@ -368,26 +288,6 @@
       "posted_at": "2026-11-11",
       "regex_job_type": "Fresher job",
       "regex_category": "Cloud, Infrastructure & DevOps",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "company not in the reputation registry",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
-      "id": "linkedin-4489456466",
-      "title": "WordPress & Elementor Developer Intern (Full Time)",
-      "company": "Razib Marketing",
-      "location": "Savar Cantonment, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/wordpress-elementor-developer-intern-full-time-at-razib-marketing-4489456466",
-      "posted_at": "2026-10-16",
-      "regex_job_type": "Internship",
-      "regex_category": "Freelance & Niche Tech",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -574,25 +474,6 @@
         "company not in the reputation registry"
       ],
       "description_excerpt": "IMPORTANT: after you apply, please check your email. We send you a link to complete your application — it is not considered until that last step is done. If you do not see it, check your spam folder. This is a fully remote position , open to candidates based in 55 countries, including Bangladesh, United States, United Kingdom, Canada, Germany, India, France, Netherlands. Pay: $220,000–$300,000/yr "
-    },
-    {
-      "id": "linkedin-4506547351",
-      "title": "Layer 1 Blockchain Developer",
-      "company": "AsifDevX",
-      "location": "Rajshahi, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/layer-1-blockchain-developer-at-asifdevx-4506547351",
-      "posted_at": "2026-12-30",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Software Development & Engineering",
-      "regex_experience_text": "Seniority level Entry level",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Location: Rajshahi District, Bangladesh Work Mode: On-site Only Employment Type: Full-time About the Role We are looking for a passionate and technically strong Blockchain Protocol Engineer to join our team and contribute to the research, design, development, and optimization of next-generation Layer 1 blockchain infrastructure. The ideal candidate should have a strong understanding of blockchain "
     },
     {
       "id": "linkedin-4507028854",
@@ -785,14 +666,90 @@
       "description_excerpt": "IMPORTANT: after you apply, please check your email. We send you a link to complete your application — it is not considered until that last step is done. If you do not see it, check your spam folder. This is a fully remote position , open to candidates based in 26 countries, including Bangladesh, Spain, Brazil, United States, Canada, Mexico, Argentina, Chile. Pay: $60–$120/hr Role Title: Competiti"
     },
     {
-      "id": "linkedin-4504674911",
-      "title": "SOC Analyst (L1/L2), Information Security",
-      "company": "BRAC Bank PLC",
-      "location": "Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/soc-analyst-l1-l2-information-security-at-brac-bank-plc-4504674911",
-      "posted_at": "2026-12-23",
+      "id": "linkedin-4504974680",
+      "title": "Mobile Application Developer",
+      "company": "Borno Code",
+      "location": "Faridpur, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/mobile-application-developer-at-borno-code-4504974680",
+      "posted_at": "2026-12-24",
       "regex_job_type": "Fresher job",
-      "regex_category": "Cybersecurity & Risk",
+      "regex_category": "Software Development & Engineering",
+      "regex_experience_text": "Seniority level Entry level",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "Company Description Borno Code is a Dhaka-based software company that designs and builds websites, web apps, mobile apps, and business software such as ERP, POS, HR, payroll, and e-commerce solutions. The team delivers end-to-end services from development to support and maintenance after launch, working with clients in Bangladesh and internationally. Borno Code also develops its own products, incl"
+    },
+    {
+      "id": "linkedin-4504085295",
+      "title": "Computer Vision QA Specialist – Remote (Bangladesh, US & India)",
+      "company": "RemoteJobsOne",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/computer-vision-qa-specialist-%E2%80%93-remote-bangladesh-us-india-at-remotejobsone-4504085295",
+      "posted_at": "2026-12-21",
+      "regex_job_type": "Fresher job",
+      "regex_category": "AI, Data & Machine Learning",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "IMPORTANT: after you apply, please check your email. We send you a link to complete your application — it is not considered until that last step is done. If you do not see it, check your spam folder. This is a fully remote position , open to candidates based in Bangladesh, United States and India. Pay: $3/hr In this hourly, remote contractor role, you will work as a Computer Vision QA Specialist t"
+    },
+    {
+      "id": "linkedin-4504077501",
+      "title": "Media Programmer (Audio, Video, Graphics & 3D) – Remote (Worldwide)",
+      "company": "RemoteJobsOne",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/media-programmer-audio-video-graphics-3d-%E2%80%93-remote-worldwide-at-remotejobsone-4504077501",
+      "posted_at": "2026-12-21",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Software Development & Engineering",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "IMPORTANT: after you apply, please check your email. We send you a link to complete your application — it is not considered until that last step is done. If you do not see it, check your spam folder. This is a fully remote position , open to candidates based in 55 countries, including Bangladesh, United States, United Kingdom, Canada, Germany, India, France, Netherlands. Pay: $60–$120/hr Pay: $60–"
+    },
+    {
+      "id": "linkedin-4504044530",
+      "title": "AI Engineer Intern",
+      "company": "Aultrus",
+      "location": "Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/ai-engineer-intern-at-aultrus-4504044530",
+      "posted_at": "2026-12-21",
+      "regex_job_type": "Internship",
+      "regex_category": "AI, Data & Machine Learning",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "We're Hiring: AI Engineer Intern At Aultrus , we build AI models, intelligent systems, custom software and scalable SaaS products to solve real-world problems. Our philosophy is simple: Quality Comes First. We are looking for a motivated and curious AI Engineer Intern who wants to go beyond theoretical knowledge and gain hands-on experience in developing real-world AI solutions. This is an opportu"
+    },
+    {
+      "id": "linkedin-4501662343",
+      "title": "Strategy & Value Consultant - Data Analyst",
+      "company": "Optimizely",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/strategy-value-consultant-data-analyst-at-optimizely-4501662343",
+      "posted_at": "2026-12-17",
+      "regex_job_type": "Fresher job",
+      "regex_category": "AI, Data & Machine Learning",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -802,6 +759,44 @@
         "description missing, classification rests on the title alone"
       ],
       "description_excerpt": ""
+    },
+    {
+      "id": "linkedin-4501671283",
+      "title": "Technical Writer II",
+      "company": "Optimizely",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/technical-writer-ii-at-optimizely-4501671283",
+      "posted_at": "2026-12-17",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Freelance & Niche Tech",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
+      "id": "linkedin-4503617707",
+      "title": "Wordpress Plug In Tester",
+      "company": "ROAS TOOL KIT",
+      "location": "Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/wordpress-plug-in-tester-at-roas-tool-kit-4503617707",
+      "posted_at": "2026-12-20",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Freelance & Niche Tech",
+      "regex_experience_text": "Seniority level Entry level",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry"
+      ],
+      "description_excerpt": "Company Description ROAS Tool Kit is a unified platform that helps WordPress and WooCommerce businesses manage product feeds, conversion tracking, and catalog synchronization across multiple marketing channels. By replacing multiple plugins with one solution, it simplifies connections to Google Merchant Center, Meta Catalog, TikTok Catalog, and other advertising networks. The platform enables auto"
     }
   ]
 }
