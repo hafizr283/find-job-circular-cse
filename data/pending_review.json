@@ -1,11 +1,11 @@
 {
-  "built_at": "2027-01-01T15:32:11+00:00",
+  "built_at": "2027-01-01T22:54:46+00:00",
   "review_version": 1,
-  "dataset_generated_at": "2027-01-01T15:32:10+00:00",
+  "dataset_generated_at": "2027-01-01T22:54:46+00:00",
   "total_jobs": 140,
-  "needing_review": 114,
+  "needing_review": 117,
   "in_this_batch": 40,
-  "remaining_after_batch": 74,
+  "remaining_after_batch": 77,
   "valid_categories": [
     "Software Development & Engineering",
     "AI, Data & Machine Learning",
@@ -18,27 +18,6 @@
     "Other CSE"
   ],
   "pending": [
-    {
-      "id": "linkedin-4487861723",
-      "title": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
-      "company": "Canonical",
-      "location": "Dhaka, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-at-canonical-4487861723",
-      "posted_at": "2026-12-23",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Software Development & Engineering",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "company not in the reputation registry",
-        "title bundles several unrelated roles",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
     {
       "id": "linkedin-4506708018",
       "title": "IoT & Embedded System Engineer",
@@ -118,6 +97,26 @@
         "description missing, classification rests on the title alone"
       ],
       "description_excerpt": ""
+    },
+    {
+      "id": "linkedin-4487861723",
+      "title": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
+      "company": "Canonical",
+      "location": "Dhaka, Dhaka, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-at-canonical-4487861723",
+      "posted_at": "2026-12-23",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Software Development & Engineering",
+      "regex_experience_text": "Entry level indicated",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "open",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "no experience floor parsed from the description",
+        "company not in the reputation registry",
+        "title bundles several unrelated roles"
+      ],
+      "description_excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The "
     },
     {
       "id": "linkedin-4506145988",
@@ -200,26 +199,6 @@
       "description_excerpt": ""
     },
     {
-      "id": "linkedin-4502707398",
-      "title": "Data Engineer",
-      "company": "WPP Production",
-      "location": "Dhaka, Dhaka, Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/data-engineer-at-wpp-production-4502707398",
-      "posted_at": "2026-12-15",
-      "regex_job_type": "Fresher job",
-      "regex_category": "AI, Data & Machine Learning",
-      "regex_experience_text": "",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "unknown",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "posting status not confirmed open",
-        "company not in the reputation registry",
-        "description missing, classification rests on the title alone"
-      ],
-      "description_excerpt": ""
-    },
-    {
       "id": "linkedin-4501912834",
       "title": "Software Engineer (Node.js)",
       "company": "ERA-InfoTech Limited",
@@ -248,6 +227,46 @@
       "posted_at": "2026-12-14",
       "regex_job_type": "Fresher job",
       "regex_category": "Cybersecurity & Risk",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
+      "id": "linkedin-4497442256",
+      "title": "Product Designer",
+      "company": "PEN Global",
+      "location": "Chattogram, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/product-designer-at-pen-global-4497442256",
+      "posted_at": "2026-12-08",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Product, Design & UI/UX",
+      "regex_experience_text": "",
+      "regex_experience_years_min": null,
+      "regex_posting_status": "unknown",
+      "pay_text": "Pay not stated",
+      "review_reasons": [
+        "posting status not confirmed open",
+        "company not in the reputation registry",
+        "description missing, classification rests on the title alone"
+      ],
+      "description_excerpt": ""
+    },
+    {
+      "id": "linkedin-4495702179",
+      "title": "Cloud Engineer",
+      "company": "PEN Global",
+      "location": "Chattogram, Bangladesh",
+      "url": "https://bd.linkedin.com/jobs/view/cloud-engineer-at-pen-global-4495702179",
+      "posted_at": "2026-12-03",
+      "regex_job_type": "Fresher job",
+      "regex_category": "Cloud, Infrastructure & DevOps",
       "regex_experience_text": "",
       "regex_experience_years_min": null,
       "regex_posting_status": "unknown",
@@ -778,25 +797,6 @@
         "description missing, classification rests on the title alone"
       ],
       "description_excerpt": ""
-    },
-    {
-      "id": "linkedin-4503617707",
-      "title": "Wordpress Plug In Tester",
-      "company": "ROAS TOOL KIT",
-      "location": "Bangladesh",
-      "url": "https://bd.linkedin.com/jobs/view/wordpress-plug-in-tester-at-roas-tool-kit-4503617707",
-      "posted_at": "2026-12-20",
-      "regex_job_type": "Fresher job",
-      "regex_category": "Freelance & Niche Tech",
-      "regex_experience_text": "Seniority level Entry level",
-      "regex_experience_years_min": null,
-      "regex_posting_status": "open",
-      "pay_text": "Pay not stated",
-      "review_reasons": [
-        "no experience floor parsed from the description",
-        "company not in the reputation registry"
-      ],
-      "description_excerpt": "Company Description ROAS Tool Kit is a unified platform that helps WordPress and WooCommerce businesses manage product feeds, conversion tracking, and catalog synchronization across multiple marketing channels. By replacing multiple plugins with one solution, it simplifies connections to Google Merchant Center, Meta Catalog, TikTok Catalog, and other advertising networks. The platform enables auto"
     }
   ]
 }
